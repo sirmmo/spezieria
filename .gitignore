@@ -1,0 +1,7 @@
+node_modules/
+_site/
+_wavedash/
+data/cache/
+.sim/
+tests/_*.mjs
+store/phone-*.png

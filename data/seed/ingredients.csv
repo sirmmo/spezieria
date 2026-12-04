@@ -1,0 +1,149 @@
+id,it,la,en,kind,taxon,wd_hint
+rosa,Rosa rossa,Rosa rubra,Red rose,fiore,Rosa gallica,
+viola,Viola mammola,Viola,Sweet violet,fiore,Viola odorata,
+malva,Malva,Malva,Common mallow,erba,Malva sylvestris,
+altea,Bismalva,Althaea,Marsh mallow,radice,Althaea officinalis,
+camomilla,Camomilla,Chamaemelum,Chamomile,fiore,Matricaria chamomilla,
+ruta,Ruta,Ruta,Rue,erba,Ruta graveolens,
+salvia,Salvia,Salvia,Sage,erba,Salvia officinalis,
+rosmarino,Rosmarino,Rosmarinus,Rosemary,erba,Salvia rosmarinus,
+spigo,Spigo,Lavandula,Lavender,fiore,Lavandula angustifolia,
+menta,Menta,Mentha,Spearmint,erba,Mentha spicata,
+melissa,Melissa,Melissophyllum,Lemon balm,erba,Melissa officinalis,
+issopo,Issopo,Hyssopus,Hyssop,erba,Hyssopus officinalis,
+timo,Timo,Thymus,Thyme,erba,Thymus vulgaris,
+origano,Origano,Origanum,Oregano,erba,Origanum vulgare,
+assenzio,Assenzio,Absinthium,Wormwood,erba,Artemisia absinthium,
+artemisia,Artemisia,Artemisia,Mugwort,erba,Artemisia vulgaris,
+betonica,Bettonica,Betonica,Betony,erba,Betonica officinalis,
+centaurea,Centaurea minore,Centaurium minus,Common centaury,erba,Centaurium erythraea,
+genziana,Genziana,Gentiana,Great yellow gentian,radice,Gentiana lutea,
+iperico,Iperico,Hypericum,St John's wort,fiore,Hypericum perforatum,
+piantaggine,Piantaggine,Plantago,Greater plantain,erba,Plantago major,
+ortica,Ortica,Urtica,Stinging nettle,erba,Urtica dioica,
+finocchio,Finocchio,Foeniculum,Fennel,seme,Foeniculum vulgare,
+anice,Anice,Anisum,Anise,seme,Pimpinella anisum,
+coriandolo,Coriandolo,Coriandrum,Coriander,seme,Coriandrum sativum,
+cumino,Cumino,Cyminum,Cumin,seme,Cuminum cyminum,
+papavero,Papavero bianco,Papaver album,Opium poppy,seme,Papaver somniferum,
+rosolaccio,Rosolaccio,Papaver erraticum,Corn poppy,fiore,Papaver rhoeas,
+giusquiamo,Giusquiamo,Hyoscyamus,Henbane,erba,Hyoscyamus niger,
+mandragora,Mandragora,Mandragora,Mandrake,radice,Mandragora officinarum,
+solatro,Solatro mortale,Solanum somniferum,Deadly nightshade,erba,Atropa belladonna,
+cicuta,Cicuta,Cicuta,Hemlock,erba,Conium maculatum,
+elleboro_nero,Elleboro nero,Helleborus niger,Black hellebore,radice,Helleborus niger,
+elleboro_bianco,Elleboro bianco,Helleborus albus,White hellebore,radice,Veratrum album,
+aconito,Aconito,Aconitum,Aconite,radice,Aconitum napellus,
+cicoria,Cicoria,Cichorium,Chicory,erba,Cichorium intybus,
+tarassaco,Dente di leone,Dens leonis,Dandelion,erba,Taraxacum officinale,
+borragine,Borragine,Borago,Borage,fiore,Borago officinalis,
+buglossa,Buglossa,Buglossum,Alkanet,fiore,Anchusa officinalis,
+lattuga,Lattuga,Lactuca,Lettuce,erba,Lactuca sativa,
+portulaca,Porcellana,Portulaca,Purslane,erba,Portulaca oleracea,
+endivia,Endivia,Endivia,Endive,erba,Cichorium endivia,
+acetosa,Acetosa,Acetosa,Sorrel,erba,Rumex acetosa,
+capelvenere,Capelvenere,Capillus Veneris,Maidenhair fern,erba,Adiantum capillus-veneris,
+scolopendria,Lingua cervina,Scolopendrium,Hart's-tongue fern,erba,Asplenium scolopendrium,
+polipodio,Polipodio,Polypodium,Common polypody,radice,Polypodium vulgare,
+felce,Felce maschio,Filix mas,Male fern,radice,Dryopteris filix-mas,
+sambuco,Sambuco,Sambucus,Elder,fiore,Sambucus nigra,
+ebbio,Ebbio,Ebulus,Dwarf elder,radice,Sambucus ebulus,
+ginepro,Ginepro,Juniperus,Juniper,frutto,Juniperus communis,
+alloro,Alloro,Laurus,Bay laurel,frutto,Laurus nobilis,
+mirto,Mirto,Myrtus,Myrtle,frutto,Myrtus communis,
+olio,Olio d'oliva,Oleum olivarum,Olive oil,base,Olea europaea,
+mandorle,Mandorle dolci,Amygdalae dulces,Sweet almond,seme,Prunus amygdalus,
+cotogna,Mela cotogna,Cydonium,Quince,frutto,Cydonia oblonga,
+melograno,Melagrana,Malum granatum,Pomegranate,frutto,Punica granatum,
+cedro,Cedro,Citrium,Citron,frutto,Citrus medica,
+noce,Noce,Nux juglans,Walnut,frutto,Juglans regia,
+uva_passa,Uva passa,Passulae,Raisin,frutto,Vitis vinifera,raisin
+vino,Vino,Vinum,Wine,base,,wine
+aceto,Aceto,Acetum,Vinegar,base,,vinegar
+miele,Miele,Mel,Honey,base,,honey
+zucchero,Zucchero,Saccharum,Sugar,base,Saccharum officinarum,sugar
+cera,Cera,Cera,Beeswax,base,,beeswax
+sale,Sale,Sal,Salt,minerale,,sodium chloride
+aglio,Aglio,Allium,Garlic,radice,Allium sativum,
+senape,Senape,Sinapi,Mustard,seme,Sinapis alba,
+lino,Seme di lino,Linum,Linseed,seme,Linum usitatissimum,
+fieno_greco,Fieno greco,Foenum graecum,Fenugreek,seme,Trigonella foenum-graecum,
+orzo,Orzo,Hordeum,Barley,seme,Hordeum vulgare,
+liquirizia,Liquirizia,Glycyrrhiza,Liquorice,radice,Glycyrrhiza glabra,
+ireos,Ireos,Iris illyrica,Orris root,radice,Iris germanica,
+valeriana,Valeriana,Phu,Valerian,radice,Valeriana officinalis,
+angelica,Angelica,Angelica,Angelica,radice,Angelica archangelica,
+enula,Enula campana,Enula,Elecampane,radice,Inula helenium,
+aristolochia,Aristolochia rotonda,Aristolochia rotunda,Round birthwort,radice,Aristolochia rotunda,
+dittamo,Dittamo cretico,Dictamnus,Dittany of Crete,erba,Origanum dictamnus,
+zafferano,Zafferano,Crocus,Saffron,spezia,Crocus sativus,
+tormentilla,Tormentilla,Tormentilla,Tormentil,radice,Potentilla erecta,
+bistorta,Bistorta,Bistorta,Bistort,radice,Bistorta officinalis,
+consolida,Consolida maggiore,Symphytum,Comfrey,radice,Symphytum officinale,
+verbena,Verbena,Verbena,Vervain,erba,Verbena officinalis,
+eufrasia,Eufrasia,Euphrasia,Eyebright,erba,Euphrasia officinalis,
+celidonia,Celidonia,Chelidonium,Greater celandine,erba,Chelidonium majus,
+brionia,Brionia,Bryonia,White bryony,radice,Bryonia dioica,
+scamonea,Scamonea,Scammonium,Scammony,resina,Convolvulus scammonia,
+coloquintida,Coloquintida,Colocynthis,Colocynth,frutto,Citrullus colocynthis,
+rabarbaro,Rabarbaro,Rhabarbarum,Rhubarb,radice,Rheum palmatum,
+senna,Sena,Sena,Senna,erba,Senna alexandrina,
+agarico,Agarico,Agaricum,Larch bracket,altro,Laricifomes officinalis,
+aloe,Aloe,Aloe,Aloe,resina,Aloe vera,
+mirra,Mirra,Myrrha,Myrrh,resina,Commiphora myrrha,
+incenso,Incenso,Thus,Frankincense,resina,Boswellia sacra,
+mastice,Mastice,Mastiche,Mastic,resina,Pistacia lentiscus,
+trementina,Trementina,Terebinthina,Turpentine,resina,Pistacia terebinthus,
+storace,Storace,Styrax,Storax,resina,Liquidambar orientalis,
+belzuino,Belzuino,Benzoinum,Benzoin,resina,Styrax benzoin,
+galbano,Galbano,Galbanum,Galbanum,resina,Ferula gummosa,
+assa_fetida,Assa fetida,Asa foetida,Asafoetida,resina,Ferula assa-foetida,
+oppio,Oppio,Opium,Opium,resina,,opium
+cannella,Cannella,Cinnamomum,Cinnamon,spezia,Cinnamomum verum,
+cassia_lignea,Cassia lignea,Cassia lignea,Cassia bark,spezia,Cinnamomum cassia,
+noce_moscata,Noce moscata,Nux moschata,Nutmeg,spezia,Myristica fragrans,
+garofani,Garofani,Caryophylli,Cloves,spezia,Syzygium aromaticum,
+pepe,Pepe nero,Piper nigrum,Black pepper,spezia,Piper nigrum,
+pepe_lungo,Pepe lungo,Piper longum,Long pepper,spezia,Piper longum,
+zenzero,Zenzero,Zingiber,Ginger,spezia,Zingiber officinale,
+galanga,Galanga,Galanga,Galangal,spezia,Alpinia officinarum,
+cardamomo,Cardamomo,Cardamomum,Cardamom,spezia,Elettaria cardamomum,
+zedoaria,Zedoaria,Zedoaria,Zedoary,spezia,Curcuma zedoaria,
+nardo,Spiga nardo,Spica nardi,Spikenard,spezia,Nardostachys jatamansi,
+costo,Costo,Costus,Costus root,radice,Saussurea costus,
+calamo,Calamo aromatico,Calamus aromaticus,Sweet flag,radice,Acorus calamus,
+legno_aloe,Legno aloe,Xyloaloes,Agarwood,legno,Aquilaria malaccensis,
+sandalo,Sandalo bianco,Santalum album,Sandalwood,legno,Santalum album,
+tamarindo,Tamarindi,Tamarindi,Tamarind,frutto,Tamarindus indica,
+cassia_fistola,Cassia fistola,Cassia fistula,Golden shower,frutto,Cassia fistula,
+manna,Manna,Manna,Manna of the ash,resina,Fraxinus ornus,
+canfora,Canfora,Camphora,Camphor,resina,,camphor
+ambra,Ambra grigia,Ambra grisea,Ambergris,animale,,ambergris
+muschio,Muschio,Moschus,Musk,animale,,musk
+castoreo,Castoreo,Castoreum,Castoreum,animale,,castoreum
+vipera,Carne di vipera,Caro viperina,Viper's flesh,animale,Vipera aspis,
+cantaridi,Cantaridi,Cantharides,Spanish fly,animale,Lytta vesicatoria,
+corno_cervo,Corno di cervo,Cornu cervi,Hartshorn,animale,Cervus elaphus,
+chermes,Grana di chermes,Kermes,Kermes,animale,Kermes vermilio,
+corallo,Corallo rosso,Corallium rubrum,Red coral,minerale,Corallium rubrum,
+perle,Perle,Margaritae,Pearls,minerale,,pearl
+bolo,Bolo armeno,Bolus armena,Armenian bole,minerale,,Armenian bole
+terra_sigillata,Terra sigillata,Terra sigillata,Lemnian earth,minerale,,Lemnian earth
+allume,Allume di rocca,Alumen,Alum,minerale,,alum
+vetriolo,Vetriolo,Vitriolum,Vitriol,minerale,,copper(II) sulfate
+argento_vivo,Argento vivo,Argentum vivum,Quicksilver,minerale,,mercury
+solimato,Solimato,Sublimatum,Corrosive sublimate,minerale,,mercury(II) chloride
+antimonio,Antimonio,Stibium,Stibnite,minerale,,stibnite
+litargirio,Litargirio,Lithargyrum,Litharge,minerale,,litharge
+biacca,Biacca,Cerussa,White lead,minerale,,lead white
+zolfo,Zolfo,Sulphur,Sulphur,minerale,,sulfur
+risigallo,Risigallo,Sandaraca,Realgar,minerale,,realgar
+verderame,Verderame,Aerugo,Verdigris,minerale,,verdigris
+giacinto,Giacinto,Hyacinthus,Hyacinth stone,minerale,,zircon
+oro,Oro in foglia,Aurum,Gold leaf,minerale,,gold leaf
+acqua_rose,Acqua rosa,Aqua rosarum,Rose water,base,,rose water
+sugna,Sugna,Axungia porcina,Pork lard,animale,,lard
+pioppo,Gemme di pioppo,Oculi populi,Poplar buds,fiore,Populus nigra,
+scordio,Scordio,Scordium,Water germander,erba,Teucrium scordium,
+scilla,Scilla,Scilla,Squill,radice,Drimia maritima,
+gelso,More di gelso,Mora celsi,Black mulberry,frutto,Morus nigra,

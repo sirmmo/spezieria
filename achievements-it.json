@@ -1,0 +1,21 @@
+{
+  "PRIMA_CURA": { "title": "La prima cura", "description": "Rimanda a casa guarito un cliente." },
+  "CENTO_GUARITI": { "title": "Cento guariti", "description": "Guarisci cento clienti, in tutte le tue partite." },
+  "SECONDO_ANTIDOTARIO": { "title": "Secondo l'Antidotario", "description": "Prepara un rimedio esattamente come lo scrive l'antidotario." },
+  "DIECI_RICETTE": { "title": "Dieci ricette", "description": "Prepara dieci ricette diverse in una partita." },
+  "TERIACA": { "title": "La teriaca pubblica", "description": "Prepara la teriaca in pubblico, e falla approvare dal Collegio." },
+  "MITRIDATO": { "title": "Il mitridato", "description": "Prepara il mitridato in pubblico, e fallo approvare dal Collegio." },
+  "IN_REGOLA": { "title": "In regola", "description": "Supera una visita del Collegio dei Medici senza nulla da multare." },
+  "FALSO": { "title": "Colto in fallo", "description": "Scopri una droga falsa col saggio." },
+  "VENEZIA": { "title": "Da Rialto", "description": "Compra dai mercanti veneziani." },
+  "APPENNINO": { "title": "Su per l'Appennino", "description": "Raccogli semplici sull'alto Appennino." },
+  "ORTO": { "title": "Un orto dei semplici", "description": "Abbi cinque aiuole nel tuo orto." },
+  "NATURALIA": { "title": "Un gabinetto di naturalia", "description": "Riempi lo studio con tutte e sei le curiosità." },
+  "LAMBICCO": { "title": "Il lambicco di rame", "description": "Metti in laboratorio un lambicco di rame a bagnomaria." },
+  "GARZONE": { "title": "Un garzone", "description": "Prendi a bottega un garzone." },
+  "CARITA": { "title": "Per carità", "description": "Dona dieci rimedi in una partita." },
+  "ALDROVANDI": { "title": "Per il museo", "description": "Vendi a Ulisse Aldrovandi una rarità che gli piaccia." },
+  "TAGLIACOZZI": { "title": "L'unguento del chirurgo", "description": "Dai a Gaspare Tagliacozzi un rimedio per le ferite che serva." },
+  "SENZA_DANNO": { "title": "Primum non nocere", "description": "Finisci una partita senza danneggiare nessun cliente." },
+  "CARRIERA": { "title": "Un nome stimato", "description": "Finisci la carriera di cinque anni da speziale stimato o meglio." }
+}

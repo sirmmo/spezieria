@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spezieria</title>
+<meta name="description" content="Una bottega di speziale nella Bologna del 1570, al tempo di Ulisse Aldrovandi: semplici dei colli, droghe di Venezia, ricette vere dell'Antidotario bolognese, le visite del Collegio dei Medici.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#3a2416">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script src="js/wavedash.js"></script>
+<!-- Achievements: achievements.json, kept and reported by openachievements (vendor/openachievements). -->
+<script src="vendor/openachievements/openachievements.js"></script>
+<script>
+  // Before js/main.js: on Wavedash the library waits for the game's Wavedash.init() to read stats.
+  window.OpenAchievements && OpenAchievements.start({ manifest: 'achievements.json', wasm: 'vendor/openachievements/openachievements.wasm',
+    listTitle: 'Traguardi', unlockedText: 'Traguardo raggiunto', toastPosition: 'top-right',
+    localize: (v) => (window.achText ? window.achText(v) : null) });
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p id="loading" class="loading">Si aprono gli scaffali…</p>
+<main id="app">
+
+  <section id="title" class="screen" hidden>
+    <div id="title-art" class="title-art" aria-hidden="true"></div>
+    <div class="title-wrap">
+      <h1 class="logo">Spezieria</h1>
+      <p class="subtitle" data-t="ui.subtitle"></p>
+      <div class="menu">
+        <button id="btn-continue" class="primary" hidden data-t="ui.continue"></button>
+        <p class="menu-label" data-t="ui.scenario"></p>
+        <div id="scenarios" class="scenarios"></div>
+        <div class="row">
+          <button id="btn-how" class="small" data-t="ui.how"></button>
+          <button id="btn-history" class="small" data-t="ui.history"></button>
+          <button id="btn-ach" class="small" data-t="ui.achievements"></button>
+          <button id="btn-lang" class="small"></button>
+        </div>
+        <div class="install-slot" data-note=""></div>
+      </div>
+      <p class="disclaimer" data-t="ui.disclaimer"></p>
+    </div>
+  </section>
+
+  <section id="game" class="screen" hidden>
+    <header id="top" class="top"></header>
+    <div class="board">
+      <section id="scene" class="scene" aria-live="polite"></section>
+      <section class="side">
+        <nav id="tabs" class="tabs"></nav>
+        <div id="panel" class="panel"></div>
+      </section>
+    </div>
+  </section>
+
+  <section id="end" class="screen" hidden>
+    <div id="end-body" class="end-body"></div>
+  </section>
+
+</main>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<dialog id="dlg"><div id="dlg-body"></div></dialog>
+
+<!-- How to play, in both languages (js/main.js shows one). -->
+<div id="help-it" hidden>
+  <h2>Come si gioca</h2>
+  <p>Sei uno speziale di Bologna nel 1570. Ogni giorno ha una <b>mattina</b>, a bottega chiusa, e un <b>giorno</b>, a bottega aperta. Sei giorni fanno una stagione, quattro stagioni un anno.</p>
+  <ul>
+    <li><b>Banco.</b> I clienti entrano e dicono il loro male con le parole del tempo. Il tuo giudizio lo legge come lo leggeva Galeno: un eccesso di caldo o di freddo, di secco o di umido, in gradi. Il rimedio giusto è il <b>contrario</b>: il segno ✕ sul quadrato delle qualità. Alcuni mali chiedono anche una <b>virtù</b> (pettorale, purgativa, cordiale…). Alcuni clienti portano la <b>ricetta</b> di un medico: dagli quella.</li>
+    <li><b>Laboratorio.</b> Scegli una tecnica (pestare, infondere, distillare, mescolare con miele o zucchero, conservare nello zucchero, fare unguenti) e metti i semplici a parti. Il punto sul quadrato mostra dove cade il composto. Se le parti sono quelle di una ricetta del ricettario, il rimedio prende il suo nome e la sua forza.</li>
+    <li><b>Scaffali.</b> Ogni partita di merce invecchia e si guasta. Le droghe comprate possono essere <b>false</b>: solo il saggio lo dice. I <b>veleni</b> vanno tenuti sotto chiave, nell'armadio.</li>
+    <li><b>Mercato ed erbe.</b> Il mercato di Bologna vende le cose comuni; i mercanti veneziani le spezie, le gomme e i minerali; il ciarlatano in piazza costa poco e inganna spesso. Le erbe si raccolgono sui colli, in pianura e sull'Appennino, ciascuna nella sua stagione: il viaggio tiene chiusa la bottega, ma un garzone può andare al tuo posto.</li>
+    <li><b>Bottega.</b> Compra mortai, il fornello, l'alambicco; prendi terra per l'orto dei semplici e una stanza per lo studio dei naturalia; prendi garzoni, che danno ore di lavoro.</li>
+    <li><b>Il Collegio dei Medici</b> visita la bottega: multa il falso, il guasto e i veleni non chiusi. Se un rimedio fa male a qualcuno, indaga. La <b>teriaca</b> e il <b>mitridato</b> si preparano in pubblico, davanti ai protomedici.</li>
+  </ul>
+  <p>Alla fine della partita la città ti giudica: reputazione, denaro, guariti, rimedi fatti secondo l'antidotario, visite superate; e chi hai danneggiato.</p>
+  <p class="disclaimer">Questo è un gioco sulla storia della farmacia, non un consiglio medico. Molte di queste sostanze (oppio, giusquiamo, mandragora, aconito, mercurio, arsenico…) sono tossiche: nel gioco come nella realtà.</p>
+  <p class="note">Tasti: spazio mette in pausa; 1–8 aprono le schede.</p>
+</div>
+<div id="help-en" hidden>
+  <h2>How to play</h2>
+  <p>You are an apothecary in Bologna in 1570. Each day has a <b>morning</b>, with the shop shut, and a <b>day</b>, with the shop open. Six days make a season, four seasons a year.</p>
+  <ul>
+    <li><b>Counter.</b> Customers come in and tell their complaint in the words of the time. Your judgement reads it as Galen did: an excess of heat or cold, of dryness or moisture, in degrees. The right remedy is its <b>contrary</b>: the ✕ on the square of qualities. Some complaints also call for a <b>virtue</b> (pectoral, purging, cordial…). Some customers bring a physician's <b>prescription</b>: give them that.</li>
+    <li><b>Laboratory.</b> Choose a technique (grinding, steeping, distilling, mixing with honey or sugar, preserving in sugar, making ointments) and put in simples by parts. The point on the square shows where the compound falls. If the parts are those of a recipe in the antidotary, the remedy takes its name and its strength.</li>
+    <li><b>Shelves.</b> Every lot ages and spoils. Bought drugs may be <b>false</b>: only an assay tells. <b>Poisons</b> must be kept locked in the cupboard.</li>
+    <li><b>Market and herbs.</b> Bologna's market sells common things; the Venetian merchants spices, gums and minerals; the charlatan in the Piazza is cheap and often cheats. Herbs are gathered in the hills, the plain and the Apennine, each in its season: the trip keeps the shop shut, but an apprentice can go for you.</li>
+    <li><b>Shop.</b> Buy mortars, the furnace, the alembic; take land for a garden of simples and a room for a study of naturalia; take on apprentices, who give working hours.</li>
+    <li><b>The College of Physicians</b> visits the shop: it fines false, spoiled and unlocked goods. If a remedy harms someone, it inquires. <b>Theriac</b> and <b>mithridate</b> are made in public, before the protomedici.</li>
+  </ul>
+  <p>At the end of the game the city judges you: reputation, money, cures, remedies made by the antidotary, visits passed; and whom you harmed.</p>
+  <p class="disclaimer">This is a game about the history of pharmacy, not medical advice. Several of these substances (opium, henbane, mandrake, aconite, mercury, arsenic…) are toxic: in the game as in life.</p>
+  <p class="note">Keys: space pauses; 1–8 open the tabs.</p>
+</div>
+
+<!-- History and sources (also in README.md). -->
+<div id="history-it" hidden>
+  <h2>Storia e fonti</h2>
+  <p class="disclaimer">Pratiche storiche, non consigli medici: molte di queste sostanze sono tossiche.</p>
+  <h3>Bologna intorno al 1570</h3>
+  <p>Ulisse Aldrovandi (1522–1605), lettore allo Studio, fondò nel 1568 l'Orto dei Semplici nel recinto del Palazzo del Comune; il suo museo, lasciato al Senato, è oggi a Palazzo Poggi, e il suo erbario (oltre 4.800 esemplari) è all'Università di Bologna. Come protomedico, nel 1574 presiedette la commissione del Collegio dei Medici che compilò l'<i>Antidotarii Bononiensis… epitome</i> (Bologna, Giovanni Rossi, 1574), il primo antidotario ufficiale della città (quello di Firenze, il Ricettario, è del 1498).</p>
+  <h3>Il Collegio dei Medici e il Protomedicato</h3>
+  <p>Dagli statuti del 1378 il Collegio aveva il potere di visitare le spezierie e di multarle; nel 1517 istituì il tribunale del Protomedicato. Le visite dovevano cogliere lo speziale di sorpresa. Quanto spesso avvenissero intorno al 1570, e le regole bolognesi sui veleni, non sono documentati nelle fonti che abbiamo potuto leggere: nel gioco la frequenza delle visite, le multe e l'armadio dei veleni sono una semplificazione.</p>
+  <p>Nel 1574 Aldrovandi tenne una preparazione pubblica di teriaca alla spezieria di San Salvatore, con l'altro protomedico Antonio Maria Alberghini. Nel 1575, alla spezieria del Melone, i due rifiutarono le vipere per la teriaca, bloccandone la produzione; il Collegio e la Compagnia degli speziali li fecero espellere. Gregorio XIII reintegrò Aldrovandi (il 2 marzo 1577, secondo il Dizionario Biografico). Più tardi la teriaca si preparò nel cortile dell'Archiginnasio: gli ingredienti esposti un giorno, due giorni per comporla davanti al protomedico.</p>
+  <h3>La Compagnia degli speziali</h3>
+  <p>Gli speziali bolognesi formavano l'arte, o compagnia, degli speziali (statuti del 1303 e del 1377, con aggiunte fino al 1557; il massaro ne era il primo ufficiale). Filippo Pastarino, speziale all'insegna delle Due Torri accanto all'Asinelli, scrisse nel 1575 un <i>Ragionamento sopra l'arte della speciaria</i> in difesa del mestiere.</p>
+  <h3>Le ricette</h3>
+  <p>Le 49 ricette del gioco sono formule vere, ciascuna letta in una fonte digitalizzata e citata con pagina e collegamento: soprattutto l'<i>Antidotarium Bononiense</i> nell'edizione del 1615 (quella del 1574 è digitalizzata ma non era consultabile), il Ricettario fiorentino (Venezia 1556), i <i>Discorsi</i> di Mattioli (Venezia 1568), il <i>De contagione</i> di Fracastoro (1546), Mesue (1568) e l'<i>Antidotarium</i> di Wecker. Nel gioco ogni ricetta tiene da due a undici ingredienti, nelle loro proporzioni: la scheda mostra la formula originale e che cosa è stato tolto.</p>
+  <h3>Che cosa è del gioco</h3>
+  <p>I gradi delle qualità dei semplici seguono la tradizione galenica ma sono una semplificazione del gioco, non citazioni puntuali; le virtù sono un raggruppamento del gioco; i prezzi in soldi (una lira bolognese = 20 soldi = 240 denari) sono inventati; le letture umorali dei mali sono semplificate perché i rimedi del ricettario vi rispondano.</p>
+  <h3>Visitatori</h3>
+  <p>Due bolognesi del tempo possono entrare in bottega, una volta: Ulisse Aldrovandi, che cercava rarità per il suo museo, e Gaspare Tagliacozzi (1545–1599), chirurgo, che dal 1567 al 1570 all'ospedale di Santa Maria della Morte sorvegliava gli speziali che vi preparavano i medicamenti.</p>
+  <h3>Fonti principali</h3>
+  <ul class="links">
+    <li><a href="https://archive.org/details/BIUSante_pharma_res011035" target="_blank" rel="noopener">Antidotarium Bononiense, Bologna 1615 (BIU Santé, Internet Archive)</a></li>
+    <li><a href="http://hdl.handle.net/20.500.14008/78712" target="_blank" rel="noopener">Antidotarii Bononiensis… epitome, Bologna 1574 (AMS Historica)</a></li>
+    <li><a href="https://www.treccani.it/enciclopedia/ulisse-aldrovandi_(Dizionario-Biografico)/" target="_blank" rel="noopener">G. Montalenti, «Aldrovandi, Ulisse», Dizionario Biografico degli Italiani 2 (1960)</a></li>
+    <li><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/36E59C9A4B2FD6CDE34DA307ABF0D140/S0025727300059068a.pdf" target="_blank" rel="noopener">D. Gentilcore, «All that pertains to medicine», Medical History 38 (1994)</a></li>
+    <li><a href="https://www.rivistascientia.it/media/download/get/4414d84d-4043-4aba-b8f0-54387e6b0a7e/original" target="_blank" rel="noopener">B. Di Gennaro Splendore, «Pastarino, Filippo», Scientia III/2 (2025)</a></li>
+    <li><a href="https://www.bibliotecasalaborsa.it/bolognaonline/cronologia-di-bologna/1823/la-triaca-nella-tariffa-dei-medicinali" target="_blank" rel="noopener">Biblioteca Salaborsa, «La triaca nella tariffa dei medicinali»</a></li>
+    <li><a href="https://maes.unibo.it/article/download/7491/7211/22573" target="_blank" rel="noopener">F. Galletti, «Le società delle arti a Bologna e i loro statuti» (2017)</a></li>
+    <li><a href="https://europepmc.org/article/PMC/PMC10645095" target="_blank" rel="noopener">Buldrini et al., «Botanical memory», Royal Society Open Science 10 (2023): l'erbario di Aldrovandi</a></li>
+  </ul>
+  <p class="note">Le fonti di ogni ricetta e i riferimenti di ogni semplice sono nelle loro schede; tutto è nel README e in DATA.md.</p>
+</div>
+<div id="history-en" hidden>
+  <h2>History and sources</h2>
+  <p class="disclaimer">Historical practices, not medical advice: several of these substances are toxic.</p>
+  <h3>Bologna around 1570</h3>
+  <p>Ulisse Aldrovandi (1522–1605), lecturer at the University, founded the Orto dei Semplici in 1568 within the Palazzo del Comune; his museum, left to the Senate, is now in Palazzo Poggi, and his herbarium (over 4,800 specimens) is at the University of Bologna. As protomedico he chaired in 1574 the College of Physicians' committee that compiled the <i>Antidotarii Bononiensis… epitome</i> (Bologna, Giovanni Rossi, 1574), the city's first official antidotary (Florence's Ricettario dates from 1498).</p>
+  <h3>The College of Physicians and the Protomedicato</h3>
+  <p>From its statutes of 1378 the College could inspect apothecaries' shops and fine them; in 1517 it set up the tribunal of the Protomedicato. Visits were meant to catch the apothecary by surprise. How often they came around 1570, and Bologna's rules on poisons, are not documented in the sources we could read: in the game the visits' frequency, the fines and the poison cupboard are a simplification.</p>
+  <p>In 1574 Aldrovandi held a public preparation of theriac at the San Salvatore pharmacy, with his fellow protomedico Antonio Maria Alberghini. In 1575, at the Melone pharmacy, the two rejected the vipers for the theriac, which stopped its making; the College and the apothecaries' company had them expelled. Gregory XIII reinstated Aldrovandi (on 2 March 1577, according to the Dizionario Biografico). Later the theriac was made in the courtyard of the Archiginnasio: the ingredients shown for a day, then two days of compounding before the protomedico.</p>
+  <h3>The apothecaries' company</h3>
+  <p>Bologna's apothecaries formed the arte, or compagnia, degli speziali (statutes of 1303 and 1377, with additions to 1557; the massaro was its first officer). Filippo Pastarino, apothecary at the sign of the Two Towers by the Asinelli, wrote in 1575 a <i>Ragionamento sopra l'arte della speciaria</i> in defence of the trade.</p>
+  <h3>The recipes</h3>
+  <p>The game's 49 recipes are real formulas, each read in a digitised source and cited with its page and a link: mostly the <i>Antidotarium Bononiense</i> in its 1615 edition (the 1574 one is digitised but could not be consulted), the Florentine Ricettario (Venice 1556), Mattioli's <i>Discorsi</i> (Venice 1568), Fracastoro's <i>De contagione</i> (1546), Mesue (1568) and Wecker's <i>Antidotarium</i>. In the game each recipe keeps two to eleven of its ingredients, in their proportions: its card shows the original formula and what was left out.</p>
+  <h3>What is the game's own</h3>
+  <p>The simples' degrees follow the Galenic tradition but are the game's simplification, not quotations; the virtues are the game's grouping; the prices in soldi (a Bolognese lira = 20 soldi = 240 denari) are invented; the ailments' humoral readings are simplified so that the antidotary's remedies answer them.</p>
+  <h3>Visitors</h3>
+  <p>Two Bolognese of the time may come into the shop, once each: Ulisse Aldrovandi, who sought rarities for his museum, and Gaspare Tagliacozzi (1545–1599), the surgeon, who from 1567 to 1570 at the hospital of Santa Maria della Morte oversaw the apothecaries who made its medicines.</p>
+  <h3>Main sources</h3>
+  <ul class="links">
+    <li><a href="https://archive.org/details/BIUSante_pharma_res011035" target="_blank" rel="noopener">Antidotarium Bononiense, Bologna 1615 (BIU Santé, Internet Archive)</a></li>
+    <li><a href="http://hdl.handle.net/20.500.14008/78712" target="_blank" rel="noopener">Antidotarii Bononiensis… epitome, Bologna 1574 (AMS Historica)</a></li>
+    <li><a href="https://www.treccani.it/enciclopedia/ulisse-aldrovandi_(Dizionario-Biografico)/" target="_blank" rel="noopener">G. Montalenti, "Aldrovandi, Ulisse", Dizionario Biografico degli Italiani 2 (1960)</a></li>
+    <li><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/36E59C9A4B2FD6CDE34DA307ABF0D140/S0025727300059068a.pdf" target="_blank" rel="noopener">D. Gentilcore, "All that pertains to medicine", Medical History 38 (1994)</a></li>
+    <li><a href="https://www.rivistascientia.it/media/download/get/4414d84d-4043-4aba-b8f0-54387e6b0a7e/original" target="_blank" rel="noopener">B. Di Gennaro Splendore, "Pastarino, Filippo", Scientia III/2 (2025)</a></li>
+    <li><a href="https://www.bibliotecasalaborsa.it/bolognaonline/cronologia-di-bologna/1823/la-triaca-nella-tariffa-dei-medicinali" target="_blank" rel="noopener">Biblioteca Salaborsa, "La triaca nella tariffa dei medicinali"</a></li>
+    <li><a href="https://maes.unibo.it/article/download/7491/7211/22573" target="_blank" rel="noopener">F. Galletti, "Le società delle arti a Bologna e i loro statuti" (2017)</a></li>
+    <li><a href="https://europepmc.org/article/PMC/PMC10645095" target="_blank" rel="noopener">Buldrini et al., "Botanical memory", Royal Society Open Science 10 (2023): Aldrovandi's herbarium</a></li>
+  </ul>
+  <p class="note">Every recipe's sources and every simple's references are on their cards; all of it is in the README and DATA.md.</p>
+</div>
+<script type="module" src="js/install.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

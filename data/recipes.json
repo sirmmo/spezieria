@@ -1,0 +1,3378 @@
+{
+ "about": "Historic recipes for Spezieria: each a real formula read in a digitised period source (title, year, page, link), simplified for play. Compiled for the game; CC0.",
+ "dropped": {
+  "diaprunis": "its prunes are not among the game's simples",
+  "diafenicon": "its dates are not among the game's simples"
+ },
+ "recipes": [
+  {
+   "id": "teriaca",
+   "la": "Theriaca Andromachi senioris ex Galeno primo de Antidotis, cap. VI",
+   "it": "Teriaca d'Andromaco vecchio",
+   "en": "Andromachus' theriac",
+   "method": "mescolare",
+   "parts": [
+    [
+     "vipera",
+     3
+    ],
+    [
+     "oppio",
+     3
+    ],
+    [
+     "pepe_lungo",
+     3
+    ],
+    [
+     "cannella",
+     3
+    ],
+    [
+     "mirra",
+     1
+    ],
+    [
+     "zafferano",
+     1
+    ],
+    [
+     "genziana",
+     1
+    ],
+    [
+     "miele",
+     30
+    ]
+   ],
+   "for": [
+    "veleno",
+    "pestilenza",
+    "cuore",
+    "stomaco",
+    "colica"
+   ],
+   "bonus": 3,
+   "price": 60,
+   "public": 3,
+   "reputation": 30,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 88-91",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n196/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n187 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n187/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: heading 'Theriaca d'Andromacho vecchio secondo Galeno. Recip. Trocisci di Scylla ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Trochiscorum scylliticorum lib. semis",
+    "Trochiscorum de Vipera, Trochiscorum Hedichroi, Piperis longi, Opii thebaici, Cinnamomi, an. unc. tres",
+    "Iridis, Rosarum siccarum, Succi Glycyrrhizae, Sem. Napi, Scordii, Succi Balsami, Agarici, Myrrhae, Costi, Croci, Cassiae ligneae, Spicae nardi, Schoenanthi, Piperis nigri, Thuris, Dictamni, Rhapontici, Stoechados, Marrubii, Sem. Petroselini macedonici, Calaminthae montanae, Terebinthinae, Rad. Quinquefolii, Zingiberis (in two groups, an. unc. una et semis and an. drach. sex; group boundaries not legible in the OCR)",
+    "Polii montani, Chamaepityos, Nardi celticae, Amomi, Styracis, Mei athamantici, Chamaedryos, Phu pontici, Terrae lemniae, Malabathri, Chalcitidis ustae, Rad. Gentianae, Gummi arabici, Hypocistidos, Sem. Balsami (an. unc. semis)",
+    "Anisi, Seseleos, Cardamomi, Sem. Foeniculi, Acaciae, Sem. Thlaspeos, Hyperici, Ameos, Sagapeni, Aristolochiae tenuis, Castorei, Bituminis iudaici, Seminis Dauci, Opoponacis, Centaurii minoris, Galbani (an. drac. duas, per OCR)",
+    "Vini antiqui odorati quantum satis erit pro liquoribus et gummis dissolvendis",
+    "Mellis optimi lib. decem"
+   ],
+   "simplified": "Kept the five lead drugs at 3 oz each (viper troches as viper flesh, opium, long pepper, cinnamon), a token of myrrh, saffron and gentian, and the 10 lb of honey; dropped the squill troches and some 55 other simples.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Morsibus ferarum et viperarum medetur, venenis adversatur, capitis doloribus, vertiginibus, aurium gravitati, comitialibus, attonitis, resolutis, oculorum hebetudinibus, voci amissae, asthmaticis, tussi antiquae et recenti, sanguinem fundentibus ... In pestifera lue nil ea praestantius inveniri potest. ... Communiter tamen exhibent Medici a scrupulo uno usque ad drach. tres. Vires eius integrae sunt usque ad triginta annos ... Non propinetur autem intra sex menses nisi Medicus imperaverit.",
+    "it": "Contro morsi di vipere e bestie velenose e contro i veleni; mal di capo, vertigini, epilessia, paralisi, asma, tosse, sputo di sangue, coliche, itterizia, calcoli, febbri, idropisia, malinconia; sopra ogni cosa contro la peste. Dose da uno scrupolo a tre dramme; non si usa prima di sei mesi; dura fino a trent'anni.",
+    "en": "Against bites of venomous beasts and vipers and against poisons; headache, vertigo, epilepsy, paralysis, asthma, cough, spitting of blood, colic, jaundice, stones, fevers, dropsy, melancholy; above all against plague. Dose one scruple to three drams; not to be given before it is six months old; keeps its strength up to thirty years."
+   },
+   "toxic": [
+    "oppio"
+   ],
+   "verified": "Read the full formula in the OCR of the 1615 scan (leaves n196-n199) and checked the image of p. 88 (n196): 'Trochis. scylliticorum lib. semis; Trochis. de Vipera, Trochis. Hedicroi, Piperis longi, Opii thebaici, Cinnamomi an. vnc. tres'. Some later quantity brackets are garbled in OCR.",
+   "notes": "Public composition: in Bologna, as in Venice, theriac and mithridate were compounded in public under the eyes of the Collegio dei Medici; the 1574 Bologna theriac quarrel (Aldrovandi against the apothecaries) is behind the first Antidotarium. This is secondhand knowledge, not read in the 1615 volume. Missing: squill (troches of squill), scordium, many exotic simples.",
+   "form": "electuary (opiate)"
+  },
+  {
+   "id": "mitridato",
+   "la": "Mithridatium Democratis ex Gal. 2 de Antid. cap. XI",
+   "it": "Mitridato",
+   "en": "Mithridate (Democrates' formula)",
+   "method": "mescolare",
+   "parts": [
+    [
+     "cannella",
+     5
+    ],
+    [
+     "mirra",
+     2
+    ],
+    [
+     "zafferano",
+     2
+    ],
+    [
+     "zenzero",
+     2
+    ],
+    [
+     "incenso",
+     2
+    ],
+    [
+     "nardo",
+     2
+    ],
+    [
+     "scordio",
+     1
+    ],
+    [
+     "genziana",
+     1
+    ],
+    [
+     "dittamo",
+     1
+    ],
+    [
+     "oppio",
+     1
+    ],
+    [
+     "miele",
+     30
+    ]
+   ],
+   "for": [
+    "veleno",
+    "pestilenza",
+    "stomaco",
+    "catarro"
+   ],
+   "bonus": 2.5,
+   "price": 45,
+   "public": 2,
+   "reputation": 25,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 92-94",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n200/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n191 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n191/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: heading 'Mitridato ... secondo Galeno. Recip. Glycyrrhiza, Oppio ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Cinnamomi unc. duas et semis",
+    "Myrrhae, Croci, Agarici, Zingiberis, Thuris, Thlaspios, Spicae nardi, an. drac. decem",
+    "Seseleos, Succi Balsami, Iunci odorati, Costi, Galbani, Stoechados, Terebinthinae, Piperis longi, Castorei, Hypocistidos, Styracis, Opopanacis, Folii malabathri, Cassiae, Polii montani, Piperis albi, Scordii, Sem. Dauci, Fructus Balsami, Trochisc. Cypheos, Bdellii (in groups an. unc. unam and an. drac. septem; boundaries garbled in OCR)",
+    "Nardi celticae, Gummi, Sem. Petroselini macedonici, Opii, Cardamomi, Sem. Foeniculi, Gentianae, Rosarum rubearum, Dictamni cretici (an. drac. quinque, per OCR)",
+    "Anisi, Asari, Succi Glycyrrhizae, Acori, Phu Pontici, Sagapeni (an. drac. tres, per OCR)",
+    "Mei athamantici, Acaciae, Ventris scinci, Sem. Hyperici (an. drac. duas et semis, per OCR)",
+    "Vini optimi q.s. succis et liquoribus dissolvendis; Mellis mensuram convenientem"
+   ],
+   "simplified": "Kept cinnamon (2.5 oz) and the ten-dram group (myrrh, saffron, ginger, frankincense, spikenard) with a little opium and the honey; dropped the other ~40 simples.",
+   "game_note": "Three more of its simples kept (scordium, gentian, dittany), its antidotes.",
+   "uses": {
+    "source_text": "Valet ad eadem ad quae Theriaca. Atque idem durationis tempus. Datur Avellanae nucis quantitate ex vino tepido, cui salvia sit incocta; non tamen ante sex menses ut Theriaca.",
+    "it": "Vale alle stesse cose della teriaca (veleni, morsi, peste); se ne dà quanto una nocciola in vino tiepido cotto con salvia, non prima di sei mesi.",
+    "en": "Good for the same things as theriac (poisons, bites, plague); given in the amount of a hazelnut in warm wine boiled with sage, not before it is six months old."
+   },
+   "toxic": [
+    "oppio"
+   ],
+   "verified": "Read the formula in the OCR text of the 1615 scan, leaves n200-n202, and checked the heading and page there.",
+   "notes": "Public composition alongside theriac (secondhand, see teriaca). Missing: scordium, scincus, balsam, many minor exotics.",
+   "form": "electuary (opiate)"
+  },
+  {
+   "id": "teriaca_diatessaron",
+   "la": "Theriaca Diatessaron",
+   "it": "Teriaca diatessaron (teriaca dei poveri)",
+   "en": "Diatessaron theriac (four-drug theriac)",
+   "method": "mescolare",
+   "parts": [
+    [
+     "genziana",
+     1
+    ],
+    [
+     "alloro",
+     1
+    ],
+    [
+     "mirra",
+     1
+    ],
+    [
+     "aristolochia",
+     1
+    ],
+    [
+     "miele",
+     16
+    ]
+   ],
+   "for": [
+    "veleno",
+    "stomaco",
+    "catarro"
+   ],
+   "bonus": 1.6,
+   "price": 12,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 94",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n202/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Gentianae",
+    "Baccarum lauri",
+    "Myrrhae",
+    "Aristolochiae rotundae (equal parts; the 'an.' quantity is lost in the OCR)",
+    "Mellis despumati quadruplum"
+   ],
+   "simplified": "Complete: four drugs in equal parts with four times their weight of skimmed honey.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Valet ad affectus frigidos cerebri, Epilepsiam, Paralysim, spasmum cynicum, ventriculi inflationem, tardamque coctionem, Epatis quoque obstructionem, Hydropem et Cachexiam; praeterea confert morsibus scorpionis et potioni veneni. Datur a scrup. duobus et gr. sex ad scrupulos quatuor et semis. Potest servari ad duos annos et etiam ulterius.",
+    "it": "Per i mali freddi del cervello, epilessia, paralisi, gonfiore e cattiva digestione dello stomaco, ostruzioni del fegato, idropisia e cachessia; contro punture di scorpione e veleni bevuti.",
+    "en": "For cold disorders of the brain, epilepsy, paralysis, wind and slow digestion, obstruction of the liver, dropsy and cachexia; against scorpion stings and drunk poisons."
+   },
+   "toxic": [
+    "aristolochia"
+   ],
+   "verified": "Read the formula in the OCR text of the 1615 scan, leaf n202 (p. 94), and checked the heading and page there.",
+   "notes": "Cheap theriac of four simples; a natural early-game recipe.",
+   "form": "electuary"
+  },
+  {
+   "id": "alkermes",
+   "la": "Confectio Alchermes Mesue, alias de lapide Cyaneo, vel stellato, vel lazuli",
+   "it": "Confezione d'alchermes",
+   "en": "Confection of alkermes",
+   "method": "mescolare",
+   "parts": [
+    [
+     "chermes",
+     4
+    ],
+    [
+     "acqua_rose",
+     6
+    ],
+    [
+     "zucchero",
+     7
+    ],
+    [
+     "cannella",
+     1
+    ],
+    [
+     "legno_aloe",
+     1
+    ],
+    [
+     "perle",
+     1
+    ],
+    [
+     "oro",
+     1
+    ],
+    [
+     "ambra",
+     1
+    ]
+   ],
+   "for": [
+    "cuore",
+    "malinconia"
+   ],
+   "bonus": 1.5,
+   "price": 38,
+   "public": null,
+   "reputation": 15,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 55-56",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n163/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Serici chermes nuper infecti lib. unam; mergatur in succo pomorum dulcium et aquae rosarum an. lib. unam et semis per horas xxiiii; coque lento igne donec liquores rubeant; extrahe sericum et exprime",
+    "Sacchari albissimi lib. unam et semis et drach. sex, ad mellis crassitiem coque",
+    "Ambrae crudae sincerae drachm. quattuor",
+    "Ligni aloes, Cinnamomi an. drachm. sex",
+    "Lapidis lazuli loti et praeparati an. unc. unam et semis",
+    "Margaritarum albarum drach. duas",
+    "Foliorum auri drachm. unam",
+    "Moschi boni scrup. unum"
+   ],
+   "simplified": "Kermes (here as the grain itself, not kermes-dyed silk) steeped in rose water, boiled with sugar, then cinnamon, aloeswood, pearls, gold leaf and ambergris; dropped apple juice, lapis lazuli and musk.",
+   "game_note": "One more part of sugar than the proportion read, so that the sugar binds it (the game asks for 30%).",
+   "uses": {
+    "source_text": "Est maximi iuvamenti ad cordis palpitationem, syncopem, et tristitiam sine causa, et est ex rebus confortantibus animam mirum in modum. Dosis a drac. una et semis ad tres. Ad quatuor annos servatur.",
+    "it": "Giova moltissimo alla palpitazione del cuore, allo svenimento e alla tristezza senza causa; conforta mirabilmente l'anima.",
+    "en": "Of the greatest help in palpitation of the heart, fainting and sadness without cause; wonderfully comforts the spirits."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaves n163-n164 and checked the image of p. 56 (n164) for the quantities.",
+   "notes": "Missing: raw silk dyed with kermes (sericum), apple juice, lapis lazuli, musk (musk is in the list as 'muschio' and could be added).",
+   "form": "confection"
+  },
+  {
+   "id": "giacinto",
+   "la": "Confectio ex Hyacintho",
+   "it": "Confezione di giacinto",
+   "en": "Confection of hyacinth",
+   "method": "mescolare",
+   "parts": [
+    [
+     "giacinto",
+     3
+    ],
+    [
+     "perle",
+     1
+    ],
+    [
+     "corallo",
+     1
+    ],
+    [
+     "corno_cervo",
+     1
+    ],
+    [
+     "tormentilla",
+     1
+    ],
+    [
+     "bolo",
+     1
+    ],
+    [
+     "oro",
+     1
+    ],
+    [
+     "zucchero",
+     12
+    ]
+   ],
+   "for": [
+    "cuore",
+    "pestilenza"
+   ],
+   "bonus": 1.5,
+   "price": 38,
+   "public": null,
+   "reputation": 15,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 168-169",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n276/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Hyacinthorum orientalium drac. unam et semis",
+    "Smaragdorum, Saphirorum, Topatiorum, Rubinorum, Margaritarum perforatarum et non perforatarum, Coralliorum alborum et rubeorum, Spodii, Rasurae eboris (an. drac. semis)",
+    "Xyloaloes, Ossium de corde Cervi num. decem, Serici crudi, Cornu Cervi usti cum aqua rosarum loti, Sem. Portulacae, Sem. Coriandri praeparati, Sem. Acetosae, Santalorum omnium (an. drac. unam / scr. duos; groupings garbled in OCR)",
+    "Been albi et rubri, Corticum radicum Dictamni, Rad. Tormentillae, Terrae lemniae praeparatae, Boli armeni, Rosarum rubearum incompletarum, Sem. Citri recentis decorticati (scr. quattuor)",
+    "Foliorum auri num. quadraginta; Ambrae grisae, Moschi orientalis (an. ...)",
+    "Saccharo albissimo dissoluto in q.s. succi citri depurati fiat confectio solida, vel etiam mollis in forma opiatae"
+   ],
+   "simplified": "Hyacinth stone with pearls, coral, burnt hartshorn, tormentil, Armenian bole and gold leaf, bound with sugar (and citron juice); dropped the other gems, bone of stag's heart, silk, seeds and musk.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Cor mirabiliter roborat, vires deperditas reparat; Putredinem praesentem corrigit, et futuram praecavet, obsidentibus febribus pestilentibus summum est praesidium. Dosis drach. una. Virtus eius valida potest ad quattuor annos perdurare.",
+    "it": "Rinforza mirabilmente il cuore, ripara le forze perdute, corregge la putredine presente e previene la futura; sommo rimedio nelle febbri pestilenti.",
+    "en": "Wonderfully strengthens the heart and restores lost strength; corrects present putrefaction and prevents it; the chief defence in pestilential fevers."
+   },
+   "toxic": [],
+   "verified": "Read the formula in the OCR text of the 1615 scan, leaves n276-n277 (pp. 168-169), and checked the heading and page there.",
+   "notes": "Missing: emerald, sapphire, topaz, ruby, ivory shavings, raw silk, citron juice could use 'cedro'.",
+   "form": "confection (opiate form)"
+  },
+  {
+   "id": "diacattolicon",
+   "la": "Diacatholicon Nic. Praepositi",
+   "it": "Diacattolicon",
+   "en": "Diacatholicon (universal purge)",
+   "method": "mescolare",
+   "parts": [
+    [
+     "senna",
+     8
+    ],
+    [
+     "cassia_fistola",
+     8
+    ],
+    [
+     "tamarindo",
+     8
+    ],
+    [
+     "rabarbaro",
+     4
+    ],
+    [
+     "viola",
+     4
+    ],
+    [
+     "polipodio",
+     2
+    ],
+    [
+     "liquirizia",
+     2
+    ],
+    [
+     "zucchero",
+     16
+    ]
+   ],
+   "for": [
+    "stitichezza",
+    "terzana",
+    "quartana"
+   ],
+   "bonus": 1.3,
+   "price": 9,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 117-118",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n225/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Senae orientalis praeparatae, Floris Cassiae, Tamarindorum, an. unc. octo",
+    "Rhabarbari, Violarum, an. unc. quatuor",
+    "Polypodii recentis, Glycyrrhizae, Penidiarum, an. unc. duas",
+    "Sacchari candidi; Quatuor seminum communium maiorum frigidorum an. unc. unam",
+    "Syrupus ex decoctione lib. unius Polypodii recentis, Anisorum unc. quatuor, et Sacchari lib. octo"
+   ],
+   "simplified": "Senna, cassia pulp and tamarind (8 oz each), rhubarb and violets (4), polypody and liquorice (2) in a sugar syrup; dropped penidia, sugar-candy, anise and the four cold seeds.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Omnes corporis humores purgat, confert acutis et peracutis morbis; emollit enim alterat, roburque addit lienosis et iecinorosis, podagricisque et arthriticis succurrit. Datur ab unc. semis ad unc. unam. Et ultra annum vis eius imbecilla redditur.",
+    "it": "Purga tutti gli umori del corpo; giova nei mali acuti, a chi patisce di milza e di fegato, ai gottosi e artritici.",
+    "en": "Purges all the humours of the body; good in acute diseases, for the splenetic and liverish, for gout and joint pains."
+   },
+   "toxic": [],
+   "verified": "Read the formula in the OCR text of the 1615 scan, leaves n225-n226 (pp. 117-118), and checked the heading and page there.",
+   "notes": "Gentle purge; good mid-game recipe. Missing: penidia (barley sugar, treat as sugar), cucurbit seeds.",
+   "form": "electuary"
+  },
+  {
+   "id": "hiera_picra",
+   "la": "Hiera picra simplex Galeni (2 de compos. med. secundum locos)",
+   "it": "Gerapicra di Galeno",
+   "en": "Galen's hiera picra (holy bitter)",
+   "method": "mescolare",
+   "parts": [
+    [
+     "aloe",
+     15
+    ],
+    [
+     "cannella",
+     2
+    ],
+    [
+     "nardo",
+     1
+    ],
+    [
+     "mastice",
+     1
+    ],
+    [
+     "zafferano",
+     1
+    ],
+    [
+     "miele",
+     20
+    ]
+   ],
+   "for": [
+    "stomaco",
+    "stitichezza"
+   ],
+   "bonus": 1.3,
+   "price": 8,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 136-137",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n244/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n213 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n213/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Pillole di Hiera semplice di Galeno. Rec. Spetie di Hiera semp. di Gal. onc. ii, Mele ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Cinnamomi drac. duodecim",
+    "Xylobalsami, Asari, Spicae nardi, Mastiches chiae, Croci, an. drac. sex",
+    "Aloes drac. nonaginta (OCR qualifier before 'drac.' illegible)",
+    "Mellis despumati q.s."
+   ],
+   "simplified": "Aloe (90 dr) with cinnamon (12 dr) and spikenard, mastic and saffron (6 dr each) in honey; dropped xylobalsam and asarum.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Praestantissimum est medicamentum ad vitiosos succos qui in ventriculi tunicis haerent, his qui palliditate in facie laborant, iis quoque quorum oculis obiecta culicum aut pilorum imagines obversantur. Alvi excrementa mediocriter movet; mulieribus quae non probe purgantur prodest. Dosis aridi medicamenti minima est drac. una, mediocris dr. duae, maxima dr. tres ... Vigorem retinet usque ad quatuor annos.",
+    "it": "Ottimo per gli umori viziosi attaccati allo stomaco, per i pallidi in volto, per chi vede moscerini o peli davanti agli occhi; muove moderatamente il ventre; giova alle donne mal purgate.",
+    "en": "Excellent for corrupt juices clinging to the stomach, for pale faces, for those who see gnats or hairs before their eyes; moves the bowels moderately; helps women whose courses are deficient."
+   },
+   "toxic": [
+    "aloe"
+   ],
+   "verified": "Read OCR of leaves n244-n245 and checked the image of p. 136 (n244): 'Cinnamomi drac. duodecim; Xilobalsami, Assari, Spicae nardi, Mastiches chiae, Croci an. dra. sex'.",
+   "notes": "Missing: xylobalsamum (balsam wood, Commiphora gileadensis), asarum (Asarum europaeum). Aloe counted as mildly toxic (drastic purge).",
+   "form": "electuary (also dry powder, 'species hierae')"
+  },
+  {
+   "id": "elettuario_rosato",
+   "la": "Electuarium Rosatum Mesue",
+   "it": "Elettuario rosato di Mesue",
+   "en": "Mesue's rose electuary",
+   "method": "mescolare",
+   "parts": [
+    [
+     "rosa",
+     16
+    ],
+    [
+     "zucchero",
+     9
+    ],
+    [
+     "manna",
+     2
+    ],
+    [
+     "scamonea",
+     1
+    ],
+    [
+     "zafferano",
+     1
+    ]
+   ],
+   "for": [
+    "terzana",
+    "stitichezza"
+   ],
+   "bonus": 1.3,
+   "price": 9,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 133",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n241/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Succi Rosarum rubearum completarum lib. quatuor",
+    "Sacchari tabarzet lib. unam et semis",
+    "Mannae unc. sex",
+    "Scammoneae Antiochenae praeparatae unc. unam et semis",
+    "coquantur ad mellis consistentiam, deinde proiice: Trochisc. de Spodio, Galliae (moschatae), Croci an. drac. duas; Trochiscorum de Berberis drac. quatuor"
+   ],
+   "simplified": "Red-rose juice boiled with sugar and manna, sharpened with scammony and a little saffron; dropped the spodium, gallia moschata and barberry troches.",
+   "game_note": "More sugar than read, for the game's 30% of honey or sugar.",
+   "uses": {
+    "source_text": "Educit humores biliosos, valetque arthritidi calidae, cephalalgiae calidae, vertigini, oculorum dolori, et cetera. Datur ad dra. quinque aut ad plus ad sex. Integris viribus servatur ad annos duos.",
+    "it": "Purga gli umori biliosi; giova alla gotta calda, al mal di capo caldo, alla vertigine, al dolore degli occhi.",
+    "en": "Draws off bilious humours; good for hot gout, hot headache, vertigo and pain of the eyes."
+   },
+   "toxic": [
+    "scamonea"
+   ],
+   "verified": "Read the formula in the OCR text of the 1615 scan, leaf n241 (p. 133), and checked the heading and page there.",
+   "notes": "",
+   "form": "electuary"
+  },
+  {
+   "id": "requies",
+   "la": "Requies Nicolai Myrepsi",
+   "it": "Requie magna di Niccolò",
+   "en": "Nicholas' Requies (rest-giving opiate)",
+   "method": "mescolare",
+   "parts": [
+    [
+     "oppio",
+     1
+    ],
+    [
+     "giusquiamo",
+     1
+    ],
+    [
+     "papavero",
+     1
+    ],
+    [
+     "mandragora",
+     1
+    ],
+    [
+     "rosa",
+     1
+    ],
+    [
+     "viola",
+     1
+    ],
+    [
+     "lattuga",
+     1
+    ],
+    [
+     "miele",
+     12
+    ]
+   ],
+   "for": [
+    "vigilie",
+    "dolor_capo",
+    "mal_denti"
+   ],
+   "bonus": 1.4,
+   "price": 15,
+   "public": null,
+   "reputation": 10,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 68-69",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n176/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n199 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n199/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Requie di Niccholao. Recip. Rose rosse, Viole, Oppio, Iusquiamo ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Rosarum rubearum, Violarum, Opii, Sem. Hyoscyami albi, Sem. Papaveris albi, Corticum rad. Mandragorae, Sem. Intubi, Lactucae, Portulacae, Psillii (an. dr. unam et semis, per OCR)",
+    "Nucis moschatae, Zingiberis, Cinnamomi (drach. tres, per OCR)",
+    "Santali albi et rubei, Spodii, Tragacanthae (an. scr. duos et gr. quinque)",
+    "Sacchari candi drach. unam",
+    "Mellis despumati q.s."
+   ],
+   "simplified": "The soporific core (opium, henbane, white poppy seed, mandrake bark) with roses, violets and lettuce in honey; dropped the spices, sandalwood, spodium and psyllium.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Requiem praestat accipientibus, maxime febrientibus. Durat ad decennium. Datur ut praecedens post sex menses.",
+    "it": "Dà riposo (sonno) a chi la prende, soprattutto ai febbricitanti; dura dieci anni; si dà dopo sei mesi.",
+    "en": "Gives rest (sleep) to those who take it, above all the feverish; keeps ten years; given after six months."
+   },
+   "toxic": [
+    "oppio",
+    "giusquiamo",
+    "mandragora"
+   ],
+   "verified": "Read the formula in the OCR text of the 1615 scan, leaves n176-n177 (pp. 68-69); quantity brackets partly garbled, and checked the heading and page there.",
+   "notes": "Strong opiate; good 'dangerous' recipe. Missing: psyllium, spodium, tragacanth.",
+   "form": "electuary (opiate)"
+  },
+  {
+   "id": "filonio",
+   "la": "Philonium Romanum Mesue",
+   "it": "Filonio romano",
+   "en": "Roman philonium",
+   "method": "mescolare",
+   "parts": [
+    [
+     "pepe",
+     4
+    ],
+    [
+     "giusquiamo",
+     4
+    ],
+    [
+     "oppio",
+     2
+    ],
+    [
+     "zafferano",
+     1
+    ],
+    [
+     "castoreo",
+     1
+    ],
+    [
+     "miele",
+     40
+    ]
+   ],
+   "for": [
+    "colica",
+    "mal_denti",
+    "vigilie"
+   ],
+   "bonus": 1.4,
+   "price": 15,
+   "public": null,
+   "reputation": 10,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 65",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n173/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108. A second version, 'Philonium Romanum ex Galeno', follows on pp. 66-67 (leaves n174-n175)."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Piperis albi, Sem. Hyoscyami albi (an. drach. viginti, per the parallel Galenic version)",
+    "Opii drach. decem",
+    "Croci drachm. quinque",
+    "Spicae, Pyrethri, Castorei an. drach. unam",
+    "Misce cum mellis despumati quadruplo"
+   ],
+   "simplified": "White pepper (black pepper in the game), henbane seed, opium, saffron and castoreum in four times their weight of honey; dropped spikenard and pellitory.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Efficacissimum est ad sedandum vehementes dolores ventriculi, Colicos, Hypocondriorum, Epatis, Lienis, Renum, Uteri, excitatos a crudis humoribus aut flatu crasso. Valet etiam ad suffocationis periculum, singultum vehementem, urinae difficultatem; ob haec a morte impendente vindicat. Dosis ad drach. unam ... Non imperetur tamen a medicis ante sex menses.",
+    "it": "Calma i dolori violenti di stomaco, coliche, fegato, milza, reni e utero da umori crudi o ventosità; giova al soffocamento, al singhiozzo forte, alla difficoltà d'orinare.",
+    "en": "Quiets violent pains of the stomach, colic, liver, spleen, kidneys and womb from raw humours or thick wind; good against choking, violent hiccup and difficulty in passing water."
+   },
+   "toxic": [
+    "oppio",
+    "giusquiamo"
+   ],
+   "verified": "Read the formula in the OCR text of the 1615 scan, leaf n173 (p. 65); the pepper/henbane quantity is in a garbled bracket, and checked the heading and page there.",
+   "notes": "Missing: pyrethrum (pellitory, Anacyclus pyrethrum), white pepper (use pepe).",
+   "form": "electuary (opiate)"
+  },
+  {
+   "id": "hamech",
+   "la": "Confectio Hamech Mesue prima",
+   "it": "Confezione amech",
+   "en": "Confection Hamech",
+   "method": "mescolare",
+   "parts": [
+    [
+     "rabarbaro",
+     2
+    ],
+    [
+     "agarico",
+     2
+    ],
+    [
+     "senna",
+     2
+    ],
+    [
+     "uva_passa",
+     2
+    ],
+    [
+     "cassia_fistola",
+     2
+    ],
+    [
+     "tamarindo",
+     2
+    ],
+    [
+     "scamonea",
+     1
+    ],
+    [
+     "zucchero",
+     6
+    ]
+   ],
+   "for": [
+    "quartana"
+   ],
+   "bonus": 1.3,
+   "price": 12,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 121-122",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n229/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Myrobalanorum citrinorum unc. quatuor; Chebulorum, Nigrorum an. unc. duas",
+    "Rhabarbari boni, Agarici, Trochisc. halandal, Polypodii (an. dr. decem et octo)",
+    "Absynthii, Thymi, Senae (an. ...), Violarum drac. quindecim, Epithymi unc. duas, Anisi, Rosarum, Foeniculi an. drac. sex",
+    "Succi fumariae lib. unam; Pruna num. sexaginta; Passularum enucleatarum unc. sex",
+    "Infundantur in sero lactis caprini per dies quinque ... Cassiae fistulae mundae unc. quatuor, Tamarindorum unc. quinque, Mannae unc. duas",
+    "Postea: Diagridii unc. una et semis; Myrobalanorum (citrinorum, chebulorum, indorum, belliricorum, emblicorum) an. unc. semis; Rhabarbari, Sem. Fumiterrae, Anisi, Spicae an. drach. tres/duas; Sacchari albi lib. una et semis"
+   ],
+   "simplified": "Rhubarb, agaric, senna, raisins, cassia and tamarind with scammony (diagridium) in sugar; dropped myrobalans, fumitory, epithymum, goat's whey and the colocynth troches.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Impetigini, scabiei, Elephantiae, cancro succurrit, ac omni foeditati cutis a biliosis adustis humoribus procreatae convenit. Dosis ab uncia semis ad unc. unam. Ad duos annos potest servari.",
+    "it": "Per impetigine, scabbia, elefantiasi, cancro e ogni bruttura della pelle da umori biliosi adusti.",
+    "en": "For impetigo, scabies, elephantiasis, cancer and every foulness of the skin born of burnt bilious humours."
+   },
+   "toxic": [
+    "scamonea"
+   ],
+   "verified": "Read the OCR of leaves n229-n230 (pp. 121-122).",
+   "notes": "Missing: myrobalans (Terminalia chebula etc.), fumitory (Fumaria officinalis), epithymum (Cuscuta epithymum), prunes, goat's whey.",
+   "form": "electuary"
+  },
+  {
+   "id": "benedetta",
+   "la": "Benedicta laxativa Nic. Praepositi adscripta",
+   "it": "Benedetta lassativa",
+   "en": "Benedicta laxativa",
+   "method": "mescolare",
+   "parts": [
+    [
+     "scamonea",
+     5
+    ],
+    [
+     "rosa",
+     5
+    ],
+    [
+     "garofani",
+     1
+    ],
+    [
+     "zenzero",
+     1
+    ],
+    [
+     "pepe_lungo",
+     1
+    ],
+    [
+     "galanga",
+     1
+    ],
+    [
+     "finocchio",
+     1
+    ],
+    [
+     "miele",
+     20
+    ]
+   ],
+   "for": [
+    "gotta",
+    "stitichezza"
+   ],
+   "bonus": 1.3,
+   "price": 9,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 129-130",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n237/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Turbith, Esulae, Diagridii, Hermodactylorum, Rosarum rubearum (an. drac. decem, per OCR)",
+    "Sacchari drach. decem",
+    "Caryophyllorum, Spicae indae, Zingiberis, Croci, Saxifragiae, Piperis longi, Amomi aut calami aromatici, Cardamomi maioris, Sem. Petroselini, Carui, Salis gemmae, Galangae, Macis, Sem. Foeniculi, Asparagi, Sem. Rusci, Lithospermi (an. dr. unam / quinque, per OCR)",
+    "Mellis despumati q.s."
+   ],
+   "simplified": "Scammony (diagridium) and roses for the purging base, with a pinch each of cloves, ginger, long pepper, galangal and fennel, in honey; dropped turbith, esula, hermodactyls and the diuretic seeds.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Humores pituitosos potissimum ad articulos decumbentes elicit, renes quoque et vesicam purgat. Dosis a drac. tribus ad drac. sex. Commode per annos duos servatur.",
+    "it": "Tira fuori gli umori flemmatici calati alle giunture; purga anche reni e vescica.",
+    "en": "Draws out phlegmatic humours settled in the joints; also purges the kidneys and bladder."
+   },
+   "toxic": [
+    "scamonea"
+   ],
+   "verified": "Read the OCR of leaves n237-n238 (pp. 129-130).",
+   "notes": "Missing: turbith (Operculina turpethum), esula (Euphorbia esula), hermodactyls (Colchicum/Hermodactylus), rock salt.",
+   "form": "electuary"
+  },
+  {
+   "id": "aurea_alessandrina",
+   "la": "Aurea Alexandrina Nic. Alex.",
+   "it": "Aurea alessandrina",
+   "en": "Aurea Alexandrina (golden antidote of Alexandria)",
+   "method": "mescolare",
+   "parts": [
+    [
+     "oppio",
+     1
+    ],
+    [
+     "giusquiamo",
+     1
+    ],
+    [
+     "garofani",
+     1
+    ],
+    [
+     "mirra",
+     1
+    ],
+    [
+     "cannella",
+     1
+    ],
+    [
+     "oro",
+     1
+    ],
+    [
+     "perle",
+     1
+    ],
+    [
+     "miele",
+     12
+    ]
+   ],
+   "for": [
+    "catarro",
+    "dolor_capo",
+    "colica"
+   ],
+   "bonus": 1.4,
+   "price": 18,
+   "public": null,
+   "reputation": 10,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 79-81",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n187/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Asari, Carpobalsami an. dr. ...; Sem. Hyoscyami albi; Caryophyllorum; Opii thebaici; Myrrhae; Cyperi; Cinnamomi; Balsami; Folii; Zedoariae; Zingiberis; Costi; Coralli rubei; Cassiae ligneae; Euphorbii; Tragacanthae; Thuris; Mei; Styracis calamitae; Spicae celticae; Cardamomi; Seseleos; Sem. Apii; Saxifragiae; Aneti; Anisi",
+    "Ligni Aloes, Rhabarbari, Aliptae moschatae, Castorei, Spicae nardi, Galangae, Opopanacis, Anacardii, Mastiches, Sulphuris vivi, Rad. Peoniae, Eryngii, Rosarum, Thymi, Acori, Pulegii, Aristolochiae longae, Gentianae, Corticum rad. Mandragorae, Chamaedryos, Phu, Baccarum lauri, Ameos, Dauci cretici, Macropiperis, Leucopiperis, Xylobalsami, Carui, Amomi (an. drach. semis)",
+    "Sem. Petroselini, Lybistici, Hoti?, Sem. Smyrnii (an. drach. semis); Auri purificati, Argenti meri, Margaritarum albarum (an. scr. unum et gr. tredecim); Blattae Byzantiae, Ossis de corde Cervi, Limaturae Eboris, Calami aromatici, Pyrethri (an. grana novem)",
+    "Mellis q.s."
+   ],
+   "simplified": "A token of the ~70 simples: opium and henbane for the narcotic action, cloves, myrrh and cinnamon, gold and pearls, in honey.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Capitis defluxiones a frigido, oculorum lachrimas exsiccat, capitis et dentium dolores lenit, illita fronti; comitiales, insanos, vertiginosos, omnem capitis noxam mulcet; tabidis, tussiculosis, cardiacis, sanguinem excreantibus auxiliatur, ischiaticis, colli et renum cruciatibus, iliacis, difficultati urinae et stillicidio valet; calculos comminuit ... Medetur tertianis et quotidianis febribus. Dosis a drach. semis ad drach. unam. Duratio ad sex annos accedit.",
+    "it": "Asciuga i catarri freddi del capo e le lacrime degli occhi; calma i dolori di capo e di denti; per epilettici, pazzi, vertiginosi; per tisici, tossicolosi, chi sputa sangue; sciatica, reni, colica, orina difficile, calcoli; febbri terzane e cotidiane.",
+    "en": "Dries cold catarrhs of the head and watering eyes; eases head- and toothache; for epileptics, the mad and giddy; for consumptives, coughs, spitting of blood; sciatica, kidneys, colic, strangury, stones; tertian and quotidian fevers."
+   },
+   "toxic": [
+    "oppio",
+    "giusquiamo",
+    "mandragora"
+   ],
+   "verified": "Read the OCR of leaves n187-n189 (pp. 79-81); individual quantities mostly lost in OCR brackets (most simples 'an. drach. semis').",
+   "notes": "Strongly simplified. Contains mandrake bark and euphorbium too.",
+   "form": "electuary (opiate)"
+  },
+  {
+   "id": "elettuario_gemme",
+   "la": "Electuarium de gemmis Mesue",
+   "it": "Elettuario di gemme",
+   "en": "Mesue's electuary of gems",
+   "method": "mescolare",
+   "parts": [
+    [
+     "perle",
+     3
+    ],
+    [
+     "giacinto",
+     1
+    ],
+    [
+     "legno_aloe",
+     5
+    ],
+    [
+     "cannella",
+     3
+    ],
+    [
+     "garofani",
+     1
+    ],
+    [
+     "oro",
+     1
+    ],
+    [
+     "ambra",
+     2
+    ],
+    [
+     "miele",
+     12
+    ]
+   ],
+   "for": [
+    "cuore",
+    "malinconia"
+   ],
+   "bonus": 1.5,
+   "price": 45,
+   "public": null,
+   "reputation": 25,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 39-40",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n147/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Margaritarum albarum drach. tres",
+    "Saphyri, Hyacinthi, Granatorum, Smaragdi fragmentorum (an. dr. una et semis)",
+    "Zedoariae, Doronici, Corticum citri, Macis, Sem. Ocimi caryophyllati (an. dr. duas)",
+    "Coralli rubei, Electri, Limaturae eboris (an. scrup. duos)",
+    "Been albi, Been rubei, Caryophyllorum, Zingiberis, Piperis longi, Spicae nardi, Folii, Croci, Cardamomi (an. drach. unam)",
+    "Trochisc. diarodon, Ligni Aloes (an. drac. quinque)",
+    "Cinnamomi drach. tres; Galangae, Zedoariae rotundae (an. dra. una et semis)",
+    "Foliorum auri, Argenti (an. scr. duos et gr. sex)",
+    "Moschi drachm. semis; Ambrae drachm. duas",
+    "Confice cum melle emblicorum et melle rosato colato an. q.s., vel etiam saccharo aqua rosarum dissoluto si solidum facturus es"
+   ],
+   "simplified": "Pearls and hyacinth stone with aloeswood, cinnamon, cloves, gold leaf and ambergris in honey; dropped sapphire, garnet, emerald, amber, ivory, silver, musk and the minor spices.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Malis cordis, ventriculi, cerebri, iecinoris et uteri frigidis auxiliatur. Item palpitationi cordis, defectioni animi, ac concoctioni. Tristitiam denique ab atra causa ortam ammovet. Dosis a drach. una ad unam et semis. Ad quattuor annos extenditur eius aetas.",
+    "it": "Per i mali freddi di cuore, stomaco, cervello, fegato e utero; palpitazione, svenimento, cattiva digestione; scaccia la tristezza da causa nera (malinconica).",
+    "en": "For cold disorders of heart, stomach, brain, liver and womb; palpitation, fainting, poor digestion; drives away sadness from a black (melancholic) cause."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaves n147-n148 (pp. 39-40).",
+   "notes": "Missing: sapphire, garnet, emerald, amber (electrum), ivory, silver leaf, behen roots, doronicum, mace (map to noce_moscata if wanted).",
+   "form": "electuary (or tablets)"
+  },
+  {
+   "id": "trifera_magna",
+   "la": "Triffera magna Nicolai Myrepsi",
+   "it": "Trifera magna",
+   "en": "Great triphera",
+   "method": "mescolare",
+   "parts": [
+    [
+     "oppio",
+     2
+    ],
+    [
+     "cannella",
+     2
+    ],
+    [
+     "garofani",
+     2
+    ],
+    [
+     "galanga",
+     2
+    ],
+    [
+     "zedoaria",
+     2
+    ],
+    [
+     "zenzero",
+     2
+    ],
+    [
+     "mandragora",
+     2
+    ],
+    [
+     "miele",
+     30
+    ]
+   ],
+   "for": [
+    "colica",
+    "stomaco"
+   ],
+   "bonus": 1.4,
+   "price": 18,
+   "public": null,
+   "reputation": 10,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 70-71",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n178/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Opii, Cinnamomi, Caryophyllorum, Galangae, Spicae, Zedoariae, Zingiberis, Costi, Styracis calamitae, Calami odorati, Cyperi, Iridis, Peucedani, Acori, Corticum rad. Mandragorae, Nardi celticae, Rosarum, Piperis, Anisi (an. drac. duas, per OCR)",
+    "Apii, Sem. Petroselini, Foeniculi, Amomi, Dauci, Hyssopi, Ocymi, Hyoscyami (an. drach. unam)",
+    "Mellis q.s.",
+    "Paratur cum opio et sine opio"
+   ],
+   "simplified": "Opium with the warm spices and mandrake bark in honey; dropped the aromatic roots and seeds.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Auxiliatur dolori stomachi ex frigiditate, et cum accepta fuerit statim patientem ad sudorem provocat; phreniticis, et mulieribus quae ex melancholia de matrice insomnes sunt, rheumaticis, peripneumonicis, qui excernunt excrementa cum sanguine utilissima est. Datur a drac. semis ad unam ... Potest servari ad sex annos et ultra, si cum opio; si sine, ad tres tantum.",
+    "it": "Per il dolore di stomaco da freddo; fa sudare; per i frenetici, per le donne insonni per malinconia di matrice, per catarrosi, peripneumonici, per chi evacua con sangue.",
+    "en": "For stomach pain from cold; brings on sweating; for the phrenetic, for women sleepless from melancholy of the womb, for rheumy and pneumonic patients and those passing blood."
+   },
+   "toxic": [
+    "oppio",
+    "mandragora",
+    "giusquiamo"
+   ],
+   "verified": "Read the OCR of leaves n178-n179 (pp. 70-71).",
+   "notes": "",
+   "form": "electuary (opiate)"
+  },
+  {
+   "id": "diambra",
+   "la": "Diambra Mesue",
+   "it": "Diambra",
+   "en": "Diambra (species of ambergris)",
+   "method": "polverizzare",
+   "parts": [
+    [
+     "cannella",
+     6
+    ],
+    [
+     "garofani",
+     3
+    ],
+    [
+     "noce_moscata",
+     3
+    ],
+    [
+     "galanga",
+     3
+    ],
+    [
+     "legno_aloe",
+     2
+    ],
+    [
+     "cardamomo",
+     1
+    ],
+    [
+     "ambra",
+     1
+    ]
+   ],
+   "for": [
+    "stomaco"
+   ],
+   "bonus": 1.3,
+   "price": 18,
+   "public": null,
+   "reputation": 10,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 4-5",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n112/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n151 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n151/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Diambra di Mesue. Rec. Cinnamomo, Doronici, Gherofani, Mace, Noci moscade ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Cinnamomi drach. sex",
+    "Doronici, Caryophyllorum, Macis, Nucis moschatae, Folii, Galangae (an. dr. tres)",
+    "Spicae nardi, Cardamomi maioris, Cardamomi minoris (an. dr. unam)",
+    "Zingiberis drach. unam et semis",
+    "Santali citrini, Ligni aloes an. drach. duas",
+    "Piperis longi (an. ...)",
+    "Ambrae drach. unam et gr. decem",
+    "Moschi drach. semis",
+    "Cum Syrupo rosato et aqua rosarum fiat Electuarium; si in rotulis, pro uncia una specierum lib. una sacchari albissimi in aqua rosacea dissoluti"
+   ],
+   "simplified": "The dry species: cinnamon, cloves, nutmeg, galangal, aloeswood, cardamom and ambergris; dropped doronicum, malabathrum, sandal and musk. Can be mixed with rose syrup to make the electuary.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Contra omnem corporis imbecillitatem est efficax, ac cerebrum, cor et ventriculum calefacit, reliquumque ventrem inferiorem roborat, exhilarat, coctionem iuvat, affectibus uterinis et omnibus aliis frigidis prodest; ob id senibus ac mulieribus salubris. Datur a drach. trib. ad quattuor. Conservatur per duos annos in vase fictili vitrato.",
+    "it": "Contro ogni debolezza del corpo; scalda cervello, cuore e stomaco, rallegra, aiuta la digestione; per i mali freddi e dell'utero; salutare a vecchi e donne.",
+    "en": "Against every weakness of the body; warms brain, heart and stomach, cheers, aids digestion; for cold and uterine complaints; wholesome for old men and women."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaves n112-n113 (pp. 4-5).",
+   "notes": "Serves as the 'Species aromaticae / diambrae' grinding recipe.",
+   "form": "species (powder), also electuary or lozenges"
+  },
+  {
+   "id": "diarrodon",
+   "la": "Diarrhodon Abbatis Nic. Praepositi",
+   "it": "Diarrodon abbatis",
+   "en": "Abbot's Diarrhodon (rose species)",
+   "method": "polverizzare",
+   "parts": [
+    [
+     "rosa",
+     10
+    ],
+    [
+     "sandalo",
+     2
+    ],
+    [
+     "cannella",
+     2
+    ],
+    [
+     "mastice",
+     1
+    ],
+    [
+     "liquirizia",
+     1
+    ],
+    [
+     "canfora",
+     1
+    ],
+    [
+     "zucchero",
+     10
+    ]
+   ],
+   "for": [
+    "terzana",
+    "cuore"
+   ],
+   "bonus": 1.3,
+   "price": 12,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 25-26",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n133/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Santali albi, Santali rubei, Tragacanthae, Gummi arab., Spodii, Cinnamomi, Asari, Spicae nardi, Mastichis, Cardamomi, Succi Glycyrrhizae, Croci, Ligni aloes, Caryophyllorum, Galliae moschatae, Anisi, Foeniculi, Rhabarbari, Sem. ocimi, Berberis, Sem. Scariolae, Sem. Portulacae, Sem. cucurbitae, Citrulli, Cucumeris, Melonis (in groups of an. dr. duas et semis / scrup. duos / scrup. unum)",
+    "Sem. Papaveris albi, Coralli, Chrystalli, Sem. Lactucae, Mandragorae, Margaritarum, Ossis de corde Cervi ...",
+    "Rosarum an. unc. una et drac. tres",
+    "Camphorae gra. septem; Moschi gra. una et semis",
+    "Syr. rosati q.s. fiat electuarium, vel Sacchari albissimi in aqua rosarum dissoluti, in forma solida"
+   ],
+   "simplified": "Roses dominate (1 oz 3 dr) with sandalwood, cinnamon, mastic, liquorice and a few grains of camphor, made up with sugar dissolved in rose water.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Valet adversus febres acutas, ardentes, et ventriculi calorem, iecinoris, lienis, pulmonumque contra viscerum dolores, et omnem totius corporis noxam a calore proficiscentem. Dosis a drach. duabus ad quattuor. Conservatur per annum.",
+    "it": "Contro le febbri acute e ardenti, il calore dello stomaco, del fegato, della milza e dei polmoni, e ogni male del corpo che viene da calore.",
+    "en": "Against acute burning fevers, heat of the stomach, liver, spleen and lungs, and every harm of the body arising from heat."
+   },
+   "toxic": [
+    "canfora"
+   ],
+   "verified": "Read the OCR of leaves n133-n134 (pp. 25-26); grouping brackets partly garbled.",
+   "notes": "Seeds to be added only at the time of use 'nam rancescunt'.",
+   "form": "species (powder) / tablets"
+  },
+  {
+   "id": "cotognata",
+   "la": "Diacydonium (simplex)",
+   "it": "Diacotogno / cotognata",
+   "en": "Quince paste (diacydonium)",
+   "method": "conservare",
+   "parts": [
+    [
+     "cotogna",
+     1
+    ],
+    [
+     "zucchero",
+     1
+    ]
+   ],
+   "for": [
+    "flusso"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 106",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n214/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108. A spiced, compound diacydonium of Nicolaus Praepositus follows on p. 107 (leaf n215)."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Carnium Cydoniorum vapore aquae calidae dulcis coctarum ad spissitudinem usque",
+    "Sacchari albissimi despumati coctique ad iustam consistentiam, an. lib. octo"
+   ],
+   "simplified": "Complete: steamed quince flesh and clarified sugar, equal weights.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Ventriculum, Iecur, et cetera viscera roborat, appetentiam excitat, coctionem iuvat, vomitum et lienteriam ac alvi fluorem cohibet. Dosis ab uncia semis ad unam. Conservatur per annum.",
+    "it": "Rinforza stomaco, fegato e visceri, desta l'appetito, aiuta la digestione, ferma vomito e flussi di ventre.",
+    "en": "Strengthens stomach, liver and bowels, rouses appetite, aids digestion, stops vomiting and looseness."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n214 (p. 106).",
+   "notes": "A two-ingredient tutorial recipe.",
+   "form": "conserve (quince paste)"
+  },
+  {
+   "id": "pillole_auree",
+   "la": "Pillulae aureae Nic. Myrepsi (tract. de Pillulis cap. xcvii)",
+   "it": "Pillole auree",
+   "en": "Golden pills",
+   "method": "polverizzare",
+   "parts": [
+    [
+     "aloe",
+     5
+    ],
+    [
+     "scamonea",
+     5
+    ],
+    [
+     "rosa",
+     2
+    ],
+    [
+     "anice",
+     1
+    ],
+    [
+     "finocchio",
+     1
+    ],
+    [
+     "zafferano",
+     1
+    ],
+    [
+     "coloquintida",
+     1
+    ]
+   ],
+   "for": [
+    "stitichezza"
+   ],
+   "bonus": 1.3,
+   "price": 8,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 175",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n283/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n220 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n220/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Pillole Auree di Niccholao. Recip. Aloe, Scamonea preparata, Rose ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Aloes, Diagridii an. drac. quinque",
+    "Rosarum, Sem. Apii an. drac. duas et semis",
+    "Sem. Anisi, Foeniculi an. dra. unam et semis",
+    "Croci, Trochisc. Alahandal, Specierum Hierae an. drac. unam",
+    "Fiat massa cum melle rosato q.s."
+   ],
+   "simplified": "Aloe and scammony with roses, anise, fennel, saffron and colocynth (for the Alhandal troches), massed with rose honey; dropped celery seed.",
+   "game_note": "Made in the game as a powder: the pill mass, bound with a syrup or juice, is left out.",
+   "uses": {
+    "source_text": "Caput purgant, aciem oculorum exacuunt, flatus ventriculi et intestinorum dissolvunt, ac atra molestia alvum detinent (OCR uncertain at the end).",
+    "it": "Purgano il capo, aguzzano la vista, sciolgono le ventosità di stomaco e intestini.",
+    "en": "Purge the head, sharpen the sight, dissolve wind in stomach and bowels."
+   },
+   "toxic": [
+    "aloe",
+    "scamonea",
+    "coloquintida"
+   ],
+   "verified": "Read the OCR of leaf n283 (p. 175).",
+   "notes": "",
+   "form": "pills"
+  },
+  {
+   "id": "pillole_cocchie",
+   "la": "Pillulae Cocciae Rasis (9 ad Almansorem cap. 1)",
+   "it": "Pillole cocchie",
+   "en": "Cochia pills (Rhazes)",
+   "method": "polverizzare",
+   "parts": [
+    [
+     "aloe",
+     6
+    ],
+    [
+     "coloquintida",
+     3
+    ],
+    [
+     "scamonea",
+     2
+    ],
+    [
+     "cannella",
+     1
+    ],
+    [
+     "spigo",
+     4
+    ],
+    [
+     "miele",
+     2
+    ]
+   ],
+   "for": [
+    "stitichezza"
+   ],
+   "bonus": 1.3,
+   "price": 8,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 177",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n285/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n220 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n220/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Pillole Cochie di Rasis. Recip. Spetie di Hiera semp. 3 x, Polpa di Colocynthida ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Specierum Hierae simp. Gal. drac. decem",
+    "Colocynthidos praeparatae, id est Trochisc. Alahandal, drac. tres et scrup. unum",
+    "Diagridii drac. duas et semis",
+    "Turbith, Stoechados an. drac. quinque",
+    "Cum Syrupo de Stoechade fiat massa"
+   ],
+   "simplified": "Hiera species (here aloe with a little cinnamon), colocynth and scammony; French lavender (stoechas) approximated with 'spigo'; turbith dropped; syrup of stoechas replaced by honey.",
+   "game_note": "Made in the game as a powder: the pill mass is left out.",
+   "uses": {
+    "source_text": "Caput magna efficacia purgant, ex eoque ac nervis humores crassos evacuant. Dosis a drac. una ad unam et semis. Ad biennium vis illarum extenditur.",
+    "it": "Purgano con grande efficacia il capo e cavano dal capo e dai nervi gli umori grossi.",
+    "en": "Purge the head very powerfully and draw thick humours from the head and nerves."
+   },
+   "toxic": [
+    "aloe",
+    "coloquintida",
+    "scamonea"
+   ],
+   "verified": "Read the OCR of leaf n285 (p. 177).",
+   "notes": "Missing: turbith; stoechas (Lavandula stoechas, 'stecade') is a different plant from spigo (L. angustifolia).",
+   "form": "pills"
+  },
+  {
+   "id": "diacodion",
+   "la": "Syrupus de Papavere simplex Mesue (Diacodion)",
+   "it": "Diacodio (sciroppo di papavero)",
+   "en": "Diacodion (syrup of poppy heads)",
+   "method": "conservare",
+   "parts": [
+    [
+     "papavero",
+     2
+    ],
+    [
+     "zucchero",
+     3
+    ]
+   ],
+   "for": [
+    "vigilie"
+   ],
+   "bonus": 1.3,
+   "price": 8,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 240",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n348/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Mesuae medici clarissimi Opera, a Joanne Costa medico laudensi nunc recognita et aucta adnotationibus",
+     "author": "Ioannes Mesue (pseudo-Mesue), ed. Giovanni Costa",
+     "place": "Venice (Giunta)",
+     "year": 1568,
+     "page": "fol. 209 per the book's own index ('Diacodion 209.2.C'); archive.org leaf n317",
+     "url": "https://archive.org/details/BIUSante_pharma_res005373/page/n317/mode/1up",
+     "edition_note": "Title page dated 1568 (IA metadata says 1570). BIU Sante copy. Mesue's 'Confectio de Iacur secundum intentionem Galeni', 'et est diacodion purum', with Mondino/Christophorus additions."
+    }
+   ],
+   "original_ingredients": [
+    "Capitum papaveris albi recentium, Capitum papaveris nigri recentium (an. ...; numbers lost in OCR)",
+    "Aquae pluvialis lib. quattuor; coquatur usquequo remaneat lib. una et semis",
+    "Colaturae adde Sacchari, Penidiarum an. unc. sex",
+    "Et fiat syrupus secundum artem"
+   ],
+   "simplified": "Poppy heads boiled in rain water, the strained decoction boiled up with sugar (penidia counted as sugar).",
+   "game_note": "",
+   "uses": {
+    "source_text": "Valet ad Catarrhum, tussim, vomitum sanguinis et vigiliam. [Mesue 1568:] ... est diacodion purum conferens eis quibus ex capite ad pectus et ad pulmonem subtiles catarrhi defluunt, et sunt causa tussis et insomnietatis.",
+    "it": "Per il catarro, la tosse, il vomito di sangue e l'insonnia.",
+    "en": "For catarrh, cough, vomiting of blood and sleeplessness."
+   },
+   "toxic": [
+    "papavero"
+   ],
+   "verified": "Read the OCR of leaf n348 (p. 240) of the 1615 Bologna book and of leaf n317 of Mesue 1568 (start of the recipe: 'Reci. papavera ... aquae sextarium unum, et sit aqua pluvialis').",
+   "notes": "Poppy capsules contain opium alkaloids, hence toxic.",
+   "form": "syrup"
+  },
+  {
+   "id": "sciroppo_violato",
+   "la": "Syrupus infusionis violarum Mesue",
+   "it": "Sciroppo violato",
+   "en": "Syrup of violets",
+   "method": "conservare",
+   "parts": [
+    [
+     "viola",
+     2
+    ],
+    [
+     "zucchero",
+     4
+    ]
+   ],
+   "for": [
+    "tosse",
+    "terzana"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 222",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n330/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n58 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n58/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Siroppo violato semplice, & Siroppo violato solutivo. S'infonde ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Aquae in qua violae sint maceratae lib. quinque",
+    "Coque igni lento cum sacchari clarificati lib. quattuor"
+   ],
+   "simplified": "Complete in essence: water in which violets were steeped (repeatedly), boiled with sugar 5:4.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Febribus acutis, iecinoris et cordis caloribus, asperitati gutturis, morbo laterali, tussique aridae succurrit, alvumque emollit.",
+    "it": "Per febbri acute, calori di fegato e cuore, asprezza della gola, mal di fianco (pleurite), tosse secca; ammorbidisce il ventre.",
+    "en": "For acute fevers, heat of liver and heart, roughness of the throat, pleurisy and dry cough; softens the bowels."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n330 (p. 222).",
+   "notes": "Needs a 'steep' step (violet infusion) before 'preserve'.",
+   "form": "syrup"
+  },
+  {
+   "id": "sciroppo_rosato",
+   "la": "Syrupus infusionis rosarum Mesue",
+   "it": "Sciroppo rosato",
+   "en": "Syrup of roses",
+   "method": "conservare",
+   "parts": [
+    [
+     "rosa",
+     2
+    ],
+    [
+     "zucchero",
+     4
+    ]
+   ],
+   "for": [
+    "flusso",
+    "terzana"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 222",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n330/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Aquae in qua rosae sint maceratae lib. quinque",
+    "Coquas igni lento cum sacchari clarificati lib. quattuor"
+   ],
+   "simplified": "Rose infusion boiled with sugar 5:4.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Valet ad extinguendam sitim in febribus acutis, et ventriculum roborat.",
+    "it": "Spegne la sete nelle febbri acute e rinforza lo stomaco.",
+    "en": "Quenches thirst in acute fevers and strengthens the stomach."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n330 (p. 222).",
+   "notes": "The purging 'Syrupus rosatus solutivus' (infusion made ten times over) follows on the same page.",
+   "form": "syrup"
+  },
+  {
+   "id": "sciroppo_cicoria",
+   "la": "Syrupus Cicorii ex Nicolao Florentino (serm. v, cap. de oppilationibus hepatis)",
+   "it": "Sciroppo di cicoria",
+   "en": "Syrup of chicory",
+   "method": "conservare",
+   "parts": [
+    [
+     "cicoria",
+     3
+    ],
+    [
+     "endivia",
+     3
+    ],
+    [
+     "lattuga",
+     1
+    ],
+    [
+     "liquirizia",
+     1
+    ],
+    [
+     "capelvenere",
+     1
+    ],
+    [
+     "rabarbaro",
+     1
+    ],
+    [
+     "zucchero",
+     8
+    ]
+   ],
+   "for": [
+    "terzana",
+    "renella"
+   ],
+   "bonus": 1.2,
+   "price": 6,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 228-229",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n336/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Endiviae domesticae, silvestris; Cichorii hortensis, silvestris; Cicerbitae; Hepaticae; Lactucae domesticae; Scariolae; Fumiterrae; Lupulorum (an. manip. duos / unum)",
+    "Hordei integri, Halicacabi, Liquiritiae, Asplenii id est ceterach, Cuscutae, Polytrichi, Capilli veneris utriusque (an. ...)",
+    "Radicum Foeniculi, Apii, Asparagi an. uncias duas",
+    "Coque in sufficienti aqua, cola cum saccharo clarificato et rursus colatum percoque in syrupum, confricando in eius libris singulis Rhabarbari electi dra. quattuor panno raro ligati, cum spicae nardi scrupul. quattuor"
+   ],
+   "simplified": "Chicory, endive and lettuce decoction with liquorice and maidenhair, made into syrup with sugar and a bag of rhubarb; dropped the other bitter herbs and roots.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Confert maxime ictero laborantibus, iecoris intemperiem calidam et obstructionem tollit; Splenaticis, Melancholicis, Cachexia affectis, et nephriticis, peculiariter Epilepticis et maxime pueris prodest.",
+    "it": "Giova soprattutto agli itterici; toglie il calore e le ostruzioni del fegato; per milza, malinconici, cachettici, mal di reni; in particolare per epilettici, soprattutto bambini.",
+    "en": "Above all for jaundice; removes heat and obstruction of the liver; for the splenetic, melancholic, cachectic and those with kidney disease; particularly for epileptics, especially children."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaves n336-n337 (pp. 228-229).",
+   "notes": "Missing (minor): fumitory, hops, dodder, asparagus root.",
+   "form": "syrup"
+  },
+  {
+   "id": "ossisaccaro",
+   "la": "Oxysaccharum simplex Nicolai",
+   "it": "Ossisaccaro semplice",
+   "en": "Simple oxysaccharum",
+   "method": "conservare",
+   "parts": [
+    [
+     "zucchero",
+     4
+    ],
+    [
+     "melograno",
+     2
+    ],
+    [
+     "aceto",
+     1
+    ]
+   ],
+   "for": [
+    "terzana",
+    "flusso"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 229",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n337/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Sacchari albi libram unam",
+    "Succi malorum granatorum unc. octo",
+    "Aceti uncias quattuor",
+    "Coquatur cum facilitate ad formam syrupi"
+   ],
+   "simplified": "Complete: sugar, pomegranate juice and vinegar 4:2:1.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Confert ad febres tertianas duplices et ardentes, et est efficax.",
+    "it": "Giova alle febbri terzane doppie e ardenti.",
+    "en": "Good for double tertian and burning fevers."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n337 (p. 229).",
+   "notes": "",
+   "form": "syrup"
+  },
+  {
+   "id": "ossimele",
+   "la": "Oximel simplex Mesue",
+   "it": "Ossimele semplice",
+   "en": "Simple oxymel",
+   "method": "conservare",
+   "parts": [
+    [
+     "miele",
+     2
+    ],
+    [
+     "aceto",
+     1
+    ]
+   ],
+   "for": [],
+   "bonus": 1.2,
+   "price": 3,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 270",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n378/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Mellis despumati lib. duas",
+    "Aceti acerrimi lib. unam",
+    "Aquae fontis lib. quattuor",
+    "Mel cum aqua despumetur, deinde addatur acetum et decoquatur secundum artem"
+   ],
+   "simplified": "Complete (water not counted): honey and sharp vinegar 2:1 boiled down with spring water.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Valet ad humores crassos, lentos et pituitosos in ventriculo et venis existentes incidendos.",
+    "it": "Taglia gli umori grossi, viscosi e flemmatici nello stomaco e nelle vene.",
+    "en": "Cuts thick, sticky, phlegmatic humours in the stomach and veins."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n378.",
+   "notes": "",
+   "form": "oxymel"
+  },
+  {
+   "id": "ossimele_scillitico",
+   "la": "Oximel scylliticum Mesue (simplex)",
+   "it": "Ossimele scillitico",
+   "en": "Oxymel of squill",
+   "method": "conservare",
+   "parts": [
+    [
+     "scilla",
+     1
+    ],
+    [
+     "miele",
+     3
+    ],
+    [
+     "aceto",
+     2
+    ]
+   ],
+   "for": [
+    "catarro"
+   ],
+   "bonus": 1.3,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 271 and 274-275",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n379/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108. Acetum scylliticum Mesue, its base, is on pp. 274-275 (leaves n382-n383)."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Mellis despumati lib. tres",
+    "Aceti scyllitici lib. duas",
+    "Coquantur secundum artem",
+    "[Acetum scylliticum Mes.:] ex laminis scyllae ... siccari in umbra diebus quadraginta ... pro singula lib. ipsarum aceti boni libras octo, in vase vitreato ... sub sole per alios quadraginta dies"
+   ],
+   "simplified": "Honey with squill vinegar 3:2. Squill is MISSING from the ingredient list and must be added (vinegar steeped with dried squill scales) for this recipe to be real.",
+   "game_note": "With squill, which the game sells at the Venetian merchants.",
+   "uses": {
+    "source_text": "Humores crassos, lentos, frigidos, eradicatu difficiles extenuat, incidit, abstergit; ob id epilepticis et asthmaticis plurimum confert; ad vomitum ciendum est efficax.",
+    "it": "Assottiglia, taglia e netta gli umori grossi, viscosi e freddi; giova molto a epilettici e asmatici; provoca il vomito.",
+    "en": "Thins, cuts and cleanses thick, sticky, cold humours; very good for epileptics and asthmatics; effective to provoke vomiting."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaves n379 and n382-n383.",
+   "notes": "Requires 'squill' (missing). Squill is cardiotoxic in excess; flag it toxic if added.",
+   "form": "oxymel"
+  },
+  {
+   "id": "mele_rosato",
+   "la": "Mel Rosatum Mesue cum foliis / Mel Rosatum colatum Mesue",
+   "it": "Mele rosato",
+   "en": "Honey of roses",
+   "method": "conservare",
+   "parts": [
+    [
+     "rosa",
+     1
+    ],
+    [
+     "miele",
+     3
+    ]
+   ],
+   "for": [
+    "flusso"
+   ],
+   "bonus": 1.2,
+   "price": 3,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 267",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n375/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n213 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n213/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Mele rosato colato'"
+    }
+   ],
+   "original_ingredients": [
+    "[cum foliis] Rosarum rub. nondum penitus apertarum lib. duas; Mellis optimi despumati lib. sex; coquantur lento igne secundum artem",
+    "[colatum] Succi Rosarum depurati, Mellis despumati an. partes aequales; decoquantur secundum artem"
+   ],
+   "simplified": "The 'cum foliis' version: red rosebuds boiled in three times their weight of skimmed honey.",
+   "game_note": "",
+   "uses": {
+    "source_text": "[cum foliis] Ventriculum, hepar, ceteraque viscera roborat, et appetentiam excitat. [colatum] Pituitam in partibus nutritoriis concoquit, purgat, coctionemque suo calore modico iuvat.",
+    "it": "Rinforza stomaco, fegato e visceri e desta l'appetito; il colato cuoce e purga la flemma.",
+    "en": "Strengthens stomach, liver and bowels and rouses appetite; the strained kind ripens and purges phlegm."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n375 (p. 267).",
+   "notes": "",
+   "form": "honey"
+  },
+  {
+   "id": "conserva_rose",
+   "la": "Saccharum Rosatum (in the CONSERVAE section)",
+   "it": "Zucchero rosato (conserva di rose)",
+   "en": "Conserve of roses",
+   "method": "conservare",
+   "parts": [
+    [
+     "rosa",
+     1
+    ],
+    [
+     "zucchero",
+     2
+    ]
+   ],
+   "for": [
+    "cuore",
+    "flusso"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 97-98",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n205/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Foliorum Rosarum rubrarum recentium nondum perfectarum, exunguiculatorum, tritorum in mortario lapideo lib. unam",
+    "Duplo saccharo permiscentur, in vase vitreo non tamen omnino repleto reconduntur",
+    "Solique exponuntur per tres menses, quotidie miscendo"
+   ],
+   "simplified": "Complete: pounded red-rose petals with twice their weight of sugar, sunned three months.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Ventriculum et cor, reliquaque viscera refrigerat, ac vapores reprimit; tabidis et sanguinem reiicientibus vetus plurimum confert; sic dysentericis assumptum et iniectum; recens vero lenit alvum et abstergit. Conservatur ad multos annos.",
+    "it": "Rinfresca stomaco, cuore e visceri, reprime i vapori; quello vecchio giova ai tisici e a chi sputa sangue e ai dissenterici; il fresco ammorbidisce il ventre.",
+    "en": "Cools stomach, heart and bowels and checks vapours; when old, very good for consumptives, those spitting blood and the dysenteric; when fresh, it loosens and cleanses the bowels."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaves n205-n206 (pp. 97-98).",
+   "notes": "This is the 'Conserva rosarum' of the brief.",
+   "form": "conserve"
+  },
+  {
+   "id": "conserva_viole",
+   "la": "Saccharum violae",
+   "it": "Zucchero violato (conserva di viole)",
+   "en": "Conserve of violets",
+   "method": "conservare",
+   "parts": [
+    [
+     "viola",
+     1
+    ],
+    [
+     "zucchero",
+     2
+    ]
+   ],
+   "for": [
+    "tosse",
+    "terzana"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 97",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n205/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Florum violarum nigrarum recentium a cauda pediculove et viridi purgatarum, in mortario lapideo tritarum quantum volueris",
+    "Duplo saccharo miscentur, et in vase vitreo reponuntur"
+   ],
+   "simplified": "Complete: pounded violet flowers with twice their weight of sugar.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Fervorem bilis mitigat, sitim extinguit, alvum lenit, Thoracis vitiis calidis, faucium et gutturis asperitati ac siccitati auxiliatur, somnumque conciliat. Ultra annum non conservatur.",
+    "it": "Mitiga il bollore della bile, spegne la sete, ammorbidisce il ventre, giova ai mali caldi del petto e all'asprezza della gola; concilia il sonno.",
+    "en": "Tempers the heat of bile, quenches thirst, loosens the bowels, helps hot complaints of the chest and roughness of the throat; brings sleep."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n205 (p. 97).",
+   "notes": "",
+   "form": "conserve"
+  },
+  {
+   "id": "lohoch_sano",
+   "la": "Loch sanum et expertum",
+   "it": "Looch sano et esperto",
+   "en": "Lohoch sanum (sound and tried linctus)",
+   "method": "conservare",
+   "parts": [
+    [
+     "issopo",
+     2
+    ],
+    [
+     "liquirizia",
+     2
+    ],
+    [
+     "uva_passa",
+     2
+    ],
+    [
+     "fieno_greco",
+     1
+    ],
+    [
+     "capelvenere",
+     1
+    ],
+    [
+     "anice",
+     1
+    ],
+    [
+     "mandorle",
+     1
+    ],
+    [
+     "zucchero",
+     8
+    ]
+   ],
+   "for": [
+    "catarro"
+   ],
+   "bonus": 1.3,
+   "price": 6,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 310-311",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n418/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n139 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n139/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Loch sano, & esperto di Mesue. Rec. Cinnamomo, Hysopo ana onc. s., Gl[ycyrrhiza] ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Cinnamomi?, Hyssopi sicci, Liquiritiae (an. ...)",
+    "Zizipha, Sebesten (an. num. triginta)",
+    "Uvarum passarum purgatarum, Ficuum passarum siccarum (an. unc. duas, per OCR)",
+    "Dactylorum pinguium; Foenugraeci drac. quinque",
+    "Adianthi albi manip. unum",
+    "Sem. Anisi, Foeniculi, Lini, Ireos, Calaminthes (an. ...)",
+    "Coque omnia in aquae lib. quattuor ad medietatis consumptionem, colatum coque cum Penidiorum lib. duabus ad mellis crassitudinem",
+    "Tum adde Nucleorum pineorum depilatorum dra. quinque; Amygd. dulcium mundatarum, Succi liquiritiae, Tragacanthi, Gummi arabici an. drac. tres; Amyli, Ireos drac. duas",
+    "Misce omnia probe, donec album fiat medicamentum"
+   ],
+   "simplified": "Hyssop, liquorice, raisins, fenugreek, maidenhair and anise boiled down and thickened with sugar (penidia), almonds stirred in at the end; dropped jujubes, sebesten, figs, dates, pine nuts, gums and starch.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Valet ad tussim, raucedinem a frigore vel pituita crassa thorace aut pulmone comprehensa. Eius aetas extenditur usque ad sex menses.",
+    "it": "Per la tosse e la raucedine da freddo o da flemma grossa nel petto o nel polmone; dura sei mesi.",
+    "en": "For cough and hoarseness from cold or thick phlegm lodged in chest or lungs; keeps six months."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaves n418-n419 (pp. 310-311).",
+   "notes": "Missing: jujubes (Ziziphus jujuba), sebesten (Cordia myxa), dried figs (Ficus carica), dates, pine kernels (Pinus pinea), tragacanth, gum arabic.",
+   "form": "lohoch (linctus)"
+  },
+  {
+   "id": "diamoron",
+   "la": "Diamoron Galeni",
+   "it": "Diamoron di Galeno",
+   "en": "Galen's diamoron (rob of mulberries)",
+   "method": "conservare",
+   "parts": [
+    [
+     "gelso",
+     2
+    ],
+    [
+     "miele",
+     1
+    ]
+   ],
+   "for": [
+    "tosse"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 273",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n381/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n111 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n111/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Diamoron di Galeno. Recip. Sugho di More Gelse lib. v, Mele lib. i'"
+    }
+   ],
+   "original_ingredients": [
+    "Succi Mororum lib. quinque",
+    "Mellis lib. unam",
+    "Coque secundum artem",
+    "[Diamoron Nicolai, same page:] Succi mororum celsi lib. ..., Succi mororum rubi lib. unam, Mellis optimi despum. lib. semis, Sapae unc. tres"
+   ],
+   "simplified": "Mulberry juice (MISSING from the list) boiled with a fifth of its weight of honey; 'vino' stands in for the sapa of Nicolaus' version. Not playable until mulberry is added.",
+   "game_note": "With mulberries, the formula's base, which the research could not map at first.",
+   "uses": {
+    "source_text": "Valet ad apostema faucium et gutturis cum ardore, et ubi sit suspitio Anginae futurae. [Nicolai:] Valet ad id quod Diamoron Galeni, sed valentius.",
+    "it": "Per gli ascessi della gola e delle fauci con ardore, e quando si teme l'angina.",
+    "en": "For hot swellings of the throat and fauces, and when quinsy threatens."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n381 (p. 273) and the Ricettario 1556 heading.",
+   "notes": "Missing (essential): black mulberry (Morus nigra), and for Nicolaus' version blackberry (Rubus fruticosus).",
+   "form": "rob (thickened juice)"
+  },
+  {
+   "id": "diacarion",
+   "la": "Rob Nucum Galeni et Mesue, quod dicitur Diacaryon",
+   "it": "Diacarion (rob di noci)",
+   "en": "Diacaryon (rob of green walnut husks)",
+   "method": "conservare",
+   "parts": [
+    [
+     "noce",
+     3
+    ],
+    [
+     "miele",
+     2
+    ]
+   ],
+   "for": [],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 274",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n382/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Succi Corticum iuglandium lib. quattuor",
+    "Mellis optimi lib. duas",
+    "Coquantur secundum artem"
+   ],
+   "simplified": "Complete: juice of green walnut husks boiled with half its weight of honey.",
+   "game_note": "More honey than read, for the game's 40% of honey or sugar.",
+   "uses": {
+    "source_text": "Valet ad Catarrhum subtilem et acutum a capite ad pectus descendentem, et ad anginam et omne apostema sanguineum.",
+    "it": "Per il catarro sottile e acuto che scende dal capo al petto, per l'angina e ogni ascesso sanguigno.",
+    "en": "For thin sharp catarrh descending from head to chest, for quinsy and every sanguine swelling."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n382 (p. 274).",
+   "notes": "",
+   "form": "rob (thickened juice)"
+  },
+  {
+   "id": "unguento_rosato",
+   "la": "Unguentum rosatum Mesue",
+   "it": "Unguento rosato",
+   "en": "Mesue's ointment of roses",
+   "method": "unguento",
+   "parts": [
+    [
+     "sugna",
+     4
+    ],
+    [
+     "rosa",
+     3
+    ]
+   ],
+   "for": [
+    "dolor_capo"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 420-421",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n528/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n272 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n272/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Unguento Rosato di Mesue. Recip. Sugna di Porco fresca lib. i, Lava in acqua ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Axungiae porcinae recentis quantitatem quam volueris, lavetur novies in aqua calida et tantundem cum aqua frigida",
+    "Teratur cum ea Rosarum rubearum aequum pondus; dimittantur marcescere per dies septem; coquantur in duplici vase et percolentur",
+    "Rursus tantundem rosarum ... per alios dies septem marcescere",
+    "Tunc affundatur succi rosarum pars dimidia, olei amygdalarum dulcium recentis pars sexta, et rursus coquatur donec succus evanescat",
+    "Quod si parum opii in aqua rosarum soluti inter decoquendum iniiciatur, fit efficacius, praesertim ad insomniae levamen"
+   ],
+   "simplified": "Red roses twice macerated in washed lard (LARD IS MISSING from the list: 6 parts) with rose juice and a sixth part of sweet-almond oil. The source allows a little opium dissolved in rose water as an optional, stronger sleep-bringing variant (not included).",
+   "game_note": "Lard and roses, as the formula has them.",
+   "uses": {
+    "source_text": "Phlegmonas, erysipelata, herpetas sedat; cephalalgiam calidam, ventriculi et iecoris calidam intemperiem mitigat. Renum ardoribus, haemorrhoidum inflammationi utile. Si ultra annum servetur, cave ne rancidum fiat.",
+    "it": "Calma flemmoni, risipola, erpeti; mitiga il mal di capo caldo e il calore di stomaco e fegato; per l'ardore dei reni e le emorroidi infiammate.",
+    "en": "Soothes phlegmons, erysipelas and herpes; tempers hot headache and hot distemper of stomach and liver; good for burning of the kidneys and inflamed haemorrhoids."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaves n528-n529 (pp. 420-421).",
+   "notes": "Missing (essential): pork lard (axungia porcina, 'sugna di porco', Sus scrofa domesticus). If opium is used, add it to toxic.",
+   "form": "ointment"
+  },
+  {
+   "id": "populeon",
+   "la": "Unguentum Populeon Nicolai",
+   "it": "Unguento populeon",
+   "en": "Populeon (poplar-bud ointment)",
+   "method": "unguento",
+   "parts": [
+    [
+     "pioppo",
+     2
+    ],
+    [
+     "sugna",
+     4
+    ],
+    [
+     "giusquiamo",
+     1
+    ],
+    [
+     "solatro",
+     1
+    ],
+    [
+     "papavero",
+     1
+    ],
+    [
+     "viola",
+     1
+    ]
+   ],
+   "for": [
+    "dolor_capo",
+    "vigilie",
+    "rogna"
+   ],
+   "bonus": 1.2,
+   "price": 6,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 414-415",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n522/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n280 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n280/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Unguento Populeon di Niccholao. Re. Occhi d'Albero colti di Marzo lib. i.s., Sugna ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Oculorum Populi arboris recentium lib. una et semis",
+    "Axungiae porcinae praeparatae lib. duas; oculi populi contundantur et macerentur in axungia donec sequentes herbae colligi queant aestate",
+    "Foliorum papaveris agrestis, Foliorum Mandragorae, Cimarum rubi tenerrimarum, Foliorum Hyoscyami, Solatri, Vermicularis id est Sempervivi minoris, Lactucae, Sempervivi maioris, Bardanae id est Lappae maioris, Violariae, Scatuncelli id est umbilici veneris, an. unc. tres",
+    "Herbae contundantur et misceantur oculis populi et axungiae per decem dies; deinde coquantur super lento igne in vini odorati sufficienti quantitate donec vinum consumatur; postea coletur et exprimatur"
+   ],
+   "simplified": "The cooling and narcotic herbs (field poppy, mandrake, henbane, nightshade, lettuce, violet) cooked in wine; poplar buds (6 parts) and lard (8 parts) are MISSING and essential.",
+   "game_note": "Poplar buds and lard, with a few of its cooling (and poisonous) leaves.",
+   "uses": {
+    "source_text": "Contra nimium calorem valet, et temporibus illitum somnum conciliat. Durat per biennium.",
+    "it": "Contro il troppo calore; unto alle tempie concilia il sonno.",
+    "en": "Against excessive heat; rubbed on the temples it brings sleep."
+   },
+   "toxic": [
+    "mandragora",
+    "giusquiamo",
+    "solatro"
+   ],
+   "verified": "Read the OCR of leaves n522-n523 (pp. 414-415).",
+   "notes": "'Solatrum' here is most likely Solanum nigrum (garden nightshade), not Atropa belladonna; the game's 'solatro' (solatro mortale) is a fair stand-in. Missing (essential): poplar buds (Populus nigra, 'occhi di pioppo', oculi populi), lard; minor: bramble tips, houseleek, burdock, navelwort.",
+   "form": "ointment"
+  },
+  {
+   "id": "egiziaco",
+   "la": "Unguentum Aegyptiacum Mesue",
+   "it": "Unguento egiziaco",
+   "en": "Egyptian ointment",
+   "method": "unguento",
+   "parts": [
+    [
+     "verderame",
+     5
+    ],
+    [
+     "miele",
+     14
+    ],
+    [
+     "aceto",
+     7
+    ]
+   ],
+   "for": [
+    "ferite"
+   ],
+   "bonus": 1.3,
+   "price": 6,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 413",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n521/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n284 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n284/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Unguento Aegiptiaco secondo Mesue. Recip. Verderame 3 v, Mele 3 xiiii, Aceto ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Floris aeris unc. quinque",
+    "Mellis unc. quattuordecim",
+    "Aceti acris unc. septem",
+    "Coquantur omnia simul, donec fiat unguentum spissum"
+   ],
+   "simplified": "Complete: verdigris, honey and sharp vinegar 5:14:7 boiled thick.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Confert ad ulcera antiqua et fistulosa, saniem abstergendo, carnem excrescentem absumendo, et emortuam vehementer exsiccando, et incipientes gangrenas firmat. Durat per biennium.",
+    "it": "Per le piaghe vecchie e fistolose: netta la marcia, consuma la carne cresciuta e secca la morta; ferma le cancrene incipienti.",
+    "en": "For old and fistulous ulcers: cleans away pus, eats proud flesh, dries dead flesh, and stops beginning gangrene."
+   },
+   "toxic": [
+    "verderame"
+   ],
+   "verified": "Read the OCR of leaf n521 (p. 413); same quantities in the Ricettario 1556.",
+   "notes": "External use only.",
+   "form": "ointment"
+  },
+  {
+   "id": "diachylon",
+   "la": "Diachylon Mesue (simplex, 'secondo la prima descrittione')",
+   "it": "Diachilon (diaquilon) di Mesue",
+   "en": "Mesue's diachylon plaster",
+   "method": "unguento",
+   "parts": [
+    [
+     "litargirio",
+     3
+    ],
+    [
+     "olio",
+     6
+    ],
+    [
+     "fieno_greco",
+     1
+    ],
+    [
+     "lino",
+     1
+    ],
+    [
+     "altea",
+     1
+    ]
+   ],
+   "for": [
+    "ferite",
+    "gotta"
+   ],
+   "bonus": 1.3,
+   "price": 6,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+    "author": "Collegio de' medici di Firenze",
+    "place": "Venice (Vincenzo Valgrisi)",
+    "year": 1556,
+    "page": "f. 157 (archive.org leaves n295-n296)",
+    "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n295/mode/1up",
+    "edition_note": "Venetian 1556 printing of the Florentine Ricettario text. The folio number 157 is printed at the head of the page."
+   },
+   "other_sources": [
+    {
+     "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+     "author": "Collegium Medicorum Bononiensium",
+     "place": "Bologna",
+     "year": 1615,
+     "page": "pp. 464-465",
+     "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n572/mode/1up",
+     "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108. 'Ceratum Diachylon magnum descriptione filii Zachariae ex Mes.' and 'Diachylon parvum Mes.'"
+    }
+   ],
+   "original_ingredients": [
+    "Mucillagine di fien greco, di lin seme, d'althea ana onc. ...",
+    "Lithargyro onc. i.s.",
+    "Olio vecchio onc. iii",
+    "Pesta il Lithargyro sottilmente & mescola con l'olio, & cuoci a fuoco lento rimenando sempre, & quando e incorporato leva da fuoco & lascia freddare; dipoi aggiugni le Mucellagini & tieni a fuoco sempre rimenando tanto che sia cotto",
+    "Alcuni aggiungono Giaggiuolo [cioè Ireos] polverizzato; ... volendolo fare con Gomme aggiugni Galbano, Ammoniaco, Serapino",
+    "[Bologna 1615, Diachylon magnum:] Lithargyrii lib. unam; Olei irini, chamomelini, anethini an. unc. octo; Mucilaginis sem. lini, foenugraeci, ficuum pinguium, passularum, succi ireos, succi scillae, glutinis piscium an. drac. duodecim et semis; Terebinthinae unc. tres; Resinae pini, Cerae citrinae an. unc. duas"
+   ],
+   "simplified": "Complete simple version: litharge cooked into old olive oil, then mucilages of fenugreek, linseed and marshmallow root.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Not stated in the passages read (Ricettario 1556 gives only the making; Bologna 1615 says of the great diachylon only 'Idem praestat quod superius, sed valentius', referring to an emollient cerate for hard swellings).",
+    "it": "Empiastro emolliente e maturativo per durezze, gonfiori e ascessi (uso noto, non letto nella fonte).",
+    "en": "Emollient, ripening plaster for hard swellings, tumours and abscesses (standard use, not read in the source)."
+   },
+   "toxic": [
+    "litargirio"
+   ],
+   "verified": "Read the OCR of Ricettario 1556 leaves n295-n296 (f. 157) and Bologna 1615 leaves n572-n574. Uses are secondhand.",
+   "notes": "Lead plaster; external use only.",
+   "form": "plaster (cerate)"
+  },
+  {
+   "id": "olio_iperico",
+   "la": "Oleum Hyperici simplex",
+   "it": "Olio d'iperico",
+   "en": "Oil of St John's wort",
+   "method": "unguento",
+   "parts": [
+    [
+     "iperico",
+     3
+    ],
+    [
+     "vino",
+     2
+    ],
+    [
+     "trementina",
+     1
+    ],
+    [
+     "olio",
+     2
+    ]
+   ],
+   "for": [
+    "ferite"
+   ],
+   "bonus": 1.3,
+   "price": 6,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 371-372",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n479/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108. A compound oil of hypericum follows on p. 372 (leaf n480)."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Summitatum hyperici iam maturescentis unc. tres; macerentur in vino odorifero diebus tribus; bulliant deinde in vase duplici obturato orificio; postea exprime",
+    "Recentis hyperici par pondus iniice, et iterum macera et coque et exprime; idem etiam tertio; si vinum minuetur adde illius nonnihil",
+    "Postea Terebinthinae unc. tres, Olei veteris clari unc. sex; coquantur in duplici vase ad consumptionem vini, postea exprime et a sedimento purgatum oleum repone"
+   ],
+   "simplified": "Complete: hypericum tops steeped and boiled three times in fragrant wine, then cooked with turpentine and old oil until the wine is gone.",
+   "game_note": "Oils are made in the game with ointments and plasters.",
+   "uses": {
+    "source_text": "Vulnera grandia glutinat.",
+    "it": "Salda le ferite grandi.",
+    "en": "Closes (glues together) large wounds."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaves n479-n480 (pp. 371-372).",
+   "notes": "",
+   "form": "oil"
+  },
+  {
+   "id": "olio_rosato",
+   "la": "Oleum rosaceum commune",
+   "it": "Olio rosato",
+   "en": "Oil of roses",
+   "method": "unguento",
+   "parts": [
+    [
+     "olio",
+     4
+    ],
+    [
+     "rosa",
+     3
+    ]
+   ],
+   "for": [
+    "dolor_capo"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 380",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n488/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n256 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n256/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Olio Rosato completo di Mesue. Recip. Olio d'Uliue mature ...'"
+    }
+   ],
+   "original_ingredients": [
+    "Olei communis lib. quattuor",
+    "Rosarum rubearum purgatarum unc. sexdecim",
+    "Macera et insola per octo dies; rosas exemptas bene exprime atque alias impone, ut supra, atque ita tertio fac; cola et serva"
+   ],
+   "simplified": "Complete: olive oil sunned three times over with fresh red roses (1 lb of roses to 4 lb of oil each time).",
+   "game_note": "Oils are made in the game with ointments and plasters.",
+   "uses": {
+    "source_text": "Refrigerat, adstringit, inflammationibus praesidio est, aestuantem ventriculum restinguit, erosiones intestinorum clysteribus inditum, et dolores dentium si eo colluamur tollit.",
+    "it": "Rinfresca e stringe; aiuta nelle infiammazioni, spegne l'ardore dello stomaco, per clistere giova alle erosioni delle budella, e sciacquato toglie il dolore dei denti.",
+    "en": "Cools and binds; helps inflammations, quenches a burning stomach, in clysters helps erosions of the bowel, and as a mouthwash takes away toothache."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n488 (p. 380).",
+   "notes": "Mesue's 'Oleum rosatum completum' follows on the same page.",
+   "form": "oil"
+  },
+  {
+   "id": "olio_violato",
+   "la": "Oleum violaceum",
+   "it": "Olio violato",
+   "en": "Oil of violets",
+   "method": "unguento",
+   "parts": [
+    [
+     "olio",
+     4
+    ],
+    [
+     "viola",
+     3
+    ]
+   ],
+   "for": [
+    "dolor_capo"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "p. 382",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n490/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Fit ex floribus violarum et oleo omphacino, ut rosaceum"
+   ],
+   "simplified": "Violets steeped in oil (omphacine oil of unripe olives in the source) the same way as oil of roses.",
+   "game_note": "Oils are made in the game with ointments and plasters.",
+   "uses": {
+    "source_text": "Refrigerat, inflammationum fervoribus utile; pleuriticos iuvat, arteriam asperam pulmonisque et thoracis partes lenit.",
+    "it": "Rinfresca; utile nel bollore delle infiammazioni; aiuta i pleuritici e lenisce la gola, il polmone e il petto.",
+    "en": "Cools; useful in the heat of inflammations; helps pleurisy and soothes the windpipe, lungs and chest."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n490 (p. 382).",
+   "notes": "",
+   "form": "oil"
+  },
+  {
+   "id": "trocisci_vipera",
+   "la": "Trochisci de Vipera",
+   "it": "Trocisci di vipera (pastelli di tiro)",
+   "en": "Viper troches",
+   "method": "polverizzare",
+   "parts": [
+    [
+     "vipera",
+     8
+    ],
+    [
+     "sale",
+     1
+    ],
+    [
+     "noce_moscata",
+     1
+    ]
+   ],
+   "for": [
+    "veleno"
+   ],
+   "bonus": 1.5,
+   "price": 15,
+   "public": null,
+   "reputation": 15,
+   "source": {
+    "title": "Antidotarium Bononien[se] medic. collegii diligenter emendatum et auctum",
+    "author": "Collegium Medicorum Bononiensium",
+    "place": "Bologna",
+    "year": 1615,
+    "page": "pp. 275-276",
+    "url": "https://archive.org/details/BIUSante_pharma_res011035/page/n383/mode/1up",
+    "edition_note": "1615 Bologna edition (Victorius Benatius) of the Collegio dei Medici's antidotary, the revised descendant of the Antidotarii Bononiensis epitome (Bologna, Giovanni Rossi, 1574). Approbations in the volume are dated 1606 and 1615. The 1574 edition is digitised at AMS Historica (https://amshistorica.unibo.it/128) but the viewer was behind a bot check and could not be read, so the formula is taken from this later edition. Printed page = archive.org leaf - 108."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Carnis viperinae cum anetho, sale et aqua coctae unc. octo",
+    "Panis triticei purissimi biscocti triti et subtilissime cribrati unc. duas",
+    "Formentur trochisci et inungantur cum oleo nucis moschatae, siccenturque in loco umbroso, libero, vento septentrionali perflato"
+   ],
+   "simplified": "Viper flesh boiled with dill and salt, bound with fine twice-baked wheat bread (MISSING), rolled into troches and anointed with oil of nutmeg.",
+   "game_note": "Made in the game as a powder; the troches' bread and dill are left out.",
+   "uses": {
+    "source_text": "Quibusdam morbis morsibusque viperarum et febribus pestilentibus sunt efficaces; modus autem quo debeant praeparari et quomodo digno scatur vipera est in capite de theriaca. Dosis a scrup. uno ad tres. ... qui tamen ingrediuntur Theriacam, quo recentiores eo meliores.",
+    "it": "Contro i morsi di vipera e le febbri pestilenti; entrano nella teriaca, e quanto più freschi tanto migliori.",
+    "en": "Effective against viper bites and pestilential fevers; they go into theriac, the fresher the better."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaves n383-n384 (pp. 275-276).",
+   "notes": "public=true because the troches were made as part of the public theriac composition (secondhand). Missing: dill (Anethum graveolens, 'aneto'), bread / wheat flour.",
+   "form": "trochisci"
+  },
+  {
+   "id": "diascordio",
+   "la": "Diascordium (Diascordion Fracastorii)",
+   "it": "Diascordio del Fracastoro",
+   "en": "Fracastoro's diascordium",
+   "method": "mescolare",
+   "parts": [
+    [
+     "scordio",
+     3
+    ],
+    [
+     "bolo",
+     3
+    ],
+    [
+     "dittamo",
+     1
+    ],
+    [
+     "tormentilla",
+     1
+    ],
+    [
+     "bistorta",
+     1
+    ],
+    [
+     "cannella",
+     1
+    ],
+    [
+     "oppio",
+     1
+    ],
+    [
+     "genziana",
+     1
+    ],
+    [
+     "miele",
+     20
+    ]
+   ],
+   "for": [
+    "flusso",
+    "pestilenza"
+   ],
+   "bonus": 2,
+   "price": 22,
+   "public": null,
+   "reputation": 15,
+   "source": {
+    "title": "De sympathia et antipathia rerum liber unus; De contagione et contagiosis morbis et curatione libri tres",
+    "author": "Girolamo Fracastoro",
+    "place": "Venice (heirs of Lucantonio Giunta)",
+    "year": 1546,
+    "page": "f. 98r (Liber III, cap. 7, at the end); archive.org leaf n138",
+    "url": "https://archive.org/details/bub_gb_VDVxfA1py5QC/page/n138/mode/1up",
+    "edition_note": "First edition, Google-digitised copy on Internet Archive (Google Books id VDVxfA1py5QC)."
+   },
+   "other_sources": [
+    {
+     "title": "De sympathia et antipathia rerum liber unus; De contagione et contagiosis morbis et curatione libri tres",
+     "author": "Girolamo Fracastoro",
+     "place": "Venice (heirs of Lucantonio Giunta)",
+     "year": 1546,
+     "page": "f. 97 (leaf n136): 'Utile quoque est et iam expertum Diascordium antidotum, quod composuimus non solum conservationis sed et curationis gratia'",
+     "url": "https://archive.org/details/bub_gb_VDVxfA1py5QC/page/n136/mode/1up",
+     "edition_note": "First edition, Google-digitised copy on Internet Archive (Google Books id VDVxfA1py5QC)."
+    }
+   ],
+   "original_ingredients": [
+    "Cinnamomi, casiae ligneae an. unc. s.",
+    "Scordii unc. i.",
+    "Dictami cretici, tormentillae, bistortae an. unc. s.",
+    "Galbani, gummi an. unc. s.",
+    "Opii drach. i.s.",
+    "Styracis drach. iiii.",
+    "Acetosae drach. i.s.",
+    "Gentianae unc. s.",
+    "Boli armenii unc. i.s.",
+    "Terrae sigillatae unc. s.",
+    "Piperis longi, zinziberis an. drach. ii.",
+    "Mellis albi despumati lib. ii.s.",
+    "Vini aromatici lib. s.",
+    "Zucchari rosati lib. i. m[isce]"
+   ],
+   "simplified": "Armenian bole with dittany, tormentil, bistort, cinnamon, opium and gentian in honey (rose sugar and aromatic wine merged into it); scordium itself is MISSING and is the namesake ingredient.",
+   "game_note": "With scordium, the plant it is named after.",
+   "uses": {
+    "source_text": "[In the cure of pestilent fevers:] ego ... non aliud maius remedium excogitare scio quam hoc, quod habet succi lujulae unc. ij, succi citri unc. i, Diascordii nostri drach. i, specierum cordialium e gemmis scrup. ij, aceti unc. i ... [f. 97:] Utile quoque est et iam expertum Diascordium antidotum, quod composuimus non solum conservationis sed et curationis gratia.",
+    "it": "Antidoto contro le febbri pestilenti e il contagio, per preservare e per curare.",
+    "en": "Antidote against pestilential (contagious) fevers, both to preserve from and to cure them."
+   },
+   "toxic": [
+    "oppio"
+   ],
+   "verified": "Read the formula on the page image of f. 98r (leaf n138) of the 1546 first edition.",
+   "notes": "Missing (essential): scordium (water germander, Teucrium scordium, 'scordio'). Also gum arabic.",
+   "form": "electuary (opiate)"
+  },
+  {
+   "id": "acqua_vite",
+   "la": "Aqua vitae (acqua vite)",
+   "it": "Acqua vite",
+   "en": "Aqua vitae (distilled wine spirit)",
+   "method": "distillare",
+   "parts": [
+    [
+     "vino",
+     1
+    ]
+   ],
+   "for": [
+    "cuore"
+   ],
+   "bonus": 1.2,
+   "price": 6,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "I discorsi di M. Pietro Andrea Matthioli ... nelli sei libri di Pedacio Dioscoride Anazarbeo della materia medicinale",
+    "author": "Pietro Andrea Mattioli",
+    "place": "Venice (Vincenzo Valgrisi)",
+    "year": 1568,
+    "page": "p. 1382 (Book V, on wines); archive.org leaf n1563",
+    "url": "https://archive.org/details/gri_33125014246561/page/n1563/mode/1up",
+    "edition_note": "Getty Research Institute copy on Internet Archive. Page number checked on the page image."
+   },
+   "other_sources": [
+    {
+     "title": "I discorsi di M. Pietro Andrea Matthioli ... nelli sei libri di Pedacio Dioscoride Anazarbeo della materia medicinale",
+     "author": "Pietro Andrea Mattioli",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1568,
+     "page": "Del modo di distillare le acque, appended treatise (leaves n1711-n1720)",
+     "url": "https://archive.org/details/gri_33125014246561/page/n1715/mode/1up",
+     "edition_note": "Getty Research Institute copy on Internet Archive. Describes the copper 'vescica' with its cooling barrel 'con cui si fa communemente l'acqua uite'."
+    }
+   ],
+   "original_ingredients": [
+    "Fassi del vino l'acqua vite per lambicco ... facendosi con quella diligenza che vi si richiede d'ottimo vino"
+   ],
+   "simplified": "Complete: the best wine distilled in the alembic.",
+   "game_note": "",
+   "uses": {
+    "source_text": "cosi chiamata per le maravigliose virtu sue, le quali ha per conservatione della vita dell'huomo ... conserva nel suo vigore il calor naturale, rigenera & vivifica gli spiriti vitali, scalda lo stomaco, conforta il cervello, acuisce l'intelletto, chiarifica la vista, & ripara la memoria ... vale mirabilmente ne i dolori ventosi dello stomaco & del corpo, nelle vertigini, nel mal caduco, nell'apoplessia, nella melancholia, nella paralisia ... nel tremore & battimento del cuore, & nelle sincopi, beendosene ogni giorno un cucchiaro la mattina a digiuno.",
+    "it": "Conserva il calore naturale e gli spiriti, scalda lo stomaco, conforta il cervello, acuisce l'intelletto e la vista, ripara la memoria; per ventosità, vertigini, epilessia, apoplessia, malinconia, paralisi, tremore e batticuore, svenimenti: un cucchiaio a digiuno.",
+    "en": "Preserves natural heat and the spirits, warms the stomach, comforts the brain, sharpens wit and sight, restores memory; for wind, vertigo, epilepsy, apoplexy, melancholy, palsy, trembling and palpitation, fainting: a spoonful each morning fasting."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n1563 and checked the page number 1382 on the image.",
+   "notes": "",
+   "form": "spirit"
+  },
+  {
+   "id": "quinta_essenza",
+   "la": "Quinta essentia (del Matthioli)",
+   "it": "Quinta essenza del Mattioli",
+   "en": "Mattioli's quintessence (compound aqua vitae)",
+   "method": "distillare",
+   "parts": [
+    [
+     "vino",
+     12
+    ],
+    [
+     "cannella",
+     1
+    ],
+    [
+     "zenzero",
+     1
+    ],
+    [
+     "garofani",
+     1
+    ],
+    [
+     "noce_moscata",
+     1
+    ],
+    [
+     "angelica",
+     1
+    ],
+    [
+     "rosmarino",
+     1
+    ],
+    [
+     "salvia",
+     1
+    ]
+   ],
+   "for": [
+    "cuore",
+    "stomaco",
+    "malinconia"
+   ],
+   "bonus": 1.5,
+   "price": 18,
+   "public": null,
+   "reputation": 20,
+   "source": {
+    "title": "I discorsi di M. Pietro Andrea Matthioli ... nelli sei libri di Pedacio Dioscoride Anazarbeo della materia medicinale",
+    "author": "Pietro Andrea Mattioli",
+    "place": "Venice (Vincenzo Valgrisi)",
+    "year": 1568,
+    "page": "p. 1382; archive.org leaf n1563",
+    "url": "https://archive.org/details/gri_33125014246561/page/n1563/mode/1up",
+    "edition_note": "Getty Research Institute copy on Internet Archive. "
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Cinnamomo un'oncia; Gengevo dramme quattro; di tutti i sandali di ciascuno dramme ...; Garofani, galanga, noci moscade di ciascuna dramme due e meza; Macis, Cubebe d'ambedue una dramma; Cardamomo maggiore e minore, seme di nigella di ciascuno tre dramme; Zedoaria mez'oncia",
+    "seme di anisi, di finocchio dolce, di pastinaca salvatica di ciascuno dramma una e mezza; radici d'Angelica, di Gariofillata, di Regolitia, di calamo aromatico, di Valeriana minore, foglie di sclarea, di Thimo, di Calamento, di pulegio, di menta, di serpillo, di maiorana di ciascuna dramme due",
+    "rose rosse, fiori di salvia, di Betonica, di Rosmarino, di stecade, di Buglossa di ciascuno una dramma e meza; corteccia di Cedro tre dramme",
+    "spetie di Diambra, d'Aromatico rosado, di Diamosco dolce, di Diamargariton, di Diarhodon, di lettovario di gemme di ciascuno tre dramme",
+    "Fassi di tutto polvere, la quale si mette in macera con libre dodici d'acqua di vita ellettissima ... per quindici giorni continui, & poi si fa lambiccare in bagno",
+    "Mettesi poi nell'acqua lambiccata di Sandalo odorato ... due dramme, & di Mosco & Ambra legati in tela rara ... di ciascuno uno scropolo, & di Giulebbo rosado chiaro una libra"
+   ],
+   "simplified": "Spices and herbs steeped 15 days in aqua vitae (here: wine, distilled twice) and distilled in the water bath; dropped the sandal, musk, ambergris and the compound species.",
+   "game_note": "",
+   "uses": {
+    "source_text": "& cosi diventa ella Antidoto valorosissimo per tutte le cose predette. Imperoche non solamente beuta, ma sbruffata nella faccia ritorna in se gli epilettici, le donne suffocate dalla madrice, & coloro che tramortiscono. Restituisce la loquella perduta, & ritiene in vita ... coloro che muoiono ...",
+    "it": "Antidoto potentissimo per tutti i mali dell'acqua vite; bevuta o spruzzata in faccia fa rinvenire epilettici, donne soffocate dalla matrice e svenuti; rende la parola perduta.",
+    "en": "A most powerful antidote for all the ills aqua vitae treats; drunk or sprayed in the face it revives epileptics, women with 'suffocation of the womb' and the fainting; restores lost speech."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of leaf n1563 (p. 1382); a few quantities are uncertain in OCR.",
+   "notes": "An apothecary's prestige product; late-game distillation recipe.",
+   "form": "compound spirit"
+  },
+  {
+   "id": "acqua_cannella",
+   "la": "Aqua cinnamomi",
+   "it": "Acqua di cannella",
+   "en": "Cinnamon water",
+   "method": "distillare",
+   "parts": [
+    [
+     "cannella",
+     1
+    ],
+    [
+     "acqua_rose",
+     4
+    ]
+   ],
+   "for": [
+    "cuore",
+    "stomaco"
+   ],
+   "bonus": 1.3,
+   "price": 9,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium speciale",
+    "author": "Johann Jacob Wecker",
+    "place": "Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius)",
+    "year": 1574,
+    "page": "pp. 157-158 (lib. II, De aquis distillatis calefacientibus cor); archive.org leaves n169-n170",
+    "url": "https://archive.org/details/antidotariumspe00weckgoog/page/n169/mode/1up",
+    "edition_note": "Internet Archive metadata gives 1574 (first edition year of the Antidotarium speciale, Basel, Episcopius), but this copy's dedication is signed by Wecker's widow Anna Keller, so the scanned printing is posthumous (after 1586, probably 1588). Treat as late 16th-century."
+   },
+   "other_sources": [
+    {
+     "title": "I discorsi di M. Pietro Andrea Matthioli ... nelli sei libri di Pedacio Dioscoride Anazarbeo della materia medicinale",
+     "author": "Pietro Andrea Mattioli",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1568,
+     "page": "Tavola de' rimedii, 'Del Matthiolo': 'Acqua di Cinnamomo distillata beuta' (stupor, paralysis of the tongue, bad breath); archive.org leaves n87 and n95",
+     "url": "https://archive.org/details/gri_33125014246561/page/n87/mode/1up",
+     "edition_note": "Getty Research Institute copy on Internet Archive. Index of remedies only, no recipe."
+    }
+   ],
+   "original_ingredients": [
+    "Cinnamomum crasse contundimus, deinde in aqua fontana, vel cotoneorum, vel rosarum maceretur ... per diem vel noctem, et in aquae calentis vapore vel balneo Mariae distillatur",
+    "[Crato's variant:] cinnamomum ... vapore aquae bullientis [humefactum] contundatur et fiat quasi pasta quaedam, et simul cum impresso liquore ... infundatur in alembicum ... sed quanto minus aquae affuderis, tanto habebis praestantiorem aquam cinnamomi"
+   ],
+   "simplified": "Bruised cinnamon macerated a day and a night in rose water (or spring or quince water) and distilled in the water bath.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Egregie reficit vires. [Mattioli 1568, index:] Acqua di Cinnamomo distillata beuta (allo stupore); tenuta in bocca (alla paralisia della lingua); beuta (al puzzore della bocca).",
+    "it": "Ristora egregiamente le forze; per lo stupore, la paralisi della lingua e il fiato cattivo.",
+    "en": "Restores strength excellently; for stupor, paralysis of the tongue and bad breath."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of Wecker leaves n169-n170 (pp. 157-158) and Mattioli 1568 index entries (leaves n87, n95). OCR is noisy; the maceration time is uncertain.",
+   "notes": "Wecker copy is a posthumous printing (see edition_note).",
+   "form": "distilled water"
+  },
+  {
+   "id": "acqua_assenzio",
+   "la": "Aqua absinthii",
+   "it": "Acqua d'assenzio",
+   "en": "Wormwood water",
+   "method": "distillare",
+   "parts": [
+    [
+     "assenzio",
+     3
+    ],
+    [
+     "vino",
+     1
+    ]
+   ],
+   "for": [
+    "stomaco",
+    "vermi"
+   ],
+   "bonus": 1.2,
+   "price": 6,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium speciale",
+    "author": "Johann Jacob Wecker",
+    "place": "Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius)",
+    "year": 1574,
+    "page": "p. 158 (De aquis calfacientibus stomachum); archive.org leaf n170",
+    "url": "https://archive.org/details/antidotariumspe00weckgoog/page/n170/mode/1up",
+    "edition_note": "Internet Archive metadata gives 1574 (first edition year of the Antidotarium speciale, Basel, Episcopius), but this copy's dedication is signed by Wecker's widow Anna Keller, so the scanned printing is posthumous (after 1586, probably 1588). Treat as late 16th-century."
+   },
+   "other_sources": [
+    {
+     "title": "I discorsi di M. Pietro Andrea Matthioli ... nelli sei libri di Pedacio Dioscoride Anazarbeo della materia medicinale",
+     "author": "Pietro Andrea Mattioli",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1568,
+     "page": "Del modo di distillare le acque (appended treatise), leaf n1712: on 'l'acqua dell'Assenzo' turning sweet when made in lead stills",
+     "url": "https://archive.org/details/gri_33125014246561/page/n1712/mode/1up",
+     "edition_note": "Getty Research Institute copy on Internet Archive. "
+    }
+   ],
+   "original_ingredients": [
+    "Absinthium circa finem Maii collige, contunde, atque in vini pauca quantitate macera per duos vel tres dies; deinde in aquae ferventis vapore destilla, vel per se absque vino distilla, et conserva"
+   ],
+   "simplified": "Complete: bruised wormwood soaked two or three days in a little wine, then distilled in the steam bath.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Ventriculum excalefacit ac roborat, eius concoctionem iuvat, vomitum compescit, vermes in ventriculo et intestinis necat, ... dolorem mitigat ... [Rubeus:] stomachi et iecinoris infarctus mediocriter expedit, quod in venis biliosum est per urinas expurgat, iuvat arquatos, menses morantes ciet.",
+    "it": "Scalda e rinforza lo stomaco, aiuta la digestione, ferma il vomito, uccide i vermi; libera stomaco e fegato, giova agli itterici, provoca i mestrui.",
+    "en": "Warms and strengthens the stomach, aids digestion, stops vomiting, kills worms; clears stomach and liver, helps jaundice, brings on delayed courses."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of Wecker leaf n170 (p. 158).",
+   "notes": "",
+   "form": "distilled water"
+  },
+  {
+   "id": "acqua_piantaggine",
+   "la": "Aqua plantaginis",
+   "it": "Acqua di piantaggine",
+   "en": "Plantain water",
+   "method": "distillare",
+   "parts": [
+    [
+     "piantaggine",
+     1
+    ]
+   ],
+   "for": [
+    "flusso"
+   ],
+   "bonus": 1.2,
+   "price": 4,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium speciale",
+    "author": "Johann Jacob Wecker",
+    "place": "Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius)",
+    "year": 1574,
+    "page": "p. 156 (De aquis refrigerantibus renes et vesicam); archive.org leaf n168",
+    "url": "https://archive.org/details/antidotariumspe00weckgoog/page/n168/mode/1up",
+    "edition_note": "Internet Archive metadata gives 1574 (first edition year of the Antidotarium speciale, Basel, Episcopius), but this copy's dedication is signed by Wecker's widow Anna Keller, so the scanned printing is posthumous (after 1586, probably 1588). Treat as late 16th-century."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Plantago, sive maior sive minor, mense Maio in balneo Mariae distillanda est; postea per aliquot dies ad solem posita, conservanda ad annos duos"
+   ],
+   "simplified": "Complete: plantain leaves distilled in the water bath in May, then sunned a few days.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Phthisicis, hydropicis, dysentericis confert; quartanae medetur; ulcera renum curat.",
+    "it": "Giova a tisici, idropici, dissenterici; cura la quartana e le piaghe dei reni.",
+    "en": "Good for consumptives, the dropsical and dysenteric; cures quartan fever and ulcers of the kidneys."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of Wecker leaf n168 (p. 156).",
+   "notes": "",
+   "form": "distilled water"
+  },
+  {
+   "id": "acqua_betonica",
+   "la": "Aqua betonicae",
+   "it": "Acqua di bettonica",
+   "en": "Betony water",
+   "method": "distillare",
+   "parts": [
+    [
+     "betonica",
+     1
+    ]
+   ],
+   "for": [
+    "catarro"
+   ],
+   "bonus": 1.2,
+   "price": 6,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium speciale",
+    "author": "Johann Jacob Wecker",
+    "place": "Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius)",
+    "year": 1574,
+    "page": "p. 157 (De aquis distillatis calefacientibus caput); archive.org leaf n169",
+    "url": "https://archive.org/details/antidotariumspe00weckgoog/page/n169/mode/1up",
+    "edition_note": "Internet Archive metadata gives 1574 (first edition year of the Antidotarium speciale, Basel, Episcopius), but this copy's dedication is signed by Wecker's widow Anna Keller, so the scanned printing is posthumous (after 1586, probably 1588). Treat as late 16th-century."
+   },
+   "other_sources": [],
+   "original_ingredients": [
+    "Betonica circa finem Maii est distillanda in balneo vel vase duplici; deinde vase vitreo servatur per annum"
+   ],
+   "simplified": "Complete: betony distilled in the water bath at the end of May.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Capitis dolorem aufert, memoriam roborat, vertiginem et quartanam curat, sudorem provocat.",
+    "it": "Toglie il mal di capo, rinforza la memoria, cura vertigine e quartana, fa sudare.",
+    "en": "Takes away headache, strengthens memory, cures vertigo and quartan fever, brings on sweat."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of Wecker leaf n169 (p. 157); OCR noisy but legible.",
+   "notes": "",
+   "form": "distilled water"
+  },
+  {
+   "id": "aceto_rosato",
+   "la": "Acetum rosaceum (Medici Colonienses)",
+   "it": "Aceto rosato",
+   "en": "Rose vinegar",
+   "method": "infondere",
+   "parts": [
+    [
+     "rosa",
+     1
+    ],
+    [
+     "aceto",
+     8
+    ]
+   ],
+   "for": [
+    "dolor_capo"
+   ],
+   "bonus": 1.2,
+   "price": 3,
+   "public": null,
+   "reputation": null,
+   "source": {
+    "title": "Antidotarium speciale",
+    "author": "Johann Jacob Wecker",
+    "place": "Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius)",
+    "year": 1574,
+    "page": "p. 208 (De acetis medicatis); archive.org leaf n220",
+    "url": "https://archive.org/details/antidotariumspe00weckgoog/page/n220/mode/1up",
+    "edition_note": "Internet Archive metadata gives 1574 (first edition year of the Antidotarium speciale, Basel, Episcopius), but this copy's dedication is signed by Wecker's widow Anna Keller, so the scanned printing is posthumous (after 1586, probably 1588). Treat as late 16th-century."
+   },
+   "other_sources": [
+    {
+     "title": "Ricettario utilissimo et molto necessario a tutti gli spetiali (Ricettario Fiorentino)",
+     "author": "Collegio de' medici di Firenze",
+     "place": "Venice (Vincenzo Valgrisi)",
+     "year": 1556,
+     "page": "archive.org leaf n297 (12mo, foliated; folio number not legible in OCR)",
+     "url": "https://archive.org/details/hin-wel-all-00000666-001/page/n297/mode/1up",
+     "edition_note": "Venetian 1556 printing of the Florentine Ricettario text (Wellcome Library catalogues it as 'Ricettario Fiorentino. 1556'). Seen in OCR: 'Aceto rosato di Malvagia' used as an ingredient in a compound"
+    }
+   ],
+   "original_ingredients": [
+    "Rosarum rubrarum mediae maturitatis, praesectis et abiectis unguibus ... in umbra extra solem ad triduum aut quatriduum expansarum et exsiccatarum lib. 1",
+    "Aceti sextarios octo",
+    "Insolentur diebus quadraginta; deinde reponantur, vel (quod melius est) abiectis foliis corruptis, acetum coletur ac reponatur"
+   ],
+   "simplified": "Complete: shade-dried red rose petals sunned forty days in vinegar.",
+   "game_note": "",
+   "uses": {
+    "source_text": "Not stated in the passage read (Wecker gives only the making, and lists acetum salviatum, sambucatum, rosmarinatum (anthosatum), lavendulae and caryophyllatum as made the same way).",
+    "it": "Rinfrescante e astringente, per il mal di capo caldo e come base di altre composizioni (uso noto, non letto nella fonte).",
+    "en": "Cooling and astringent, for hot headache and as a base for other compounds (standard use, not read in the source)."
+   },
+   "toxic": [],
+   "verified": "Read the OCR of Wecker leaf n220 (p. 208). Uses secondhand.",
+   "notes": "The same page gives sage, elder-flower, rosemary and lavender vinegars made 'ad formam et exemplum aceti rosati': easy variants (salvia, sambuco, rosmarino, spigo).",
+   "form": "medicated vinegar"
+  }
+ ]
+}

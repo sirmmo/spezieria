@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Spezieria: icon</title>
+<style>html, body { margin: 0; background: transparent; } #i { display: block; }</style></head>
+<body><div id="i"></div>
+<script type="module">
+import { albarello } from '../../js/art.js';
+window.draw = (size, mask) => {
+  const jar = albarello('icon', '', 'spezia', { w: 64 }).replace(/<svg[^>]*>/, '').replace('</svg>', '');
+  const k = mask ? 0.62 : 0.8;
+  document.getElementById('i').innerHTML = `<svg viewBox="0 0 512 512" width="${size}" height="${size}">
+    <rect width="512" height="512" rx="${mask ? 0 : 110}" fill="#3a2416"/>
+    <circle cx="256" cy="256" r="${mask ? 190 : 220}" fill="#f3e8cf"/>
+    <g transform="translate(${256 - 32 * 4.6 * k} ${256 - 48 * 4.6 * k}) scale(${4.6 * k})">${jar}</g></svg>`;
+};
+window.draw(512, 0);
+document.body.dataset.ready = '1';
+</script></body></html>

@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Spezieria",
+  "short_name": "Spezieria",
+  "description": "Una bottega di speziale nella Bologna del 1570: semplici, droghe di Venezia, ricette vere dell'Antidotario bolognese.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#3a2416",
+  "theme_color": "#3a2416",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

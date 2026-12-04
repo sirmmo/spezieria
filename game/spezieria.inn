@@ -1,0 +1,430 @@
+# Spezieria: an apothecary's shop in Bologna around 1570, on the OpenInn engine (its workshop
+# blocks: see OpenInn's docs/RULES.md, "The workshop").
+#
+# The shop's rules: the Galenic qualities and the virtues, the techniques, the equipment, the garden
+# of simples, the cabinet of naturalia, the apprentices, the College's inspections and the
+# customers. The ingredients (ingredients.inn), the markets and the gathering sites (trade.inn) and
+# the recipes (recipes.inn) are written by tools/build-game.py from data/; the date and the length
+# of a game are in the scenario's file (inn-*.inn, one per game: the page loads one of them).
+#
+# This is a game about historical practice, not medical advice. Several of these substances are
+# toxic, and the game treats them as such.
+
+# ---------- Galen's qualities: hot and cold, dry and moist, in four degrees ----------
+
+axis caldo
+    name Caldo e freddo
+    poles freddo caldo
+    range 4
+end
+
+axis secco
+    name Secco e umido
+    poles umido secco
+    range 4
+end
+
+# ---------- virtues: what a simple does (the game's grouping of the period's "facultates") ----------
+
+virtue purga
+    name Purgativa
+end
+
+virtue pettorale
+    name Pettorale
+end
+
+virtue cordiale
+    name Cordiale
+end
+
+virtue sonnifero
+    name Sonnifera e lenitiva
+end
+
+virtue astringente
+    name Astringente
+end
+
+virtue vulnerario
+    name Vulneraria
+end
+
+virtue alessifarmaco
+    name Contro i veleni
+end
+
+virtue stomatico
+    name Stomatica
+end
+
+virtue diuretico
+    name Diuretica
+end
+
+virtue vermifugo
+    name Contro i vermi
+end
+
+virtue emolliente
+    name Emolliente
+end
+
+virtue rarita
+    name Rarità
+end
+
+# ---------- the house ----------
+
+room bottega
+    name Bottega
+    colour 8a5a2b
+    text La bottega sulla strada, sotto il portico: il banco, gli scaffali di albarelli.
+end
+
+room laboratorio
+    name Laboratorio
+    colour 6b4a2f
+    text La stanza dietro: i mortai, il fornello, gli alambicchi.
+end
+
+room orto
+    name Orto dei semplici
+    cost 15
+    colour 5d7a3a
+    text Un orto dei semplici dietro la casa, un'aiuola alla volta.
+end
+
+room studio
+    name Studio
+    cost 25
+    colour 4a3b5c
+    text Una stanza per un gabinetto di naturalia, come li tengono i dotti.
+end
+
+phase mattina
+    name Mattina
+    build
+end
+
+phase giorno
+    name La bottega è aperta
+    length 90
+    open
+    night
+    arrive 0.04 per Reputazione 0.0004
+end
+
+# ---------- equipment ----------
+
+unit banco
+    name Banco
+    in bottega
+    cost 0
+    text Il banco, dove si servono i clienti.
+end
+
+unit scaffale
+    name Scaffale di albarelli
+    in bottega laboratorio
+    cost 12
+    text Scaffali di vasi di maiolica: una bottega si giudica dai suoi vasi.
+end
+
+unit armadio
+    name Armadio dei veleni
+    in bottega laboratorio
+    cost 20
+    locks 6
+    text Un armadio sotto chiave per i veleni: ne tiene sei.
+end
+
+unit mortaio
+    name Mortaio di pietra
+    in laboratorio
+    cost 6
+    text Un mortaio di pietra col suo pestello.
+end
+
+unit mortaio_bronzo
+    name Mortaio di bronzo
+    in laboratorio
+    cost 45
+    if global Reputazione atLeast 10
+    text Un mortaio di bronzo fuso: pesta più fine.
+end
+
+unit fornello
+    name Fornello
+    in laboratorio
+    cost 15
+    text Un fornello per decotti, sciroppi e unguenti.
+end
+
+unit alambicco
+    name Alambicco
+    in laboratorio
+    cost 35
+    text Un alambicco di vetro sul fuoco, per le acque stillate.
+end
+
+unit lambicco
+    name Lambicco di rame a bagnomaria
+    in laboratorio
+    cost 120
+    if global Reputazione atLeast 25
+    text Un lambicco di rame a bagnomaria: fuoco più dolce, acque più pure.
+end
+
+# ---------- the garden of simples ----------
+
+unit aiuola_rose
+    name Aiuola di rose
+    in orto
+    cost 10
+    grows rosa 2 season primavera
+    grows rosa 1 season estate
+end
+
+unit aiuola_viole
+    name Aiuola di viole
+    in orto
+    cost 8
+    grows viola 2 season primavera
+end
+
+unit aiuola_salvia
+    name Aiuola di salvia e rosmarino
+    in orto
+    cost 8
+    grows salvia 1 season primavera estate autunno
+    grows rosmarino 1 season primavera estate autunno inverno
+end
+
+unit aiuola_ruta
+    name Aiuola di ruta
+    in orto
+    cost 8
+    grows ruta 1 season estate autunno
+end
+
+unit aiuola_camomilla
+    name Aiuola di camomilla
+    in orto
+    cost 8
+    grows camomilla 2 season primavera estate
+end
+
+unit aiuola_menta
+    name Aiuola di menta e melissa
+    in orto
+    cost 8
+    grows menta 1 season primavera estate
+    grows melissa 1 season estate
+end
+
+unit aiuola_papaveri
+    name Aiuola di papaveri
+    in orto
+    cost 10
+    grows papavero 1 season estate
+end
+
+unit aiuola_finocchio
+    name Aiuola di finocchio e coriandolo
+    in orto
+    cost 8
+    grows finocchio 1 season estate autunno
+    grows coriandolo 1 season estate
+end
+
+unit aiuola_lattuga
+    name Aiuola di lattuga e porcellana
+    in orto
+    cost 6
+    grows lattuga 2 season primavera estate
+    grows portulaca 1 season estate
+end
+
+unit aiuola_borragine
+    name Aiuola di borragine
+    in orto
+    cost 6
+    grows borragine 2 season primavera estate
+end
+
+# ---------- the cabinet of naturalia (a nod to Aldrovandi's museum) ----------
+
+unit coccodrillo
+    name Coccodrillo impagliato
+    in studio bottega
+    cost 60
+    if global Reputazione atLeast 15
+    text Il coccodrillo impagliato appeso al soffitto: l'insegna di una bottega dotta.
+end
+
+unit alicorno
+    name Corno di alicorno
+    in studio
+    cost 120
+    if global Reputazione atLeast 30
+    text Un corno d'alicorno, venduto per tale; in verità un dente di narvalo, come già qualcuno sospettava.
+end
+
+unit nautilo
+    name Conchiglia di nautilo
+    in studio
+    cost 50
+    if global Reputazione atLeast 15
+    text Una conchiglia di nautilo, madreperlacea, dalle Indie.
+end
+
+unit corallo_ramo
+    name Ramo di corallo
+    in studio
+    cost 40
+    if global Reputazione atLeast 10
+    text Un ramo di corallo rosso del Mediterraneo.
+end
+
+unit pesce_istrice
+    name Pesce istrice
+    in studio
+    cost 45
+    if global Reputazione atLeast 20
+    text Un pesce istrice seccato, tutto aculei.
+end
+
+unit giardino_secco
+    name Giardino secco
+    in studio
+    cost 30
+    if global Reputazione atLeast 20
+    text Un giardino secco: piante seccate, pressate e incollate sulla carta, come le teneva Aldrovandi.
+end
+
+# ---------- staff ----------
+
+staff garzone
+    name Garzone
+    global Garzoni
+    cost 20
+    wage 1
+    max 2
+    time 3
+    if global Reputazione atLeast 5
+    text Un garzone: pesta, spazza, fa commissioni e va per erbe sui colli.
+end
+
+staff lavorante
+    name Giovane di bottega
+    global Lavoranti
+    cost 60
+    wage 3
+    max 1
+    time 6
+    if global Reputazione atLeast 30
+    text Un giovane di bottega, formato altrove, a cui si possono affidare gli alambicchi.
+end
+
+# ---------- the techniques ----------
+
+technique polverizzare
+    name Pestare nel mortaio
+    at mortaio 1
+    at mortaio_bronzo 1.2
+    time 1
+    strength 0.9
+    keeps 30
+    yield 2
+    form Polvere
+    text Polveri e specie, pestate e setacciate.
+end
+
+technique infondere
+    name Infondere e cuocere
+    at fornello 1
+    time 1
+    strength 0.85
+    keeps 12
+    yield 2
+    form Decotto
+    text Infusi e decotti in acqua o vino: presto fatti, presto guasti.
+end
+
+technique distillare
+    name Distillare
+    at alambicco 1
+    at lambicco 1.25
+    time 3
+    strength 1.1
+    toxic 0.8
+    keeps 48
+    yield 0.5
+    form Acqua stillata
+    text Acque stillate: poche dosi, che si conservano a lungo.
+end
+
+technique mescolare
+    name Mescolare con miele o zucchero
+    at mortaio 1
+    at mortaio_bronzo 1.15
+    time 2
+    needs miele,zucchero 0.3
+    keeps 72
+    yield 1
+    form Elettuario
+    text Elettuari, confezioni e oppiate: polveri legate col miele o con lo zucchero.
+end
+
+technique conservare
+    name Conservare nello zucchero
+    at fornello 1
+    time 2
+    needs zucchero,miele 0.4
+    strength 0.95
+    keeps 48
+    yield 2
+    form Sciroppo
+    text Sciroppi, conserve, mieli e ossimeli: conservati nello zucchero o nel miele.
+end
+
+technique unguento
+    name Fare unguenti e cerotti
+    at fornello 1
+    time 2
+    needs cera,olio,trementina,sugna,miele 0.3
+    toxic 0.3
+    keeps 48
+    yield 2
+    form Unguento
+    text Oli, unguenti e cerotti, con cera, olio, sugna, trementina o miele: per la pelle, così un veleno vi nuoce meno.
+end
+
+# ---------- the College of Physicians ----------
+
+inspection collegio
+    name La visita del Collegio dei Medici
+    every 20
+    first 8
+    fine false 40
+    fine spoiled 8
+    fine unlocked 25
+    detect 0.85
+    praise 2
+    shame 1.5
+    text I protomedici e i visitatori del Collegio esaminano le droghe della bottega.
+end
+
+workshop bottega
+    time Ore 6
+    assay 1
+    markup 3
+    harm 5
+    death 25
+    lethal 2
+    inquiry collegio
+    cured 0.6
+    simple 0.8
+    year Anno
+end

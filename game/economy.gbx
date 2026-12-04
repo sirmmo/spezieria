@@ -1,0 +1,39 @@
+# Spezieria's GlassBox rules. The cabinet of naturalia draws the curious while the shop is open:
+# every piece in it adds a little to the shop's reputation through the day (these rules only run
+# in the open phase, which is the only one with ticks).
+
+unitRule marvel_crocodile
+    appliesTo coccodrillo
+    rate 30
+    global Reputazione out 0.06
+end
+
+unitRule marvel_unicorn
+    appliesTo alicorno
+    rate 30
+    global Reputazione out 0.12
+end
+
+unitRule marvel_nautilus
+    appliesTo nautilo
+    rate 30
+    global Reputazione out 0.05
+end
+
+unitRule marvel_coral
+    appliesTo corallo_ramo
+    rate 30
+    global Reputazione out 0.04
+end
+
+unitRule marvel_fish
+    appliesTo pesce_istrice
+    rate 30
+    global Reputazione out 0.05
+end
+
+unitRule marvel_herbarium
+    appliesTo giardino_secco
+    rate 30
+    global Reputazione out 0.05
+end

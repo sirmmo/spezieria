@@ -1,0 +1,408 @@
+# The customers and what they come in with. Each ailment is read the way the period read it:
+# a distemper (an excess of a humour, so hot or cold, dry or moist, in degrees) that a remedy
+# should answer with its contrary, and the virtues it calls for. The readings are the game's
+# simplification of Galenic practice; what customers say is in i18n/*.json.
+
+ailment catarro
+    name Catarro
+    quality caldo -1.5
+    quality secco -1.5
+    wants pettorale 0.6
+    season inverno 4
+    season autunno 2
+    season primavera 1
+end
+
+ailment tosse
+    name Tosse secca
+    quality caldo 1
+    quality secco 1.5
+    wants pettorale 0.8
+    season inverno 3
+    season autunno 1
+    season primavera 1
+end
+
+ailment terzana
+    name Febbre terzana
+    quality caldo 1.5
+    quality secco 0.5
+    season estate 4
+    season primavera 1
+    season autunno 1
+end
+
+ailment quartana
+    name Febbre quartana
+    quality caldo -1.5
+    quality secco 1
+    wants purga 1.2
+    season autunno 3
+    season inverno 1
+end
+
+ailment malinconia
+    name Malinconia
+    quality caldo -1.5
+    wants cordiale 1.2
+    season autunno 2
+    season inverno 2
+    season primavera 1
+end
+
+ailment flusso
+    name Flusso di ventre
+    quality caldo 1
+    quality secco -1.5
+    wants astringente 1.2
+    season estate 4
+    season autunno 1
+end
+
+ailment stitichezza
+    name Ventre stitico
+    quality caldo -1
+    quality secco -1
+    wants purga 1.2
+    weight 1
+end
+
+ailment stomaco
+    name Stomaco freddo
+    quality caldo -1.5
+    quality secco -1
+    wants stomatico 1
+    season inverno 2
+    season autunno 2
+    season primavera 1
+    season estate 1
+end
+
+ailment dolor_capo
+    name Dolor di capo
+    quality caldo 1.5
+    season estate 3
+    season primavera 1
+    season autunno 1
+    season inverno 1
+end
+
+ailment vigilie
+    name Vigilie
+    quality caldo 1.5
+    quality secco 0.5
+    wants sonnifero 1.2
+    weight 1
+end
+
+ailment ferite
+    name Ferite
+    quality secco -1.5
+    wants vulnerario 0.5
+    weight 1.5
+end
+
+ailment rogna
+    name Rogna
+    quality caldo 1.5
+    quality secco 0.5
+    wants emolliente 0.5
+    season estate 2
+    season primavera 1
+    season autunno 1
+end
+
+ailment renella
+    name Renella
+    quality caldo 1.5
+    quality secco -0.5
+    wants diuretico 0.8
+    weight 1
+end
+
+ailment vermi
+    name Vermi
+    quality caldo -1
+    quality secco -2
+    wants vermifugo 1
+    season estate 2
+    season autunno 2
+    season primavera 1
+end
+
+ailment mal_denti
+    name Mal di denti
+    quality caldo 1.5
+    wants sonnifero 1
+    weight 1
+end
+
+ailment cuore
+    name Debolezza di cuore
+    quality caldo -0.5
+    quality secco -1
+    wants cordiale 1.2
+    weight 1
+    if global Reputazione atLeast 10
+end
+
+# Venoms and pestilence work "by their whole substance", as the period held, not by their
+# qualities: only a remedy against poisons answers them.
+ailment veleno
+    name Morso di vipera
+    quality any
+    wants alessifarmaco 1.5
+    season estate 3
+    season primavera 1
+    if global Reputazione atLeast 15
+end
+
+ailment pestilenza
+    name Febbre pestilenziale
+    quality any
+    wants alessifarmaco 1.5
+    season estate 2
+    season autunno 1
+    if global Reputazione atLeast 25
+end
+
+ailment gotta
+    name Gotta
+    quality caldo -1
+    quality secco -1.5
+    season inverno 3
+    season autunno 1
+end
+
+ailment colica
+    name Colica
+    quality caldo -1
+    quality secco -1
+    wants stomatico 0.6
+    wants sonnifero 0.6
+    weight 1
+end
+
+# A request rather than an ailment: a rarity for a collector's museum.
+ailment rarita
+    name Una rarità per il museo
+    quality any
+    wants rarita 2
+    weight 1
+end
+
+# ---------- the customers ----------
+
+guest popolano
+    name Popolano
+    weight 5
+    purse 3 12
+    stay 400 400
+    patience 70
+    tolerance 1
+    ailment catarro 3
+    ailment tosse 2
+    ailment terzana 2
+    ailment quartana 1
+    ailment flusso 2
+    ailment stitichezza 1
+    ailment stomaco 2
+    ailment dolor_capo 2
+    ailment ferite 2
+    ailment rogna 2
+    ailment mal_denti 2
+    ailment colica 1
+    ailment veleno 1
+    ailment pestilenza 1
+    prescription 0.15
+end
+
+guest artigiano
+    name Artigiano
+    weight 3
+    purse 8 25
+    stay 400 400
+    patience 60
+    tolerance 1.1
+    ailment ferite 3
+    ailment catarro 2
+    ailment tosse 2
+    ailment stomaco 2
+    ailment renella 1
+    ailment gotta 1
+    ailment colica 1
+    ailment dolor_capo 1
+    ailment terzana 1
+    ailment veleno 1
+    prescription 0.25
+end
+
+guest contadino
+    name Contadino del contado
+    weight 2
+    purse 2 8
+    stay 400 400
+    patience 80
+    tolerance 1.2
+    ailment ferite 2
+    ailment flusso 2
+    ailment vermi 1
+    ailment terzana 2
+    ailment quartana 2
+    ailment veleno 2
+    ailment rogna 1
+    prescription 0.05
+end
+
+guest madre
+    name Madre col bambino
+    weight 2
+    purse 3 10
+    stay 400 400
+    patience 50
+    tolerance 0.4
+    ailment vermi 4
+    ailment tosse 2
+    ailment flusso 2
+    ailment catarro 2
+    ailment terzana 1
+    prescription 0.2
+end
+
+guest vecchio
+    name Vecchio
+    weight 2
+    purse 4 16
+    stay 400 400
+    patience 70
+    tolerance 0.7
+    ailment catarro 3
+    ailment gotta 3
+    ailment renella 2
+    ailment stomaco 2
+    ailment vigilie 2
+    ailment cuore 2
+    ailment malinconia 1
+    prescription 0.3
+end
+
+guest frate
+    name Frate
+    weight 1
+    purse 1 5
+    stay 400 400
+    patience 90
+    tolerance 1
+    ailment catarro 2
+    ailment stomaco 2
+    ailment malinconia 1
+    ailment colica 1
+    ailment rogna 1
+    prescription 0.1
+end
+
+guest studente
+    name Studente dello Studio
+    weight 2
+    purse 5 20
+    stay 400 400
+    patience 50
+    tolerance 1.1
+    ailment dolor_capo 2
+    ailment vigilie 2
+    ailment malinconia 2
+    ailment terzana 1
+    ailment rogna 1
+    ailment stitichezza 1
+    prescription 0.2
+end
+
+guest mercante
+    name Mercante
+    weight 2
+    purse 20 60
+    stay 400 400
+    patience 45
+    tolerance 1
+    ailment stomaco 2
+    ailment colica 2
+    ailment gotta 2
+    ailment stitichezza 2
+    ailment cuore 1
+    ailment vigilie 1
+    ailment terzana 1
+    prescription 0.35
+    if global Reputazione atLeast 8
+end
+
+guest gentildonna
+    name Gentildonna
+    weight 1.5
+    purse 40 120
+    stay 400 400
+    patience 45
+    tolerance 0.9
+    ailment malinconia 3
+    ailment cuore 3
+    ailment dolor_capo 2
+    ailment vigilie 2
+    ailment stomaco 1
+    prescription 0.5
+    if global Reputazione atLeast 20
+end
+
+guest servo_medico
+    name Servitore di un medico
+    weight 1.5
+    purse 15 50
+    stay 400 400
+    patience 60
+    tolerance 1
+    ailment terzana 2
+    ailment quartana 2
+    ailment pestilenza 1
+    ailment cuore 1
+    ailment catarro 1
+    ailment veleno 1
+    ailment stitichezza 2
+    prescription 1
+    if global Reputazione atLeast 12
+end
+
+guest curioso
+    name Gentiluomo curioso
+    weight 0.6
+    purse 30 90
+    stay 400 400
+    patience 50
+    tolerance 1
+    ailment rarita 1
+    if global Reputazione atLeast 30
+end
+
+# Two famous Bolognese, once each (see README, "History"): Ulisse Aldrovandi, who bought rarities
+# for his museum from apothecaries and merchants, and Gaspare Tagliacozzi, the surgeon, who in
+# 1567-1570 oversaw the apothecaries of the hospital of Santa Maria della Morte.
+guest aldrovandi
+    name Ulisse Aldrovandi
+    weight 0.5
+    once
+    purse 120 120
+    stay 400 400
+    patience 120
+    tolerance 1
+    ailment rarita 1
+    if global Reputazione atLeast 40
+end
+
+guest tagliacozzi
+    name Gaspare Tagliacozzi
+    weight 0.5
+    once
+    purse 60 60
+    stay 400 400
+    patience 120
+    tolerance 1
+    ailment ferite 1
+    if global Reputazione atLeast 15
+end

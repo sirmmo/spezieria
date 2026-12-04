@@ -1,0 +1,149 @@
+id,qid,how
+rosa,Q157668,taxon P225: Rosa gallica
+viola,Q108684,taxon P225: Viola odorata
+malva,Q156835,taxon P225: Malva sylvestris
+altea,Q158496,taxon P225: Althaea officinalis
+camomilla,Q28437,taxon P225: Matricaria chamomilla
+ruta,Q25062,taxon P225: Ruta graveolens
+salvia,Q1111359,taxon P225: Salvia officinalis
+rosmarino,Q102240169,taxon P225: Salvia rosmarinus
+spigo,Q42081,taxon P225: Lavandula angustifolia
+menta,Q160114,taxon P225: Mentha spicata
+melissa,Q148396,taxon P225: Melissa officinalis
+issopo,Q137931,taxon P225: Hyssopus officinalis
+timo,Q148668,taxon P225: Thymus vulgaris
+origano,Q134283,taxon P225: Origanum vulgare
+assenzio,Q25686,taxon P225: Artemisia absinthium
+artemisia,Q26663,taxon P225: Artemisia vulgaris
+betonica,Q21872006,taxon P225: Betonica officinalis
+centaurea,Q156870,taxon P225: Centaurium erythraea
+genziana,Q158572,taxon P225: Gentiana lutea
+iperico,Q158289,taxon P225: Hypericum perforatum
+piantaggine,Q157154,taxon P225: Plantago major
+ortica,Q155909,taxon P225: Urtica dioica
+finocchio,Q43511,taxon P225: Foeniculum vulgare
+anice,Q28692,taxon P225: Pimpinella anisum
+coriandolo,Q41611,taxon P225: Coriandrum sativum
+cumino,Q132624,taxon P225: Cuminum cyminum
+papavero,Q131584,taxon P225: Papaver somniferum
+rosolaccio,Q130201,taxon P225: Papaver rhoeas
+giusquiamo,Q161058,taxon P225: Hyoscyamus niger
+mandragora,Q545550,taxon P225: Mandragora officinarum
+solatro,Q156091,"manual: Atropa belladonna (P225 spelled ""Atropa bella-donna"")"
+cicuta,Q218041,taxon P225: Conium maculatum
+elleboro_nero,Q147834,taxon P225: Helleborus niger
+elleboro_bianco,Q157547,taxon P225: Veratrum album
+aconito,Q159218,taxon P225: Aconitum napellus
+cicoria,Q2544599,taxon P225: Cichorium intybus
+tarassaco,Q131219,taxon P225: Taraxacum officinale
+borragine,Q147075,taxon P225: Borago officinalis
+buglossa,Q157577,taxon P225: Anchusa officinalis
+lattuga,Q83193,taxon P225: Lactuca sativa
+portulaca,Q158015,taxon P225: Portulaca oleracea
+endivia,Q178547,taxon P225: Cichorium endivia
+acetosa,Q26297,taxon P225: Rumex acetosa
+capelvenere,Q4678994,taxon P225: Adiantum capillus-veneris
+scolopendria,Q1130272,taxon P225: Asplenium scolopendrium
+polipodio,Q743883,taxon P225: Polypodium vulgare
+felce,Q322994,taxon P225: Dryopteris filix-mas
+sambuco,Q22701,taxon P225: Sambucus nigra
+ebbio,Q158515,taxon P225: Sambucus ebulus
+ginepro,Q26325,taxon P225: Juniperus communis
+alloro,Q26006,taxon P225: Laurus nobilis
+mirto,Q6122027,taxon P225: Myrtus communis
+olio,Q93165,"manual: olive oil (the product), not the tree Olea europaea"
+mandorle,Q15545507,taxon P225: Prunus amygdalus
+cotogna,Q43300,taxon P225: Cydonia oblonga
+melograno,Q13188,taxon P225: Punica granatum
+cedro,Q150064,taxon P225: Citrus medica
+noce,Q46871,taxon P225: Juglans regia
+uva_passa,Q13186,"manual: raisin, dried grape (search gave a surname)"
+vino,Q282,search: wine
+aceto,Q41354,manual: vinegar (search gave Drosophila)
+miele,Q10987,manual: honey (search gave a surname)
+zucchero,Q4027534,manual: sucrose (search gave the class of sugars)
+cera,Q143739,search: beeswax
+sale,Q2314,search: sodium chloride
+aglio,Q23400,taxon P225: Allium sativum
+senape,Q146202,taxon P225: Sinapis alba
+lino,Q45108,taxon P225: Linum usitatissimum
+fieno_greco,Q133205,taxon P225: Trigonella foenum-graecum
+orzo,Q11577,taxon P225: Hordeum vulgare
+liquirizia,Q257106,taxon P225: Glycyrrhiza glabra
+ireos,Q161734,"manual: Iris × germanica (P225 ""Iris x germanica"")"
+valeriana,Q157819,taxon P225: Valeriana officinalis
+angelica,Q207745,taxon P225: Angelica archangelica
+enula,Q697416,taxon P225: Inula helenium
+aristolochia,Q2861412,taxon P225: Aristolochia rotunda
+dittamo,Q1227336,taxon P225: Origanum dictamnus
+zafferano,Q15041677,taxon P225: Crocus sativus
+tormentilla,Q160098,taxon P225: Potentilla erecta
+bistorta,Q112917,taxon P225: Bistorta officinalis
+consolida,Q157561,taxon P225: Symphytum officinale
+verbena,Q161417,taxon P225: Verbena officinalis
+eufrasia,Q17813184,taxon P225: Euphrasia officinalis
+celidonia,Q156807,taxon P225: Chelidonium majus
+brionia,Q163815,taxon P225: Bryonia dioica
+scamonea,Q310388,taxon P225: Convolvulus scammonia
+coloquintida,Q913609,taxon P225: Citrullus colocynthis
+rabarbaro,Q1109580,taxon P225: Rheum palmatum
+senna,Q132675,taxon P225: Senna alexandrina
+agarico,Q1314944,taxon P225: Laricifomes officinalis
+aloe,Q80079,taxon P225: Aloe vera
+mirra,Q164609,taxon P225: Commiphora myrrha
+incenso,Q133964,taxon P225: Boswellia sacra
+mastice,Q159812,taxon P225: Pistacia lentiscus
+trementina,Q63045,taxon P225: Pistacia terebinthus
+storace,Q2093169,taxon P225: Liquidambar orientalis
+belzuino,Q2732635,taxon P225: Styrax benzoin
+galbano,Q4483170,taxon P225: Ferula gummosa
+assa_fetida,Q111185,taxon P225: Ferula assa-foetida
+oppio,Q46452,"manual: opium, the drug (search gave a record label)"
+cannella,Q370239,taxon P225: Cinnamomum verum
+cassia_lignea,Q204148,taxon P225: Cinnamomum cassia
+noce_moscata,Q2724976,taxon P225: Myristica fragrans
+garofani,Q26736,taxon P225: Syzygium aromaticum
+pepe,Q43084,taxon P225: Piper nigrum
+pepe_lungo,Q685336,taxon P225: Piper longum
+zenzero,Q35625,taxon P225: Zingiber officinale
+galanga,Q1281083,taxon P225: Alpinia officinarum
+cardamomo,Q33466,taxon P225: Elettaria cardamomum
+zedoaria,Q206733,taxon P225: Curcuma zedoaria
+nardo,Q24853263,taxon P225: Nardostachys jatamansi
+costo,Q1661525,taxon P225: Saussurea costus
+calamo,Q158008,taxon P225: Acorus calamus
+legno_aloe,Q2249742,taxon P225: Aquilaria malaccensis
+sandalo,Q210858,taxon P225: Santalum album
+tamarindo,Q80235,taxon P225: Tamarindus indica
+cassia_fistola,Q161117,taxon P225: Cassia fistula
+manna,Q161421,taxon P225: Fraxinus ornus
+canfora,Q181559,search: camphor
+ambra,Q188774,search: ambergris
+muschio,Q323461,"manual: musk, the substance (search gave a surname)"
+castoreo,Q162724,"manual: castoreum, the beaver secretion (search gave a fungus genus)"
+vipera,Q572447,taxon P225: Vipera aspis
+cantaridi,Q624996,taxon P225: Lytta vesicatoria
+corno_cervo,Q79794,taxon P225: Cervus elaphus
+chermes,Q2705591,taxon P225: Kermes vermilio
+corallo,Q531601,taxon P225: Corallium rubrum
+perle,Q43436,manual: pearl (search gave a given name)
+bolo,Q891670,search: Armenian bole
+terra_sigillata,Q20551205,search: Lemnian earth
+allume,Q190527,manual: alum (search gave alumnus)
+vetriolo,Q107184,search: copper(II) sulfate
+argento_vivo,Q925,"manual: mercury, the element (search gave a record label)"
+solimato,Q143200,search: mercury(II) chloride
+antimonio,Q421831,search: stibnite
+litargirio,Q2362697,search: litharge
+biacca,Q656004,"manual: white lead, basic lead carbonate (search gave a painting)"
+zolfo,Q682,search: sulfur
+risigallo,Q109746,search: realgar
+verderame,Q2351119,search: verdigris
+giacinto,Q2659217,"manual: jacinth, the gem variety of zircon (search gave a microkernel)"
+oro,Q929186,search: gold leaf
+acqua_rose,Q900450,search: rose water
+sugna,Q6488821,search: lard
+pioppo,Q147064,taxon P225: Populus nigra
+scordio,Q158832,taxon P225: Teucrium scordium
+scilla,Q161788,taxon P225: Drimia maritima
+gelso,Q161040,taxon P225: Morus nigra

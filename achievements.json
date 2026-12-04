@@ -1,0 +1,31 @@
+{
+  "game": "spezieria",
+  "stats": [
+    { "id": "cured", "name": "Customers cured" },
+    { "id": "served", "name": "Remedies dispensed" },
+    { "id": "prepared", "name": "Remedies prepared" },
+    { "id": "games", "name": "Games finished" },
+    { "id": "best_score", "name": "Best standing", "kind": "best" }
+  ],
+  "achievements": [
+    { "id": "PRIMA_CURA", "title": "The first cure", "description": "Send a customer home cured.", "icon": "icons/achievements/prima-cura.png", "stat": "cured", "threshold": 1 },
+    { "id": "CENTO_GUARITI", "title": "A hundred cured", "description": "Cure a hundred customers, in all your games.", "icon": "icons/achievements/cento-guariti.png", "stat": "cured", "threshold": 100 },
+    { "id": "SECONDO_ANTIDOTARIO", "title": "By the antidotary", "description": "Prepare a remedy exactly as the antidotary writes it.", "icon": "icons/achievements/secondo-antidotario.png" },
+    { "id": "DIECI_RICETTE", "title": "Ten formulas", "description": "Prepare ten different recipes in one game.", "icon": "icons/achievements/dieci-ricette.png" },
+    { "id": "TERIACA", "title": "The public theriac", "description": "Prepare theriac in public, and have the College approve it.", "icon": "icons/achievements/teriaca.png" },
+    { "id": "MITRIDATO", "title": "Mithridate", "description": "Prepare mithridate in public, and have the College approve it.", "icon": "icons/achievements/mitridato.png" },
+    { "id": "IN_REGOLA", "title": "In order", "description": "Come through a visit of the College of Physicians with nothing to fine.", "icon": "icons/achievements/in-regola.png" },
+    { "id": "FALSO", "title": "Caught out", "description": "Find a false drug by assaying it.", "icon": "icons/achievements/falso.png" },
+    { "id": "VENEZIA", "title": "From the Rialto", "description": "Buy from the Venetian merchants.", "icon": "icons/achievements/venezia.png" },
+    { "id": "APPENNINO", "title": "Up the Apennine", "description": "Gather simples in the high Apennine.", "icon": "icons/achievements/appennino.png" },
+    { "id": "ORTO", "title": "A garden of simples", "description": "Have five beds in your garden.", "icon": "icons/achievements/orto.png" },
+    { "id": "NATURALIA", "title": "A cabinet of naturalia", "description": "Fill your study with all six curiosities.", "icon": "icons/achievements/naturalia.png" },
+    { "id": "LAMBICCO", "title": "The copper still", "description": "Install a copper still in a water bath.", "icon": "icons/achievements/lambicco.png" },
+    { "id": "GARZONE", "title": "An apprentice", "description": "Take on an apprentice.", "icon": "icons/achievements/garzone.png" },
+    { "id": "CARITA", "title": "For charity", "description": "Give ten remedies for nothing in one game.", "icon": "icons/achievements/carita.png" },
+    { "id": "ALDROVANDI", "title": "For the museum", "description": "Sell Ulisse Aldrovandi a rarity he is glad of.", "icon": "icons/achievements/aldrovandi.png", "secret": true },
+    { "id": "TAGLIACOZZI", "title": "The surgeon's ointment", "description": "Give Gaspare Tagliacozzi a remedy for wounds that serves.", "icon": "icons/achievements/tagliacozzi.png", "secret": true },
+    { "id": "SENZA_DANNO", "title": "First, do no harm", "description": "Finish a game without harming a single customer.", "icon": "icons/achievements/senza-danno.png" },
+    { "id": "CARRIERA", "title": "A respected name", "description": "Finish the five-year career as a respected apothecary or better.", "icon": "icons/achievements/carriera.png" }
+  ]
+}

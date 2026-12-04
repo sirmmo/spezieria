@@ -1,0 +1,23 @@
+# Scenario: L'anno della teriaca. The date of day 1, the length of the game and the shop's means at the start;
+# everything else is in spezieria.inn and the generated files.
+
+calendar bologna
+    year 1574
+    days 6
+    season primavera Primavera
+    season estate Estate
+    season autunno Autunno
+    season inverno Inverno
+end
+
+inn spezieria
+    name La Spezieria
+    grid 8 3
+    entrance 0 0 bottega
+    money Soldi
+    reputation Reputazione 1
+    start Soldi 700
+    start Reputazione 30
+    nights 48
+    guests 4
+end
