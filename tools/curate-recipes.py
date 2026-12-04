@@ -88,6 +88,13 @@ def main(src):
             continue
         method, parts, cures, bonus, price, public, rep, note = GAME[r['id']]
         g = r['game']
+        src = dict(r['source'])
+        if 'Wecker' in (src.get('author') or '') + src['title'] and src.get('year') == 1574:
+            # The scanned copy's dedication is by Wecker's widow: the printing is after 1586 (the
+            # Antidotarium speciale first appeared in 1574). Cite the copy read, not the first edition.
+            src['year'] = 1588
+            src['page'] = f"{src.get('page', '')} (a printing after 1586, probably 1588; first edition 1574)"
+        r = {**r, 'source': src}
         out.append({
             'id': r['id'], 'la': r['la'], 'it': r['it'], 'en': r['en'],
             'method': method or METHOD[g['technique']],

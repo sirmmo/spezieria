@@ -689,7 +689,7 @@ recipe acqua_cannella
     bonus 1.3
     price 9
     for cuore stomaco
-    source Antidotarium speciale, Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius), 1574, pp. 157-158 (lib. II, De aquis distillatis calefacientibus cor); archive.org leaves n169-n170
+    source Antidotarium speciale, Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius), 1588, pp. 157-158 (lib. II, De aquis distillatis calefacientibus cor); archive.org leaves n169-n170 (a printing after 1586, probably 1588; first edition 1574)
     ref Fonte archive.org/details/antidotariumspe00weckgoog/page/n169/mode/1up
 end
 
@@ -701,7 +701,7 @@ recipe acqua_assenzio
     bonus 1.2
     price 6
     for stomaco vermi
-    source Antidotarium speciale, Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius), 1574, p. 158 (De aquis calfacientibus stomachum); archive.org leaf n170
+    source Antidotarium speciale, Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius), 1588, p. 158 (De aquis calfacientibus stomachum); archive.org leaf n170 (a printing after 1586, probably 1588; first edition 1574)
     ref Fonte archive.org/details/antidotariumspe00weckgoog/page/n170/mode/1up
 end
 
@@ -712,7 +712,7 @@ recipe acqua_piantaggine
     bonus 1.2
     price 4
     for flusso
-    source Antidotarium speciale, Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius), 1574, p. 156 (De aquis refrigerantibus renes et vesicam); archive.org leaf n168
+    source Antidotarium speciale, Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius), 1588, p. 156 (De aquis refrigerantibus renes et vesicam); archive.org leaf n168 (a printing after 1586, probably 1588; first edition 1574)
     ref Fonte archive.org/details/antidotariumspe00weckgoog/page/n168/mode/1up
 end
 
@@ -723,7 +723,7 @@ recipe acqua_betonica
     bonus 1.2
     price 6
     for catarro
-    source Antidotarium speciale, Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius), 1574, p. 157 (De aquis distillatis calefacientibus caput); archive.org leaf n169
+    source Antidotarium speciale, Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius), 1588, p. 157 (De aquis distillatis calefacientibus caput); archive.org leaf n169 (a printing after 1586, probably 1588; first edition 1574)
     ref Fonte archive.org/details/antidotariumspe00weckgoog/page/n169/mode/1up
 end
 
@@ -735,6 +735,6 @@ recipe aceto_rosato
     bonus 1.2
     price 3
     for dolor_capo
-    source Antidotarium speciale, Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius), 1574, p. 208 (De acetis medicatis); archive.org leaf n220
+    source Antidotarium speciale, Basel (Eusebius Episcopius & heirs of Nicolaus Episcopius), 1588, p. 208 (De acetis medicatis); archive.org leaf n220 (a printing after 1586, probably 1588; first edition 1574)
     ref Fonte archive.org/details/antidotariumspe00weckgoog/page/n220/mode/1up
 end

@@ -199,7 +199,9 @@ def search_label(label):
             uselang="en", type="item", limit="10")
     for r in d.get("search", []):
         desc = (r.get("description") or "").lower()
-        if "disambiguation" in desc or "wikimedia" in desc:
+        if re.search(r"disambiguation|wikimedia|family name|given name|surname|record label|album|"
+                     r"single by|song|film|band|commune|company|video game|painting by|"
+                     r"genus of fungi|microkernel", desc):
             continue
         return r["id"], r.get("label", ""), r.get("description", "")
     return None, "", ""
@@ -211,7 +213,7 @@ def get_entities(qids):
     for i in range(0, len(qids), 50):
         d = api(WD_API, action="wbgetentities", ids="|".join(qids[i:i + 50]),
                 props="labels|descriptions|aliases|claims|sitelinks",
-                languages="it|la|en|de", sitefilter="itwiki|enwiki|commonswiki")
+                languages="it|la|en|de|mul", sitefilter="itwiki|enwiki|commonswiki")
         ents.update(d["entities"])
     return ents
 
@@ -238,7 +240,13 @@ def first(ent, prop):
 
 
 def label(ent, lang):
-    return ent.get("labels", {}).get(lang, {}).get("value", "")
+    """The label in `lang`; for la, en and de fall back to the multilingual (mul)
+    label, which is where Wikidata now keeps most taxon names."""
+    labels = ent.get("labels", {})
+    v = labels.get(lang, {}).get("value", "")
+    if not v and lang in ("la", "en", "de"):
+        v = labels.get("mul", {}).get("value", "")
+    return v
 
 
 def desc(ent, lang):
@@ -311,8 +319,10 @@ BAD = re.compile(r"title page|titelblatt|frontispiece|portrait|bildnis|distribut
 SA_CATS = re.compile(r"cc-by-sa|gfdl|cc-by-nc|cc-by-nd|fair use|non-free", re.I)
 
 
-def licence_ok(meta):
+def licence_ok(meta, title=""):
     """Return (ok, short, url, reason)."""
+    if re.search(r"cc.?by.?sa|by-sa", title, re.I):
+        return False, "", "", "the file's own title says share-alike"
     g = lambda k: html.unescape(re.sub(r"<[^>]+>", "", str(meta.get(k, {}).get("value", "")))).strip()
     lic = g("License").lower()
     short = g("LicenseShortName")
@@ -413,7 +423,7 @@ def classify(title, meta):
 
 def score_candidate(title, info, hows, item, p18s):
     meta = info.get("extmetadata", {})
-    ok, short, url, why = licence_ok(meta)
+    ok, short, url, why = licence_ok(meta, title)
     tier, kind, work = classify(title, meta)
     s = tier
     tl = title.lower()
@@ -589,7 +599,7 @@ def main():
                 print("! %s: file not found on Commons: %s" % (iid, chosen))
             else:
                 meta = info.get("extmetadata", {})
-                ok, short, lurl, why = licence_ok(meta)
+                ok, short, lurl, why = licence_ok(meta, chosen)
                 if not ok:
                     print("! %s: refused %s (%s)" % (iid, chosen, why))
                 else:
@@ -653,16 +663,18 @@ def make_image(iid, title, info, short, lurl, kind, work):
     if not author or author.lower().startswith("unknown"):
         author = "Unknown author"
     author = re.sub(r"\s*\(?\s*(talk|contribs)\s*\)?", "", author)
+    author = re.sub(r"^(?:[a-z]{2,3}:)?User:", "", author)
     if len(author) > 140:
         author = author[:137].rsplit(" ", 1)[0] + "…"
     page = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"), safe=":/(),'")
-    parts = [author] if author != "Unknown author" or not work else []
-    if work and work.lower() not in author.lower():
-        parts.append(work)
-    credit = "%s. Wikimedia Commons, %s." % (", ".join(parts).rstrip("."), short)
+    if work and author != "Unknown author" and author.lower() not in work.lower():
+        who = "%s (%s)" % (work, author)
+    else:
+        who = work or author
+    credit = "%s. Wikimedia Commons, %s." % (who.rstrip("."), short)
     return {"file": "data/img/%s.jpg" % iid, "title": title, "page": page, "author": author,
             "licence": short, "licence_url": lurl, "credit": credit, "kind": kind, "work": work,
-            "source_url": info["url"]}
+            "source_url": info["url"].split("?")[0]}
 
 
 def build_item(r, qid, ent, tq, tent, taxon, image):

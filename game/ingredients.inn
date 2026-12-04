@@ -10,6 +10,12 @@ ingredient rosa
     virtue cordiale 1
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q157668
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:337_Rosa_rosen.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Rosa_gallica
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Rosa_gallica
+    ref Commons_category commons.wikimedia.org/wiki/Category:Rosa_gallica
+    ref GBIF www.gbif.org/species/3002530
 end
 
 ingredient viola
@@ -21,6 +27,12 @@ ingredient viola
     virtue emolliente 1
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q108684
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:1543_Fuchs_Mertzen_violen.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Viola_odorata
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Viola_odorata
+    ref Commons_category commons.wikimedia.org/wiki/Category:Viola_odorata
+    ref GBIF www.gbif.org/species/5331181
 end
 
 ingredient malva
@@ -31,6 +43,12 @@ ingredient malva
     virtue purga 0.5
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q156835
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Malva_Sylvestris_Elatior_or_Common_Mallow,_page_from_Fuchs_Wellcome_L0035312.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Malva_sylvestris
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Malva_sylvestris
+    ref Commons_category commons.wikimedia.org/wiki/Category:Malva_sylvestris
+    ref GBIF www.gbif.org/species/3152374
 end
 
 ingredient altea
@@ -42,6 +60,12 @@ ingredient altea
     virtue pettorale 1
     keeps 30
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q158496
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Althaea_or_Marshmallow,_illustration_from_Fuchs_Wellcome_L0035310.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Althaea_officinalis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Althaea_officinalis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Althaea_officinalis
+    ref GBIF www.gbif.org/species/3152520
 end
 
 ingredient camomilla
@@ -54,6 +78,12 @@ ingredient camomilla
     virtue emolliente 1
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q28437
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_Chamillen.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Matricaria_chamomilla
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Matricaria_chamomilla
+    ref Commons_category commons.wikimedia.org/wiki/Category:Matricaria_chamomilla
+    ref GBIF www.gbif.org/species/8370958
 end
 
 ingredient ruta
@@ -66,6 +96,12 @@ ingredient ruta
     toxic 0.4
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q25062
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Kreutterbuch_von_allem_Erdtgew%C3%A4chs-190-CLXX-Rauten.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Ruta_graveolens
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Ruta_graveolens
+    ref Commons_category commons.wikimedia.org/wiki/Category:Ruta_graveolens
+    ref GBIF www.gbif.org/species/3190382
 end
 
 ingredient salvia
@@ -78,6 +114,12 @@ ingredient salvia
     virtue vulnerario 1
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q1111359
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Kreutterbuch_von_allem_Erdtgew%C3%A4chs-196-CLXXVI-Salbey.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Salvia_officinalis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Salvia_officinalis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Salvia_officinalis
+    ref GBIF www.gbif.org/species/2927004
 end
 
 ingredient rosmarino
@@ -89,6 +131,12 @@ ingredient rosmarino
     virtue stomatico 1
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q102240169
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:L._Fuchs,_De_historia_stirpium_commentarii_Wellcome_L0013946.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Salvia_rosmarinus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Rosemary
+    ref Commons_category commons.wikimedia.org/wiki/Category:Salvia_rosmarinus
+    ref GBIF www.gbif.org/species/10902460
 end
 
 ingredient spigo
@@ -100,6 +148,12 @@ ingredient spigo
     virtue stomatico 1
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q42081
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:One_of_two_pseudonardus_plants,_from_'De_historia...'_Wellcome_L0051258.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Lavandula_angustifolia
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Lavandula_angustifolia
+    ref Commons_category commons.wikimedia.org/wiki/Category:Lavandula_angustifolia
+    ref GBIF www.gbif.org/species/2927305
 end
 
 ingredient menta
@@ -110,6 +164,12 @@ ingredient menta
     virtue stomatico 2
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q160114
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:251_Menta_myntz.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Mentha_spicata
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Spearmint
+    ref Commons_category commons.wikimedia.org/wiki/Category:Mentha_spicata
+    ref GBIF www.gbif.org/species/2927175
 end
 
 ingredient melissa
@@ -120,6 +180,12 @@ ingredient melissa
     virtue cordiale 2
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q148396
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Melisse_Fuchs_1543.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Melissa_officinalis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Lemon_balm
+    ref Commons_category commons.wikimedia.org/wiki/Category:Melissa_officinalis
+    ref GBIF www.gbif.org/species/5341501
 end
 
 ingredient issopo
@@ -130,6 +196,12 @@ ingredient issopo
     virtue pettorale 2
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q137931
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Brunfels_Hysop.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Dracocephalum_officinale
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Hyssopus_officinalis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Hyssopus_officinalis
+    ref GBIF www.gbif.org/species/5341387
 end
 
 ingredient timo
@@ -142,6 +214,12 @@ ingredient timo
     virtue vermifugo 1
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q148668
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Thymus_vulgaris_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-271.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Thymus_vulgaris
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Thymus_vulgaris
+    ref Commons_category commons.wikimedia.org/wiki/Category:Thymus_vulgaris
+    ref GBIF www.gbif.org/species/5341442
 end
 
 ingredient origano
@@ -153,6 +231,12 @@ ingredient origano
     virtue pettorale 1
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q134283
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:285_Origanum_dosten.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Origanum_vulgare
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Oregano
+    ref Commons_category commons.wikimedia.org/wiki/Category:Origanum_vulgare
+    ref GBIF www.gbif.org/species/2926612
 end
 
 ingredient assenzio
@@ -165,6 +249,12 @@ ingredient assenzio
     toxic 0.3
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q25686
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:1543_Fuchs_Wermut.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Artemisia_absinthium
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Artemisia_absinthium
+    ref Commons_category commons.wikimedia.org/wiki/Category:Artemisia_absinthium
+    ref GBIF www.gbif.org/species/3121319
 end
 
 ingredient artemisia
@@ -175,6 +265,12 @@ ingredient artemisia
     virtue stomatico 1
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q26663
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Beyfuss_Fuchs_1543_XXIV_Strasbourg.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Artemisia_vulgaris
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Artemisia_vulgaris
+    ref Commons_category commons.wikimedia.org/wiki/Category:Artemisia_vulgaris
+    ref GBIF www.gbif.org/species/3120946
 end
 
 ingredient betonica
@@ -186,6 +282,12 @@ ingredient betonica
     virtue pettorale 1
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q21872006
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Betonica_Gart_und_Fuchs.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Betonica_officinalis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Betonica_officinalis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Betonica_officinalis
+    ref GBIF www.gbif.org/species/2927280
 end
 
 ingredient centaurea
@@ -197,6 +299,12 @@ ingredient centaurea
     virtue vermifugo 1
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q156870
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_Tausendgulden.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Centaurium_erythraea
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Centaurium_erythraea
+    ref Commons_category commons.wikimedia.org/wiki/Category:Centaurium_erythraea
+    ref GBIF www.gbif.org/species/5414457
 end
 
 ingredient genziana
@@ -208,6 +316,12 @@ ingredient genziana
     virtue alessifarmaco 1
     keeps 48
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q158572
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Entzian_Fuchs_1543_214.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Gentiana_lutea
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Gentiana_lutea
+    ref Commons_category commons.wikimedia.org/wiki/Category:Gentiana_lutea
+    ref GBIF www.gbif.org/species/3170040
 end
 
 ingredient iperico
@@ -219,6 +333,12 @@ ingredient iperico
     virtue diuretico 1
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q158289
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_S._Johanskraut.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Hypericum_perforatum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Hypericum_perforatum
+    ref Commons_category commons.wikimedia.org/wiki/Category:Hypericum_perforatum
+    ref GBIF www.gbif.org/species/3189486
 end
 
 ingredient piantaggine
@@ -230,6 +350,12 @@ ingredient piantaggine
     virtue vulnerario 2
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q157154
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Otto_Brunfels,_Plantago_major,_in_%22Herbarum_vivae_eicones%22_Wellcome_L0006544.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Plantago_major
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Plantago_major
+    ref Commons_category commons.wikimedia.org/wiki/Category:Plantago_major
+    ref GBIF www.gbif.org/species/3189767
 end
 
 ingredient ortica
@@ -241,6 +367,12 @@ ingredient ortica
     virtue diuretico 1
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q155909
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:410_Urtica_nesseln.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Urtica_dioica
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Urtica_dioica
+    ref Commons_category commons.wikimedia.org/wiki/Category:Urtica_dioica
+    ref GBIF www.gbif.org/species/5361816
 end
 
 ingredient finocchio
@@ -252,6 +384,12 @@ ingredient finocchio
     virtue diuretico 1
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q43511
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fenchel_Fuchs_1543_499.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Foeniculum_vulgare
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Fennel
+    ref Commons_category commons.wikimedia.org/wiki/Category:Foeniculum_vulgare
+    ref GBIF www.gbif.org/species/3034922
 end
 
 ingredient anice
@@ -263,6 +401,12 @@ ingredient anice
     virtue pettorale 1
     keeps 48
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q28692
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.016v.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Pimpinella_anisum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Anise
+    ref Commons_category commons.wikimedia.org/wiki/Category:Pimpinella_anisum
+    ref GBIF www.gbif.org/species/5371877
 end
 
 ingredient coriandolo
@@ -273,6 +417,12 @@ ingredient coriandolo
     virtue stomatico 1
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q41611
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Coriander_Fuchs_1543_353.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Coriandrum_sativum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Coriander
+    ref Commons_category commons.wikimedia.org/wiki/Category:Coriandrum_sativum
+    ref GBIF www.gbif.org/species/3034871
 end
 
 ingredient cumino
@@ -283,6 +433,12 @@ ingredient cumino
     virtue stomatico 2
     keeps 48
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q132624
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.071v.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Cuminum_cyminum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Cumin
+    ref Commons_category commons.wikimedia.org/wiki/Category:Cuminum_cyminum
+    ref GBIF www.gbif.org/species/3034775
 end
 
 ingredient papavero
@@ -294,6 +450,12 @@ ingredient papavero
     toxic 0.4
     keeps 30
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q131584
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:299_Papaver_magsamen.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Papaver_somniferum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Papaver_somniferum
+    ref Commons_category commons.wikimedia.org/wiki/Category:Papaver_somniferum
+    ref GBIF www.gbif.org/species/2888439
 end
 
 ingredient rosolaccio
@@ -305,6 +467,12 @@ ingredient rosolaccio
     virtue pettorale 1
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q130201
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:L._Fuchs%3B_De_historia_stirpivm_commentarii..._Wellcome_L0051248_(cropped).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Papaver_rhoeas
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Papaver_rhoeas
+    ref Commons_category commons.wikimedia.org/wiki/Category:Papaver_rhoeas
+    ref GBIF www.gbif.org/species/2888443
 end
 
 ingredient giusquiamo
@@ -317,6 +485,12 @@ ingredient giusquiamo
     poison
     keeps 24
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q161058
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_Bilsenkraut.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Hyoscyamus_niger
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Hyoscyamus_niger
+    ref Commons_category commons.wikimedia.org/wiki/Category:Hyoscyamus_niger
+    ref GBIF www.gbif.org/species/2928978
 end
 
 ingredient mandragora
@@ -330,6 +504,12 @@ ingredient mandragora
     poison
     keeps 48
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q545550
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Mandragore_femelle_Mattioli_IV_581_1572.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Mandragora_officinarum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Mandragora_officinarum
+    ref Commons_category commons.wikimedia.org/wiki/Category:Mandragora_officinarum
+    ref GBIF www.gbif.org/species/5341748
 end
 
 ingredient solatro
@@ -342,6 +522,12 @@ ingredient solatro
     poison
     keeps 18
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q156091
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Belledame_Mattioli_IV_578_1572.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Atropa_belladonna
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Atropa_bella-donna
+    ref Commons_category commons.wikimedia.org/wiki/Category:Atropa_bella-donna
+    ref GBIF www.gbif.org/species/3802655
 end
 
 ingredient cicuta
@@ -353,6 +539,12 @@ ingredient cicuta
     poison
     keeps 18
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q218041
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Conium_maculatum_illustration_(27).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Conium_maculatum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Conium_maculatum
+    ref Commons_category commons.wikimedia.org/wiki/Category:Conium_maculatum
+    ref GBIF www.gbif.org/species/3034807
 end
 
 ingredient elleboro_nero
@@ -365,6 +557,12 @@ ingredient elleboro_nero
     poison
     keeps 48
     price 3
+    ref Wikidata www.wikidata.org/wiki/Q147834
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Brunfels_Helleborus.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Helleborus_niger
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Helleborus_niger
+    ref Commons_category commons.wikimedia.org/wiki/Category:Helleborus_niger
+    ref GBIF www.gbif.org/species/3033107
 end
 
 ingredient elleboro_bianco
@@ -377,6 +575,12 @@ ingredient elleboro_bianco
     poison
     keeps 48
     price 3
+    ref Wikidata www.wikidata.org/wiki/Q157547
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Illustration_from_Leonard_De_Fuchis,_Historia_Stirpium._Wellcome_M0002893.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Veratrum_album
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Veratrum_album
+    ref Commons_category commons.wikimedia.org/wiki/Category:Veratrum_album
+    ref GBIF www.gbif.org/species/2742119
 end
 
 ingredient aconito
@@ -388,6 +592,12 @@ ingredient aconito
     poison
     keeps 48
     price 3
+    ref Wikidata www.wikidata.org/wiki/Q159218
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Aconitum.bock-a.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Aconitum_napellus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Aconitum_napellus
+    ref Commons_category commons.wikimedia.org/wiki/Category:Aconitum_napellus
+    ref GBIF www.gbif.org/species/3033665
 end
 
 ingredient cicoria
@@ -399,6 +609,12 @@ ingredient cicoria
     virtue purga 0.5
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q2544599
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_Wegwart.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Cichorium_intybus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Chicory
+    ref Commons_category commons.wikimedia.org/wiki/Category:Cichorium_intybus
+    ref GBIF www.gbif.org/species/5392252
 end
 
 ingredient tarassaco
@@ -409,6 +625,12 @@ ingredient tarassaco
     virtue diuretico 2
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q131219
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.057v.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Taraxacum_officinale
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Taraxacum_officinale
+    ref Commons_category commons.wikimedia.org/wiki/Category:Taraxacum_officinale
+    ref GBIF www.gbif.org/species/5394163
 end
 
 ingredient borragine
@@ -419,6 +641,12 @@ ingredient borragine
     virtue cordiale 2
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q147075
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Borragen_Fuchs_1543_161.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Borago_officinalis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Borage
+    ref Commons_category commons.wikimedia.org/wiki/Category:Borago_officinalis
+    ref GBIF www.gbif.org/species/2926110
 end
 
 ingredient buglossa
@@ -429,6 +657,12 @@ ingredient buglossa
     virtue cordiale 2
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q157577
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Ochpen_Zung_Wellcome_L0075036.jpg
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Anchusa_officinalis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Anchusa_officinalis
+    ref GBIF www.gbif.org/species/5341201
+    ref POWO_(Kew) powo.science.kew.org/taxon/urn:lsid:ipni.org:names:113312-1
 end
 
 ingredient lattuga
@@ -439,6 +673,12 @@ ingredient lattuga
     virtue sonnifero 1
     keeps 6
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q83193
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Lactuca_crispa_Mattioli_2,_264_1554.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Lactuca_sativa
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Lettuce
+    ref Commons_category commons.wikimedia.org/wiki/Category:Lactuca_sativa
+    ref GBIF www.gbif.org/species/7403263
 end
 
 ingredient portulaca
@@ -449,6 +689,12 @@ ingredient portulaca
     virtue astringente 1
     keeps 6
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q158015
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Kreutterbuch_von_allem_Erdtgew%C3%A4chs-171-CLI-Burgel.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Portulaca_oleracea
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Portulaca_oleracea
+    ref Commons_category commons.wikimedia.org/wiki/Category:Portulaca_oleracea
+    ref GBIF www.gbif.org/species/3084719
 end
 
 ingredient endivia
@@ -459,6 +705,12 @@ ingredient endivia
     virtue diuretico 1
     keeps 6
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q178547
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.097v.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Cichorium_endivia
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Cichorium_endivia
+    ref Commons_category commons.wikimedia.org/wiki/Category:Cichorium_endivia
+    ref GBIF www.gbif.org/species/5392243
 end
 
 ingredient acetosa
@@ -470,6 +722,12 @@ ingredient acetosa
     virtue alessifarmaco 0.5
     keeps 12
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q26297
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Kreutterbuch_von_allem_Erdtgew%C3%A4chs-029-IX-Saurampffer.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Rumex_acetosa
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Sorrel
+    ref Commons_category commons.wikimedia.org/wiki/Category:Rumex_acetosa
+    ref GBIF www.gbif.org/species/2888951
 end
 
 ingredient capelvenere
@@ -479,6 +737,12 @@ ingredient capelvenere
     virtue diuretico 1
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q4678994
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.006r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Adiantum_capillus-veneris
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Adiantum_capillus-veneris
+    ref Commons_category commons.wikimedia.org/wiki/Category:Adiantum_capillus-veneris
+    ref GBIF www.gbif.org/species/2651816
 end
 
 ingredient scolopendria
@@ -489,6 +753,12 @@ ingredient scolopendria
     virtue astringente 1
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q1130272
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:L._Fuchs,_Neu_Kreuterbuch,_in_welchem_nit_al_Wellcome_L0032482.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Asplenium_scolopendrium
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Asplenium_scolopendrium
+    ref Commons_category commons.wikimedia.org/wiki/Category:Asplenium_scolopendrium
+    ref GBIF www.gbif.org/species/2650669
 end
 
 ingredient polipodio
@@ -499,6 +769,12 @@ ingredient polipodio
     virtue purga 1
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q743883
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.075r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Polypodium_vulgare
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Polypodium_vulgare
+    ref Commons_category commons.wikimedia.org/wiki/Category:Polypodium_vulgare
+    ref GBIF www.gbif.org/species/5274951
 end
 
 ingredient felce
@@ -510,6 +786,12 @@ ingredient felce
     toxic 1
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q322994
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:L._Fuchs,_Neu_Kreuterbuch,_in_welchem_nit_al_Wellcome_L0032486.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Dryopteris_filix-mas
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Dryopteris_filix-mas
+    ref Commons_category commons.wikimedia.org/wiki/Category:Dryopteris_filix-mas
+    ref GBIF www.gbif.org/species/5275132
 end
 
 ingredient sambuco
@@ -521,6 +803,12 @@ ingredient sambuco
     virtue pettorale 0.5
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q22701
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Sambucus_Gart.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Sambucus_nigra
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Sambucus_nigra
+    ref Commons_category commons.wikimedia.org/wiki/Category:Sambucus_nigra
+    ref GBIF www.gbif.org/species/2888728
 end
 
 ingredient ebbio
@@ -532,6 +820,12 @@ ingredient ebbio
     toxic 0.6
     keeps 30
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q158515
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Sloane_4016,_f.038v.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Sambucus_ebulus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Sambucus_ebulus
+    ref Commons_category commons.wikimedia.org/wiki/Category:Sambucus_ebulus
+    ref GBIF www.gbif.org/species/2888722
 end
 
 ingredient ginepro
@@ -543,6 +837,12 @@ ingredient ginepro
     virtue alessifarmaco 1
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q26325
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:218_Juniperus_wegholler.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Juniperus_communis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Juniperus_communis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Juniperus_communis
+    ref GBIF www.gbif.org/species/2684709
 end
 
 ingredient alloro
@@ -554,6 +854,12 @@ ingredient alloro
     virtue alessifarmaco 1
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q26006
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Laurus_nobilis_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-086.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Laurus_nobilis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Laurus_nobilis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Laurus_nobilis
+    ref GBIF www.gbif.org/species/3034015
 end
 
 ingredient mirto
@@ -564,6 +870,12 @@ ingredient mirto
     virtue astringente 2
     keeps 48
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q6122027
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.058r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Myrtus_communis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Myrtus_communis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Myrtus_communis
+    ref GBIF www.gbif.org/species/3180085
 end
 
 ingredient olio
@@ -574,6 +886,12 @@ ingredient olio
     virtue emolliente 1
     keeps 36
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q93165
+    ref Wikidata_(species) www.wikidata.org/wiki/Q37083
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Houghton_Typ_525.85.562_-_Pietro_Andrea_Mattioli,_olivo_domestico.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Olio_di_oliva
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Olea_europaea
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Olive_oil
 end
 
 ingredient mandorle
@@ -585,6 +903,12 @@ ingredient mandorle
     virtue emolliente 1
     keeps 36
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q15545507
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Morgan_M.873,_f.08r_(detail).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Prunus_amygdalus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Almond
+    ref Commons_category commons.wikimedia.org/wiki/Category:Prunus_amygdalus
+    ref GBIF www.gbif.org/species/3020980
 end
 
 ingredient cotogna
@@ -596,6 +920,12 @@ ingredient cotogna
     virtue stomatico 1
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q43300
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Hortus_Cydonia.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Cydonia_oblonga
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Quince
+    ref Commons_category commons.wikimedia.org/wiki/Category:Cydonia_oblonga
+    ref GBIF www.gbif.org/species/5362215
 end
 
 ingredient melograno
@@ -607,6 +937,12 @@ ingredient melograno
     virtue vermifugo 1
     keeps 24
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q13188
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Melantrich04.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Punica_granatum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Pomegranate
+    ref Commons_category commons.wikimedia.org/wiki/Category:Punica_granatum
+    ref GBIF www.gbif.org/species/5420901
 end
 
 ingredient cedro
@@ -618,6 +954,12 @@ ingredient cedro
     virtue alessifarmaco 1
     keeps 24
     price 3
+    ref Wikidata www.wikidata.org/wiki/Q150064
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:New_Kre%C3%BCterbuch_(8342668770).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Citrus_medica
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Citron
+    ref Commons_category commons.wikimedia.org/wiki/Category:Citrus_medica
+    ref GBIF www.gbif.org/species/3190157
 end
 
 ingredient noce
@@ -628,6 +970,12 @@ ingredient noce
     virtue alessifarmaco 1
     keeps 36
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q46871
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_Welschnuss.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Juglans_regia
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Juglans_regia
+    ref Commons_category commons.wikimedia.org/wiki/Category:Juglans_regia
+    ref GBIF www.gbif.org/species/3054368
 end
 
 ingredient uva_passa
@@ -638,6 +986,12 @@ ingredient uva_passa
     virtue pettorale 1
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q13186
+    ref Wikidata_(species) www.wikidata.org/wiki/Q30046
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Houghton_Typ_525.85.562_-_Pietro_Andrea_Mattioli,_vite_vinifera.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Uva_passa
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Vitis_vinifera
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Raisin
 end
 
 ingredient vino
@@ -647,6 +1001,12 @@ ingredient vino
     virtue cordiale 1
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q282
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:20-alimenti,_vino_rosso,Taccuino_Sanitatis,_Casanatense_4182.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Vino
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Wine
+    ref Commons_category commons.wikimedia.org/wiki/Category:Wine
+    ref Treccani www.treccani.it/enciclopedia/vino
 end
 
 ingredient aceto
@@ -657,6 +1017,11 @@ ingredient aceto
     virtue astringente 1
     virtue alessifarmaco 1
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q41354
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:18-alimenti,_aceto,Taccuino_Sanitatis,_Casanatense_4182..jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Aceto
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Vinegar
+    ref Commons_category commons.wikimedia.org/wiki/Category:Vinegar
 end
 
 ingredient miele
@@ -667,6 +1032,12 @@ ingredient miele
     virtue pettorale 1
     virtue vulnerario 1
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q10987
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:27-alimenti,_miele,_Taccuino_Sanitatis,_Casanatense_4182..jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Miele
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Honey
+    ref Commons_category commons.wikimedia.org/wiki/Category:Honey
+    ref Treccani www.treccani.it/enciclopedia/miele
 end
 
 ingredient zucchero
@@ -676,6 +1047,12 @@ ingredient zucchero
     quality secco -1
     virtue pettorale 1
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q4027534
+    ref Wikidata_(species) www.wikidata.org/wiki/Q3391243
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:26-alimenti,_zucchero,Taccuino_Sanitatis,_Casanatense_4182..jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Saccarosio
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Saccharum_officinarum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Sucrose
 end
 
 ingredient cera
@@ -684,6 +1061,11 @@ ingredient cera
     quality caldo 1
     virtue emolliente 1
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q143739
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Beeswax.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Cera_d'api
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Beeswax
+    ref Commons_category commons.wikimedia.org/wiki/Category:Beewax
 end
 
 ingredient sale
@@ -693,6 +1075,11 @@ ingredient sale
     quality secco 3
     virtue astringente 1
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q2314
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Sal-Salz1.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Cloruro_di_sodio
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Sodium_chloride
+    ref Commons_category commons.wikimedia.org/wiki/Category:Sodium_chloride
 end
 
 ingredient aglio
@@ -704,6 +1091,12 @@ ingredient aglio
     virtue alessifarmaco 2
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q23400
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Mattioli-Allium.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Allium_sativum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Garlic
+    ref Commons_category commons.wikimedia.org/wiki/Category:Allium_sativum
+    ref GBIF www.gbif.org/species/2856681
 end
 
 ingredient senape
@@ -714,6 +1107,12 @@ ingredient senape
     virtue stomatico 1
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q146202
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Kreutterbuch_von_allem_Erdtgew%C3%A4chs-104-LXXXIIII-Weiszsenff.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Sinapis_alba
+    ref Wikipedia_(en) en.wikipedia.org/wiki/White_mustard
+    ref Commons_category commons.wikimedia.org/wiki/Category:Sinapis_alba
+    ref GBIF www.gbif.org/species/3047621
 end
 
 ingredient lino
@@ -724,6 +1123,12 @@ ingredient lino
     virtue emolliente 2
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q45108
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Kreutterbuch_von_allem_Erdtgew%C3%A4chs-146-CXXVI-Flachs.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Linum_usitatissimum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Flax
+    ref Commons_category commons.wikimedia.org/wiki/Category:Linum_usitatissimum
+    ref GBIF www.gbif.org/species/2873861
 end
 
 ingredient fieno_greco
@@ -734,6 +1139,12 @@ ingredient fieno_greco
     virtue emolliente 2
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q133205
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.108r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Trigonella_foenum-graecum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Fenugreek
+    ref Commons_category commons.wikimedia.org/wiki/Category:Trigonella_foenum-graecum
+    ref GBIF www.gbif.org/species/5360475
 end
 
 ingredient orzo
@@ -744,6 +1155,12 @@ ingredient orzo
     virtue emolliente 1
     keeps 48
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q11577
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.070v.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Hordeum_vulgare
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Barley
+    ref Commons_category commons.wikimedia.org/wiki/Category:Hordeum_vulgare
+    ref GBIF www.gbif.org/species/2706056
 end
 
 ingredient liquirizia
@@ -754,6 +1171,12 @@ ingredient liquirizia
     virtue pettorale 3
     keeps 48
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q257106
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_S%C3%BC%C3%9Fholtz.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Glycyrrhiza_glabra
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Liquorice
+    ref Commons_category commons.wikimedia.org/wiki/Category:Glycyrrhiza_glabra
+    ref GBIF www.gbif.org/species/2965732
 end
 
 ingredient ireos
@@ -764,6 +1187,12 @@ ingredient ireos
     virtue pettorale 2
     keeps 48
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q161734
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Albrecht_Meyer17.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Iris_%C3%97_germanica
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Iris_%C3%97_germanica
+    ref Commons_category commons.wikimedia.org/wiki/Category:Iris_%C3%97_germanica
+    ref GBIF www.gbif.org/species/5298069
 end
 
 ingredient valeriana
@@ -775,6 +1204,12 @@ ingredient valeriana
     virtue diuretico 1
     keeps 36
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q157819
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:1543_Fuchs_Gemein_Baldrion.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Valeriana_officinalis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Valerian_(herb)
+    ref Commons_category commons.wikimedia.org/wiki/Category:Valeriana_officinalis
+    ref GBIF www.gbif.org/species/2888763
 end
 
 ingredient angelica
@@ -786,6 +1221,12 @@ ingredient angelica
     virtue cordiale 1
     keeps 36
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q207745
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_Wild_Angelick.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Angelica_archangelica
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Angelica_archangelica
+    ref Commons_category commons.wikimedia.org/wiki/Category:Angelica_archangelica
+    ref GBIF www.gbif.org/species/5371808
 end
 
 ingredient enula
@@ -797,6 +1238,12 @@ ingredient enula
     virtue stomatico 1
     keeps 36
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q697416
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Helenium_-_Mattioli,_Pietro_Andrea,.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Inula_helenium
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Elecampane
+    ref Commons_category commons.wikimedia.org/wiki/Category:Inula_helenium
+    ref GBIF www.gbif.org/species/3148340
 end
 
 ingredient aristolochia
@@ -808,6 +1255,12 @@ ingredient aristolochia
     toxic 0.6
     keeps 36
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q2861412
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Aristologia_Gart.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Aristolochia_rotunda
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Aristolochia_rotunda
+    ref Commons_category commons.wikimedia.org/wiki/Category:Aristolochia_rotunda
+    ref GBIF www.gbif.org/species/2874019
 end
 
 ingredient dittamo
@@ -820,6 +1273,12 @@ ingredient dittamo
     virtue rarita 2
     keeps 48
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q1227336
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Dictamnus_Hortus_1491.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Origanum_dictamnus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Origanum_dictamnus
+    ref Commons_category commons.wikimedia.org/wiki/Category:Origanum_dictamnus
+    ref GBIF www.gbif.org/species/3894972
 end
 
 ingredient zafferano
@@ -830,6 +1289,12 @@ ingredient zafferano
     virtue cordiale 2
     keeps 48
     price 20
+    ref Wikidata www.wikidata.org/wiki/Q15041677
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_Saffran.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Crocus_sativus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Crocus_sativus
+    ref Commons_category commons.wikimedia.org/wiki/Category:Crocus_sativus
+    ref GBIF www.gbif.org/species/2747430
 end
 
 ingredient tormentilla
@@ -840,6 +1305,12 @@ ingredient tormentilla
     virtue astringente 3
     keeps 36
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q160098
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:L._Fuchs,_Neu_Kreuterbuch,_in_welchem_nit_al_Wellcome_L0032481.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Potentilla_erecta
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Potentilla_erecta
+    ref Commons_category commons.wikimedia.org/wiki/Category:Potentilla_erecta
+    ref GBIF www.gbif.org/species/5365576
 end
 
 ingredient bistorta
@@ -850,6 +1321,12 @@ ingredient bistorta
     virtue astringente 3
     keeps 36
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q112917
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Sloane_4016,_f.018v_(detail).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Bistorta_officinalis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Bistorta_officinalis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Bistorta_officinalis
+    ref GBIF www.gbif.org/species/6390806
 end
 
 ingredient consolida
@@ -860,6 +1337,12 @@ ingredient consolida
     virtue vulnerario 3
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q157561
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Kreutterbuch_von_allem_Erdtgew%C3%A4chs-075-LV-Walwurtz.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Symphytum_officinale
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Symphytum_officinale
+    ref Commons_category commons.wikimedia.org/wiki/Category:Symphytum_officinale
+    ref GBIF www.gbif.org/species/7558421
 end
 
 ingredient verbena
@@ -870,6 +1353,12 @@ ingredient verbena
     virtue vulnerario 1
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q161417
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:M%C3%A4nnlein.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Verbena_officinalis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Verbena_officinalis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Verbena_officinalis
+    ref GBIF www.gbif.org/species/2925529
 end
 
 ingredient eufrasia
@@ -880,6 +1369,12 @@ ingredient eufrasia
     virtue vulnerario 1
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q17813184
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_-_Neuw_Kreuterbuch_-_pl._136,_Euphrasia.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Euphrasia_officinalis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Euphrasia_officinalis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Euphrasia_officinalis
+    ref GBIF www.gbif.org/species/3171967
 end
 
 ingredient celidonia
@@ -892,6 +1387,12 @@ ingredient celidonia
     toxic 1
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q156807
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Sch%C3%B6lkraut_Fuchs.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Chelidonium_majus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Chelidonium_majus
+    ref Commons_category commons.wikimedia.org/wiki/Category:Chelidonium_majus
+    ref GBIF www.gbif.org/species/5334186
 end
 
 ingredient brionia
@@ -903,6 +1404,12 @@ ingredient brionia
     toxic 1.5
     keeps 36
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q163815
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_Stickwurtz.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Bryonia_cretica_dioica
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Bryonia_dioica
+    ref Commons_category commons.wikimedia.org/wiki/Category:Bryonia_dioica
+    ref GBIF www.gbif.org/species/6422396
 end
 
 ingredient scamonea
@@ -913,6 +1420,12 @@ ingredient scamonea
     virtue purga 3
     toxic 1.2
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q310388
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.032r_(detail).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Convolvulus_scammonia
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Convolvulus_scammonia
+    ref Commons_category commons.wikimedia.org/wiki/Category:Convolvulus_scammonia
+    ref GBIF www.gbif.org/species/2928397
 end
 
 ingredient coloquintida
@@ -923,6 +1436,12 @@ ingredient coloquintida
     virtue purga 3
     toxic 1.8
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q913609
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Coloquint_Fuchs_1543_377.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Citrullus_colocynthis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Citrullus_colocynthis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Citrullus_colocynthis
+    ref GBIF www.gbif.org/species/2874622
 end
 
 ingredient rabarbaro
@@ -933,6 +1452,12 @@ ingredient rabarbaro
     virtue purga 2
     virtue stomatico 1
     price 10
+    ref Wikidata www.wikidata.org/wiki/Q1109580
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Rheum_palmatum_Woodville.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Rheum_palmatum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Rheum_palmatum
+    ref Commons_category commons.wikimedia.org/wiki/Category:Rheum_palmatum
+    ref GBIF www.gbif.org/species/2888864
 end
 
 ingredient senna
@@ -944,6 +1469,12 @@ ingredient senna
     toxic 0.2
     keeps 48
     price 4
+    ref Wikidata www.wikidata.org/wiki/Q132675
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_Senet.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Senna_alexandrina
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Senna_alexandrina
+    ref Commons_category commons.wikimedia.org/wiki/Category:Senna_alexandrina
+    ref GBIF www.gbif.org/species/2958032
 end
 
 ingredient agarico
@@ -954,6 +1485,12 @@ ingredient agarico
     virtue purga 2
     toxic 0.8
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q1314944
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.008r.jpg
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Laricifomes_officinalis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Laricifomes_officinalis
+    ref GBIF www.gbif.org/species/2543469
+    ref Biodiversity_Heritage_Library www.biodiversitylibrary.org/name/Laricifomes_officinalis
 end
 
 ingredient aloe
@@ -966,6 +1503,12 @@ ingredient aloe
     virtue vulnerario 1
     toxic 0.3
     price 5
+    ref Wikidata www.wikidata.org/wiki/Q80079
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.012v_(detail).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Aloe_vera
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Aloe_vera
+    ref Commons_category commons.wikimedia.org/wiki/Category:Aloe_vera
+    ref GBIF www.gbif.org/species/2777724
 end
 
 ingredient mirra
@@ -976,6 +1519,12 @@ ingredient mirra
     virtue vulnerario 2
     virtue pettorale 1
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q164609
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:I,_298_Mirra.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Commiphora_myrrha
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Commiphora_myrrha
+    ref Commons_category commons.wikimedia.org/wiki/Category:Commiphora_myrrha
+    ref GBIF www.gbif.org/species/3994082
 end
 
 ingredient incenso
@@ -987,6 +1536,12 @@ ingredient incenso
     virtue astringente 1
     virtue pettorale 1
     price 4
+    ref Wikidata www.wikidata.org/wiki/Q133964
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Thus-Weihrauch1.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Boswellia_sacra
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Boswellia_sacra
+    ref Commons_category commons.wikimedia.org/wiki/Category:Boswellia_sacra
+    ref GBIF www.gbif.org/species/5421352
 end
 
 ingredient mastice
@@ -997,6 +1552,12 @@ ingredient mastice
     virtue stomatico 2
     virtue astringente 1
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q159812
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.054r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Pistacia_lentiscus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Pistacia_lentiscus
+    ref Commons_category commons.wikimedia.org/wiki/Category:Pistacia_lentiscus
+    ref GBIF www.gbif.org/species/3190583
 end
 
 ingredient trementina
@@ -1007,6 +1568,12 @@ ingredient trementina
     virtue vulnerario 2
     virtue diuretico 1
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q63045
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Pistacia_terebinthus_-_Flora_forestal_espa%C3%B1ola_-_Atlas_-_vol._2_-_t._58.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Pistacia_terebinthus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Pistacia_terebinthus
+    ref Commons_category commons.wikimedia.org/wiki/Category:Pistacia_terebinthus
+    ref GBIF www.gbif.org/species/3190580
 end
 
 ingredient storace
@@ -1017,6 +1584,12 @@ ingredient storace
     virtue pettorale 1
     virtue emolliente 1
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q2093169
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Liquidambar_orientalis_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-089.jpg
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Liquidambar_orientalis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Liquidambar_orientalis
+    ref GBIF www.gbif.org/species/3152825
+    ref POWO_(Kew) powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430714-1
 end
 
 ingredient belzuino
@@ -1028,6 +1601,12 @@ ingredient belzuino
     virtue cordiale 1
     virtue rarita 1
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q2732635
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Styrax_benzoin_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-133.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Styrax_benzoin
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Styrax_benzoin
+    ref Commons_category commons.wikimedia.org/wiki/Category:Styrax_benzoin
+    ref GBIF www.gbif.org/species/5371679
 end
 
 ingredient galbano
@@ -1038,6 +1617,12 @@ ingredient galbano
     virtue emolliente 1
     virtue stomatico 1
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q4483170
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.117r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Ferula_gummosa
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Ferula_gummosa
+    ref Commons_category commons.wikimedia.org/wiki/Category:Ferula_gummosa
+    ref GBIF www.gbif.org/species/3034683
 end
 
 ingredient assa_fetida
@@ -1048,6 +1633,12 @@ ingredient assa_fetida
     virtue stomatico 2
     virtue vermifugo 1
     price 5
+    ref Wikidata www.wikidata.org/wiki/Q111185
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Assa_fetida_-alfa.l.09.28_(cropped).png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Ferula_assa-foetida
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Ferula_assa-foetida
+    ref Commons_category commons.wikimedia.org/wiki/Category:Ferula_assa-foetida
+    ref GBIF www.gbif.org/species/3034685
 end
 
 ingredient oppio
@@ -1058,6 +1649,11 @@ ingredient oppio
     toxic 1.6
     poison
     price 12
+    ref Wikidata www.wikidata.org/wiki/Q46452
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.073r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Oppio
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Opium
+    ref Commons_category commons.wikimedia.org/wiki/Category:Opium
 end
 
 ingredient cannella
@@ -1068,6 +1664,12 @@ ingredient cannella
     virtue cordiale 2
     virtue stomatico 2
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q370239
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.072r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Cinnamomum_verum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Cinnamomum_verum
+    ref Commons_category commons.wikimedia.org/wiki/Category:Cinnamomum_verum
+    ref GBIF www.gbif.org/species/3033987
 end
 
 ingredient cassia_lignea
@@ -1078,6 +1680,12 @@ ingredient cassia_lignea
     virtue stomatico 1
     virtue cordiale 1
     price 4
+    ref Wikidata www.wikidata.org/wiki/Q204148
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Cassia_lignea.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Cinnamomum_aromaticum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Cinnamomum_cassia
+    ref Commons_category commons.wikimedia.org/wiki/Category:Neolitsea_cassia
+    ref GBIF www.gbif.org/species/7512166
 end
 
 ingredient noce_moscata
@@ -1088,6 +1696,12 @@ ingredient noce_moscata
     virtue stomatico 2
     virtue astringente 1
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q2724976
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.064r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Myristica_fragrans
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Myristica_fragrans
+    ref Commons_category commons.wikimedia.org/wiki/Category:Myristica_fragrans
+    ref GBIF www.gbif.org/species/5406817
 end
 
 ingredient garofani
@@ -1098,6 +1712,12 @@ ingredient garofani
     virtue stomatico 1
     virtue cordiale 1
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q26736
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Sloane_4016,_f.039v.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Syzygium_aromaticum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Clove
+    ref Commons_category commons.wikimedia.org/wiki/Category:Syzygium_aromaticum
+    ref GBIF www.gbif.org/species/3183002
 end
 
 ingredient pepe
@@ -1107,6 +1727,12 @@ ingredient pepe
     quality secco 3
     virtue stomatico 2
     price 3
+    ref Wikidata www.wikidata.org/wiki/Q43084
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Piper_nigrum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Black_pepper
+    ref Commons_category commons.wikimedia.org/wiki/Category:Piper_nigrum
+    ref GBIF www.gbif.org/species/3086357
 end
 
 ingredient pepe_lungo
@@ -1117,6 +1743,12 @@ ingredient pepe_lungo
     virtue pettorale 1
     virtue stomatico 1
     price 4
+    ref Wikidata www.wikidata.org/wiki/Q685336
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Piper_longum_print.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Piper_longum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Long_pepper
+    ref Commons_category commons.wikimedia.org/wiki/Category:Piper_longum
+    ref GBIF www.gbif.org/species/3086338
 end
 
 ingredient zenzero
@@ -1126,6 +1758,12 @@ ingredient zenzero
     quality secco -1
     virtue stomatico 2
     price 3
+    ref Wikidata www.wikidata.org/wiki/Q35625
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Hortus_sanitatis_1491_Zingiber.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Zingiber_officinale
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Ginger
+    ref Commons_category commons.wikimedia.org/wiki/Category:Zingiber_officinale
+    ref GBIF www.gbif.org/species/2757280
 end
 
 ingredient galanga
@@ -1135,6 +1773,12 @@ ingredient galanga
     quality secco 3
     virtue stomatico 2
     price 5
+    ref Wikidata www.wikidata.org/wiki/Q1281083
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Kreutterbuch_von_allem_Erdtgew%C3%A4chs-124-CIIII-Galgan.png
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Alpinia_officinarum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Alpinia_officinarum
+    ref Commons_category commons.wikimedia.org/wiki/Category:Alpinia_officinarum
+    ref GBIF www.gbif.org/species/5302199
 end
 
 ingredient cardamomo
@@ -1144,6 +1788,12 @@ ingredient cardamomo
     quality secco 2
     virtue stomatico 1
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q33466
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Elettaria_cardamomum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-057.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Elettaria_cardamomum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Elettaria_cardamomum
+    ref Commons_category commons.wikimedia.org/wiki/Category:Elettaria_cardamomum
+    ref GBIF www.gbif.org/species/2759871
 end
 
 ingredient zedoaria
@@ -1154,6 +1804,12 @@ ingredient zedoaria
     virtue alessifarmaco 1
     virtue stomatico 1
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q206733
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Hortus_Zeduar.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Curcuma_zedoaria
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Curcuma_zedoaria
+    ref Commons_category commons.wikimedia.org/wiki/Category:Curcuma_zedoaria
+    ref GBIF www.gbif.org/species/2757545
 end
 
 ingredient nardo
@@ -1166,6 +1822,12 @@ ingredient nardo
     virtue cordiale 1
     virtue rarita 1
     price 12
+    ref Wikidata www.wikidata.org/wiki/Q24853263
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:1485_Gart_Spica_nardi.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Nardostachys_jatamansi
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Nardostachys_jatamansi
+    ref GBIF www.gbif.org/species/4095989
+    ref POWO_(Kew) powo.science.kew.org/taxon/urn:lsid:ipni.org:names:859418-1
 end
 
 ingredient costo
@@ -1177,6 +1839,12 @@ ingredient costo
     virtue alessifarmaco 1
     virtue rarita 1
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q1661525
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.081v.jpg
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Dolomiaea_costus
+    ref Commons_category commons.wikimedia.org/wiki/Category:Saussurea_costus
+    ref GBIF www.gbif.org/species/5404129
+    ref POWO_(Kew) powo.science.kew.org/taxon/urn:lsid:ipni.org:names:242185-1
 end
 
 ingredient calamo
@@ -1187,6 +1855,12 @@ ingredient calamo
     virtue stomatico 1
     virtue diuretico 1
     price 5
+    ref Wikidata www.wikidata.org/wiki/Q158008
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.045r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Acorus_calamus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Acorus_calamus
+    ref Commons_category commons.wikimedia.org/wiki/Category:Acorus_calamus
+    ref GBIF www.gbif.org/species/2873769
 end
 
 ingredient legno_aloe
@@ -1197,6 +1871,12 @@ ingredient legno_aloe
     virtue cordiale 2
     virtue rarita 2
     price 20
+    ref Wikidata www.wikidata.org/wiki/Q2249742
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:AquilariaAstragalusRoyle.jpg
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Aquilaria_malaccensis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Aquilaria_malaccensis
+    ref GBIF www.gbif.org/species/5524063
+    ref POWO_(Kew) powo.science.kew.org/taxon/urn:lsid:ipni.org:names:830835-1
 end
 
 ingredient sandalo
@@ -1206,6 +1886,12 @@ ingredient sandalo
     quality secco 2
     virtue cordiale 1
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q210858
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.095v.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Santalum_album
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Santalum_album
+    ref Commons_category commons.wikimedia.org/wiki/Category:Santalum_album
+    ref GBIF www.gbif.org/species/2889785
 end
 
 ingredient tamarindo
@@ -1215,6 +1901,12 @@ ingredient tamarindo
     quality secco 1
     virtue purga 1
     price 4
+    ref Wikidata www.wikidata.org/wiki/Q80235
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.070v.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Tamarindus_indica
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Tamarind
+    ref Commons_category commons.wikimedia.org/wiki/Category:Tamarindus_indica
+    ref GBIF www.gbif.org/species/2975768
 end
 
 ingredient cassia_fistola
@@ -1224,6 +1916,12 @@ ingredient cassia_fistola
     quality secco -1
     virtue purga 1
     price 4
+    ref Wikidata www.wikidata.org/wiki/Q161117
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.059v.jpg
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Cassia_fistula
+    ref Commons_category commons.wikimedia.org/wiki/Category:Cassia_fistula
+    ref GBIF www.gbif.org/species/5357108
+    ref POWO_(Kew) powo.science.kew.org/taxon/urn:lsid:ipni.org:names:484507-1
 end
 
 ingredient manna
@@ -1233,6 +1931,12 @@ ingredient manna
     quality secco -1
     virtue purga 1
     price 5
+    ref Wikidata www.wikidata.org/wiki/Q161421
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Manna_Hortus.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Fraxinus_ornus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Fraxinus_ornus
+    ref Commons_category commons.wikimedia.org/wiki/Category:Fraxinus_ornus
+    ref GBIF www.gbif.org/species/3172347
 end
 
 ingredient canfora
@@ -1244,6 +1948,11 @@ ingredient canfora
     virtue alessifarmaco 1
     toxic 0.8
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q181559
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Casanatense_459,_f.053r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Canfora
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Camphor
+    ref Commons_category commons.wikimedia.org/wiki/Category:Camphor
 end
 
 ingredient ambra
@@ -1254,6 +1963,11 @@ ingredient ambra
     virtue cordiale 3
     virtue rarita 2
     price 60
+    ref Wikidata www.wikidata.org/wiki/Q188774
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Sloane_4016,_f.016v_(detail).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Ambra_grigia
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Ambergris
+    ref Commons_category commons.wikimedia.org/wiki/Category:Ambergris
 end
 
 ingredient muschio
@@ -1264,6 +1978,11 @@ ingredient muschio
     virtue cordiale 3
     virtue rarita 2
     price 50
+    ref Wikidata www.wikidata.org/wiki/Q323461
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:272_Muscus_bysum.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Muschio_(endocrinologia)
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Musk
+    ref Commons_category commons.wikimedia.org/wiki/Category:Musk
 end
 
 ingredient castoreo
@@ -1275,6 +1994,11 @@ ingredient castoreo
     virtue stomatico 1
     virtue rarita 1
     price 15
+    ref Wikidata www.wikidata.org/wiki/Q162724
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Sloane_4016,_f.028r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Castoreo
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Castoreum
+    ref Commons_category commons.wikimedia.org/wiki/Category:Castoreum
 end
 
 ingredient vipera
@@ -1285,6 +2009,12 @@ ingredient vipera
     virtue alessifarmaco 3
     keeps 4
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q572447
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Hortus_1491_Vipera.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Vipera_aspis
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Vipera_aspis
+    ref Commons_category commons.wikimedia.org/wiki/Category:Vipera_aspis
+    ref GBIF www.gbif.org/species/2444339
 end
 
 ingredient cantaridi
@@ -1296,6 +2026,12 @@ ingredient cantaridi
     toxic 3
     poison
     price 4
+    ref Wikidata www.wikidata.org/wiki/Q624996
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Mus%C3%A9e_entomologique_illustr%C3%A9_(6008163863).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Lytta_vesicatoria
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Lytta_vesicatoria
+    ref Commons_category commons.wikimedia.org/wiki/Category:Lytta_vesicatoria
+    ref GBIF www.gbif.org/species/1046592
 end
 
 ingredient corno_cervo
@@ -1307,6 +2043,12 @@ ingredient corno_cervo
     virtue alessifarmaco 1
     virtue vermifugo 1
     price 3
+    ref Wikidata www.wikidata.org/wiki/Q79794
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.071r_(cropped).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Cervus_elaphus
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Red_deer
+    ref Commons_category commons.wikimedia.org/wiki/Category:Cervus_elaphus
+    ref GBIF www.gbif.org/species/2440958
 end
 
 ingredient chermes
@@ -1317,6 +2059,12 @@ ingredient chermes
     virtue cordiale 2
     virtue rarita 1
     price 10
+    ref Wikidata www.wikidata.org/wiki/Q2705591
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Garidel_Pierre_-_P53-_Kerm%C3%A8s_des_teinturiers.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Kermes_vermilio
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Kermes_vermilio
+    ref Commons_category commons.wikimedia.org/wiki/Category:Kermes_vermilio
+    ref GBIF www.gbif.org/species/2096837
 end
 
 ingredient corallo
@@ -1328,6 +2076,12 @@ ingredient corallo
     virtue cordiale 1
     virtue rarita 1
     price 10
+    ref Wikidata www.wikidata.org/wiki/Q531601
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Hortus_Corallus.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Corallium_rubrum
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Precious_coral
+    ref Commons_category commons.wikimedia.org/wiki/Category:Corallium_rubrum
+    ref GBIF www.gbif.org/species/5185014
 end
 
 ingredient perle
@@ -1338,6 +2092,11 @@ ingredient perle
     virtue cordiale 3
     virtue rarita 2
     price 40
+    ref Wikidata www.wikidata.org/wiki/Q43436
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Egerton_747,_f.060v.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Perla
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Pearl
+    ref Commons_category commons.wikimedia.org/wiki/Category:Pearls
 end
 
 ingredient bolo
@@ -1348,6 +2107,10 @@ ingredient bolo
     virtue astringente 3
     virtue alessifarmaco 1
     price 3
+    ref Wikidata www.wikidata.org/wiki/Q891670
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Bolus_armenus_Hortus.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Bolo_armeno
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Armenian_bole
 end
 
 ingredient terra_sigillata
@@ -1358,6 +2121,9 @@ ingredient terra_sigillata
     virtue astringente 2
     virtue alessifarmaco 2
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q20551205
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Terra_sigillata_Hortus.jpg
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Lemnian_Earth
 end
 
 ingredient allume
@@ -1369,6 +2135,11 @@ ingredient allume
     virtue vulnerario 1
     toxic 0.3
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q190527
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:BL_Sloane_4016,_f.016r.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Allume
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Alum
+    ref Commons_category commons.wikimedia.org/wiki/Category:Alum
 end
 
 ingredient vetriolo
@@ -1380,6 +2151,11 @@ ingredient vetriolo
     virtue vulnerario 1
     toxic 1
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q107184
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Chalcanthite1_.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Solfato_rameico
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Copper(II)_sulfate
+    ref Commons_category commons.wikimedia.org/wiki/Category:Copper%28II%29_sulfate
 end
 
 ingredient argento_vivo
@@ -1392,6 +2168,12 @@ ingredient argento_vivo
     toxic 2.5
     poison
     price 8
+    ref Wikidata www.wikidata.org/wiki/Q925
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Argentum_vivum-Quecksilber1.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Mercurio_(elemento_chimico)
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Mercury_(element)
+    ref Commons_category commons.wikimedia.org/wiki/Category:Mercury_%28element%29
+    ref Treccani www.treccani.it/enciclopedia/mercurio
 end
 
 ingredient solimato
@@ -1403,6 +2185,11 @@ ingredient solimato
     toxic 4
     poison
     price 10
+    ref Wikidata www.wikidata.org/wiki/Q143200
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Mercury(II)_chloride.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Cloruro_mercurico
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Mercury(II)_chloride
+    ref Commons_category commons.wikimedia.org/wiki/Category:Mercury%28II%29_chloride
 end
 
 ingredient antimonio
@@ -1414,6 +2201,11 @@ ingredient antimonio
     toxic 2
     poison
     price 6
+    ref Wikidata www.wikidata.org/wiki/Q421831
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Antimonite_close_makro_photo_-_Antimonite_Kremnica_Slovakia.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Stibnite
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Stibnite
+    ref Commons_category commons.wikimedia.org/wiki/Category:Stibnite
 end
 
 ingredient litargirio
@@ -1425,6 +2217,11 @@ ingredient litargirio
     virtue vulnerario 1
     toxic 1.5
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q2362697
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Litharge_(GeoDIL_number_-_57).jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Litargirio
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Litharge
+    ref Commons_category commons.wikimedia.org/wiki/Category:Litharge
 end
 
 ingredient biacca
@@ -1436,6 +2233,12 @@ ingredient biacca
     virtue emolliente 1
     toxic 1.8
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q656004
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Cerusa-Bleiwei%C3%9F1.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Biacca
+    ref Wikipedia_(en) en.wikipedia.org/wiki/White_lead
+    ref Commons_category commons.wikimedia.org/wiki/Category:Lead_paint
+    ref Treccani www.treccani.it/enciclopedia/biacca
 end
 
 ingredient zolfo
@@ -1446,6 +2249,12 @@ ingredient zolfo
     virtue vulnerario 1
     toxic 0.3
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q682
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:PSM_V26_D503_Sicilian_calcarone_for_sulphur_extraction.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Zolfo
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Sulfur
+    ref Commons_category commons.wikimedia.org/wiki/Category:Sulfur
+    ref Treccani www.treccani.it/enciclopedia/zolfo
 end
 
 ingredient risigallo
@@ -1456,6 +2265,11 @@ ingredient risigallo
     toxic 4
     poison
     price 4
+    ref Wikidata www.wikidata.org/wiki/Q109746
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Realgar_from_Nagyag,_Hungary_1813.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Realgar
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Realgar
+    ref Commons_category commons.wikimedia.org/wiki/Category:Realgar
 end
 
 ingredient verderame
@@ -1466,6 +2280,11 @@ ingredient verderame
     virtue vulnerario 1
     toxic 1.5
     price 3
+    ref Wikidata www.wikidata.org/wiki/Q2351119
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Florence-Neptune's_Verdigris.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Verderame_(pigmento)
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Verdigris
+    ref Commons_category commons.wikimedia.org/wiki/Category:Verdigris
 end
 
 ingredient giacinto
@@ -1476,6 +2295,9 @@ ingredient giacinto
     virtue cordiale 2
     virtue rarita 3
     price 30
+    ref Wikidata www.wikidata.org/wiki/Q2659217
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Jacinth
+    ref Commons_category commons.wikimedia.org/wiki/Category:Jacinths
 end
 
 ingredient oro
@@ -1484,6 +2306,11 @@ ingredient oro
     virtue cordiale 2
     virtue rarita 1
     price 30
+    ref Wikidata www.wikidata.org/wiki/Q929186
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Aurum-Gold1.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Foglia_oro
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Gold_leaf
+    ref Commons_category commons.wikimedia.org/wiki/Category:Gold_leaf
 end
 
 ingredient acqua_rose
@@ -1493,6 +2320,11 @@ ingredient acqua_rose
     virtue cordiale 1
     keeps 24
     price 2
+    ref Wikidata www.wikidata.org/wiki/Q900450
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Jardin_distill_Brunschwig.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Acqua_di_rose
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Rose_water
+    ref Commons_category commons.wikimedia.org/wiki/Category:Rose_water
 end
 
 ingredient sugna
@@ -1503,6 +2335,11 @@ ingredient sugna
     virtue emolliente 2
     keeps 36
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q72827
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:13-alimenti,carni_suine,Taccuino_Sanitatis,_Casanatense_4182.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Strutto
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Lard
+    ref Commons_category commons.wikimedia.org/wiki/Category:Lard
 end
 
 ingredient pioppo
@@ -1514,6 +2351,12 @@ ingredient pioppo
     virtue emolliente 1
     keeps 18
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q147064
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:A_curious_herbal_(Plate_248)_BHL296743.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Populus_nigra
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Populus_nigra
+    ref Commons_category commons.wikimedia.org/wiki/Category:Populus_nigra
+    ref GBIF www.gbif.org/species/3040227
 end
 
 ingredient scordio
@@ -1525,6 +2368,12 @@ ingredient scordio
     virtue astringente 1
     keeps 24
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q158832
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Hortus_Eystettensis,_1640_(BHL_45339_136)_-_Classis_Verna_125.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Teucrium_scordium
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Teucrium_scordium
+    ref Commons_category commons.wikimedia.org/wiki/Category:Teucrium_scordium
+    ref GBIF www.gbif.org/species/7308040
 end
 
 ingredient scilla
@@ -1537,6 +2386,12 @@ ingredient scilla
     toxic 0.6
     keeps 48
     price 3
+    ref Wikidata www.wikidata.org/wiki/Q161788
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Fuchs_Scilla_bifolia.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Drimia_maritima
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Drimia_maritima
+    ref Commons_category commons.wikimedia.org/wiki/Category:Drimia_maritima
+    ref GBIF www.gbif.org/species/2776790
 end
 
 ingredient gelso
@@ -1547,4 +2402,10 @@ ingredient gelso
     virtue astringente 1
     keeps 6
     price 1
+    ref Wikidata www.wikidata.org/wiki/Q161040
+    ref Wikimedia_Commons_(image) commons.wikimedia.org/wiki/File:Morus_Bock.jpg
+    ref Wikipedia_(it) it.wikipedia.org/wiki/Morus_nigra
+    ref Wikipedia_(en) en.wikipedia.org/wiki/Morus_nigra
+    ref Commons_category commons.wikimedia.org/wiki/Category:Morus_nigra
+    ref GBIF www.gbif.org/species/5361888
 end

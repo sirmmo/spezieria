@@ -3,7 +3,7 @@
 // from the game served locally, driven through window.__spezieria and the simulator's bot.
 //   node tools/store/video.mjs <base url> <out.webm>
 import { chromium } from 'playwright';
-import { renameSync, mkdtempSync, readdirSync } from 'node:fs';
+import { copyFileSync, mkdtempSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 const base = process.argv[2] || 'http://127.0.0.1:8851/';
@@ -41,14 +41,14 @@ await wait(800);
 // The shop open: customers come in.
 await page.evaluate(() => { const S = window.__spezieria; if (S.game.view.phase === 'mattina') S.send({ do: 'next' }); S.renderAll(); });
 for (let i = 0; i < 60; i++) {
-  await page.evaluate(() => { const S = window.__spezieria; S.send({ do: 'tick', n: 1 }); S.renderAll(); });
+  await page.evaluate(() => { const S = window.__spezieria; while (S.modalOpen()) S.closeModal(); S.send({ do: 'tick', n: 1 }); S.renderAll(); });
   await wait(70);
   if (await page.evaluate(() => window.__spezieria.game.view.guests.length >= 2)) break;
 }
 await wait(1200);
 const gid = await page.evaluate(() => window.__spezieria.game.view.guests[0]?.id);
 if (gid) {
-  await page.click(`.guest[data-guest="${gid}"]`);
+  await page.evaluate((id) => { const S = window.__spezieria; while (S.modalOpen()) S.closeModal(); S.consult(id); }, gid);
   await wait(1500);
   const best = await page.evaluate(async (id) => {
     const { judge } = await import('./js/bot.js');
@@ -67,5 +67,5 @@ await wait(2500);
 await ctx.close();
 await browser.close();
 const f = readdirSync(dir).find((x) => x.endsWith('.webm'));
-renameSync(join(dir, f), out);
+copyFileSync(join(dir, f), out);
 console.log('video', out);

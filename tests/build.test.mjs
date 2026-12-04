@@ -21,7 +21,8 @@ test('the build holds everything, under 900 files and 500 MB', () => {
   assert.ok(bytes < 500e6, `${bytes} bytes`);
   // The service worker's list (the site adds sw.js) is all there.
   const sw = readFileSync(join(ROOT, 'sw.js'), 'utf8');
-  const list = [...sw.matchAll(/'([^'*]+\.(?:html|css|js|json|wasm|woff2|png|inn|gbx|webmanifest))'/g)].map((m) => m[1]);
+  const core = sw.slice(sw.indexOf('const CORE = ['), sw.indexOf('];', sw.indexOf('const CORE = [')));
+  const list = [...core.matchAll(/'([^']+)'/g)].map((m) => m[1]).filter((f) => f !== './');
   const expanded = [];
   for (const m of sw.matchAll(/\[([^\]]+)\]\.map\(\(\w\) => `([^`]+)`\)/g)) {
     const names = [...m[1].matchAll(/'([^']+)'/g)].map((x) => x[1]);

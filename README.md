@@ -125,16 +125,18 @@ given; what could not be checked is said to be the game's.
   excursions to the Corno alle Scale and the marshes of the plain (Buldrini et al. 2023); the game's
   three places (the hills, the plain and its ditches, the high Apennine) follow that.
 
-The research notes behind this section, with every URL, are summarised in [DATA.md](DATA.md).
+The research notes behind this section, every claim marked verified, uncertain or not found and
+every URL listed, are in [docs/HISTORY-RESEARCH.md](docs/HISTORY-RESEARCH.md); those behind the
+recipes in [docs/RECIPES-RESEARCH.md](docs/RECIPES-RESEARCH.md).
 
 ## The recipes
 
 **49 real formulas**, each read in a digitised period source and cited on its card with its title,
-place, year, page and a link to the page: 42 from the *Antidotarium Bononiense* (Bologna, 1615),
+place, year, page and a link to the page: 40 from the *Antidotarium Bononiense* (Bologna, 1615),
 one from the Florentine Ricettario (Venice, Valgrisi, 1556: the diachylon), two from Mattioli's
 *Discorsi* (Venice, 1568: aqua vitae and his quinta essenza), Fracastoro's diascordium (*De
-contagione*, Venice, 1546), and five distilled waters and rose vinegar from J. J. Wecker's
-*Antidotarium speciale* (Basel, after 1586). Among them: Andromachus' theriac, mithridate, theriaca
+contagione*, Venice, 1546), and four distilled waters and rose vinegar from J. J. Wecker's
+*Antidotarium speciale* (Basel; the copy read is a printing after 1586, the work first appeared in 1574). Among them: Andromachus' theriac, mithridate, theriaca
 diatessaron, the confections of alkermes and of hyacinth, diacatholicon, Galen's hiera picra, Mesue's
 rose electuary, Nicolaus' requies, Philonium romanum, Hamech, benedicta laxativa, aurea
 alexandrina, the electuary of gems, trifera magna, diambra, diarrhodon, quince paste, aurea and
@@ -237,7 +239,7 @@ player's own moves earn them; a replayed save does not earn them again.
 ## Builds
 
 - **Every build** is assembled by `sh tools/assemble.sh <folder>`: the page, code, engine, ruleset,
-  data, fonts and icons (about 400 files, about 20 MB).
+  data, fonts and icons (about 285 files, 15 MB).
 - **Web**: `.github/workflows/pages.yml` tests, then assembles and deploys to GitHub Pages
   (https://ingmmo.com/spezieria/), stamping `sw.js` with the commit. The page is an installable app
   that plays offline (the code, the engine, the rules and data are kept when it installs; the
